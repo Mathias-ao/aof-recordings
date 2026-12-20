@@ -892,7 +892,8 @@
       ],
       "gameTypeId": 0,
       "tests": [
-        "verify_current_recordings"
+        "verify_current_recordings",
+        "verify_188329"
       ]
     },
     {
@@ -949,7 +950,8 @@
       ],
       "gameTypeId": null,
       "tests": [
-        "verify_current_recordings"
+        "verify_current_recordings",
+        "test_real_replays"
       ]
     },
     {
@@ -970,7 +972,8 @@
       ],
       "gameTypeId": null,
       "tests": [
-        "verify_current_recordings"
+        "verify_current_recordings",
+        "test_real_replays"
       ]
     },
     {
@@ -988,7 +991,8 @@
         "verify_current_recordings",
         "build-smoke",
         "speed-regression",
-        "gzip-upload-emulator.mjs(optional)"
+        "gzip-upload-emulator.mjs(optional)",
+        "verify_188329"
       ]
     },
     {
@@ -1116,6 +1120,217 @@
       "tests": [
         "social_context_audit"
       ]
+    },
+    {
+      "path": "current-188329/FFA_diplo_nomad_1.aoe2record",
+      "sha256": "813c38aca8c2203609e0ab7acac559cbb4fe3ecda4c518623e4f701c67f8bcaf",
+      "bytes": 5062871,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Nirvano",
+        "Markhor_0",
+        "Jeffrey",
+        "-mtf-",
+        "V3 MUFFIN COMMANDER",
+        "Viking",
+        "have a totally nice day :-)",
+        "Bouchecoton"
+      ],
+      "gameTypeId": null,
+      "gameType": "FFA Diplomacy (Nomad)",
+      "tests": [
+        "verify_current_recordings",
+        "verify_188329",
+        "test_real_replays.test_nomad_diplomacy"
+      ]
+    },
+    {
+      "path": "current-188329/FFA_diplo_nomad_2.aoe2record",
+      "sha256": "a3b92f5be527d2f2a5611c1c352f33747cfb312a6772258c976320e0e470dd30",
+      "bytes": 6105924,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Bouchecoton",
+        "Jeffrey",
+        "Joris",
+        "dulear314",
+        "philly3535",
+        "Christ Is King",
+        "byronnichols256",
+        "BattalBaki"
+      ],
+      "gameTypeId": null,
+      "gameType": "FFA Diplomacy (Nomad)",
+      "tests": [
+        "verify_current_recordings",
+        "verify_188329"
+      ]
+    },
+    {
+      "path": "current-188329/townbell/3v3_townbell-report-940eeba2.json",
+      "sha256": "108b15b0743e2348eb2618b4f8b09dee7731ae7416bbb5ff5e1d043b39c1c219",
+      "bytes": 608103,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "RoR | Klobaska",
+        "LaaaaaN",
+        "pren",
+        "dse",
+        "DS_Dragonstar"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/3v3.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "current-188329/townbell/4v4_188329_townbell-report-d40e7b4c.json",
+      "sha256": "687aa6e375cdc32c90d88006640193fc16675fe314d0f5c4bb63b265e8a79e74",
+      "bytes": 1066676,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Ukabeyn",
+        "\u5e73\u539f\u541b",
+        "Ganso_lm",
+        "\u53ea\u4f1a\u79cd\u7530",
+        "miki_bb /VL/",
+        "Not noob.Just tired.",
+        "Tylenol",
+        "MrFUNAN"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/4v4_188329.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "current-188329/townbell/Blackheart_T90Official_townbell-report-7756d9c9.json",
+      "sha256": "83f3e4345ec5fa75ab9f5d217e15fd41b97605299cb2857f2dc49956cc04adc8",
+      "bytes": 391314,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Blackheart",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/Blackheart_T90Official.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "current-188329/townbell/t90_jua_townbell-report-461ae531.json",
+      "sha256": "0e86de09bc6e93d7ec6c12ba3c190b0fdcc0e46961a0a52253aca094769136b8",
+      "bytes": 226739,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "\u2663 Juanmpi \u2663"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/t90_jua.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "current-188329/townbell/t90_os_townbell-report-ed95577f.json",
+      "sha256": "ee7139d0ee94f26c97e24ad1ece3ee97f4b32a22d455edd4e89ee030cf736747",
+      "bytes": 173023,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "OS+ | R4v3N_",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/t90_os.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "current-188329/townbell/t90_win_townbell-report-02ba08b1.json",
+      "sha256": "dd836b8fbcf6f5e2a59b3d29317dbd4d2298d5a46c6caffd9f3e6c833fe0f739",
+      "bytes": 182755,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "Wingardium Leviosa"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/t90_win.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "current-188329/townbell/T90Official_CC_townbell-report-7e01a81e.json",
+      "sha256": "e605a9a3332961fa675dc3db18e9e95115f5386d0de804e33dccd3da250eff41",
+      "bytes": 217635,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "CC"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/T90Official_CC.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "current-188329/townbell/T90Official_SalzZ_wide_townbell-report-0748467e.json",
+      "sha256": "4744fa45f27b7807fcc36f0d5a377be77ca6da3f5f8bca86971ea3cede030afd",
+      "bytes": 213552,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "SalzZ_wide"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/T90Official_SalzZ_wide.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "current-188329/townbell/T90Official_Smokey_townbell-report-e386996d.json",
+      "sha256": "f15de039d6913682b57607db58067b696f645ab67f7e75f1085f1de2f00ecc20",
+      "bytes": 240223,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "Smokey"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/T90Official_Smokey.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "current-188329/townbell/Valle_t90official_townbell-report-7361fa12.json",
+      "sha256": "0416c8de1183f327ab634baac2437e0ff3a36199d9180dd634f91cb09b739ba3",
+      "bytes": 303895,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Valle",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/Valle_t90official.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "current-188329/townbell/Warlock_Ndk_T90Official_townbell-report-f908fdb7.json",
+      "sha256": "47665f4fde969d8889286b8389fa4a476ef672b75098b9378c7c500bf645f950",
+      "bytes": 251684,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Warlock_Ndk",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329/Warlock_Ndk_T90Official.aoe2record",
+      "tests": []
     }
   ]
 }
