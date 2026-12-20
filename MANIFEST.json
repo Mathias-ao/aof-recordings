@@ -1,0 +1,1121 @@
+{
+  "files": [
+    {
+      "path": "fixtures/1v1.aoe2record",
+      "sha256": "ffcef31b311bf3ec094b47cdef2b449294dec9c51613c53d94c23f7cd481bb8f",
+      "bytes": 5224881,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "Sherpder",
+        "\u5e03\u51e1"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit",
+        "test_recorded_events_stream",
+        "test_social_v1_source_grades"
+      ]
+    },
+    {
+      "path": "fixtures/1v1_1.aoe2record",
+      "sha256": "f00fdda9c14584c3b7f132fe48bf0543d2a0aa7108d9c781e4e4cf72ad70d181",
+      "bytes": 4966857,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "Mr Greed",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit",
+        "test_real_replays",
+        "test_map_presence_v6",
+        "test_social_v1_source_grades",
+        "test_social_v1_metric_grade_candidates",
+        "test_social_v1_source_measurements",
+        "nov9-original-fixtures.test.mjs"
+      ]
+    },
+    {
+      "path": "fixtures/1v1_2.aoe2record",
+      "sha256": "bcb0872742d2e6c2da1ed9844aed373e533adafe6b097765bcca3a9dd30e8836",
+      "bytes": 4967023,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "Mr Greed",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit",
+        "test_real_replays"
+      ]
+    },
+    {
+      "path": "fixtures/2v2.aoe2record",
+      "sha256": "87447e342f4134e59b5b2cd6fcf6f2e7f1324cbc899d413301b2f3a25cb7baaa",
+      "bytes": 2661550,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "Radiant Mind",
+        "RBase96",
+        "ThreeMinuteHero",
+        "Lorhey"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit",
+        "test_social_v1_source_grades",
+        "test_social_v1_metric_grade_candidates"
+      ]
+    },
+    {
+      "path": "fixtures/3v3.aoe2record",
+      "sha256": "6b67caa8f4198cc62afd7825c7c6029812e6a9adbc7a6241f4646ac41aa9ad9a",
+      "bytes": 2681592,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "William Wallace",
+        "Shirls",
+        "Liability Lou",
+        "Scogs",
+        "Sherpder",
+        "Dudezilla"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit"
+      ]
+    },
+    {
+      "path": "fixtures/4v4.aoe2record",
+      "sha256": "e415855f5223562820f5a34daf1298455ba5cbd940a4b502f03d2d8a2436a123",
+      "bytes": 4455725,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "tomicoro7367",
+        "Gauntlet",
+        "terbo",
+        "Sherpder",
+        "Q8.Rasheed2",
+        "Lazordos",
+        "SMNT-Chifuego",
+        "Selobate"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit",
+        "test_recorded_events_stream",
+        "test_social_v1_source_grades",
+        "test_social_v1_metric_grade_candidates",
+        "test_social_v1_source_measurements"
+      ]
+    },
+    {
+      "path": "fixtures/FFA_diplo.aoe2record",
+      "sha256": "ab947d934bbd4fa4e2531f4f8a5014f9b923038a34aa7332d7260eb78fb3fab5",
+      "bytes": 4408509,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "TURK",
+        "Mihai",
+        "Wololo",
+        "Jeffrey",
+        "CBRO",
+        "Yeung Chow Fried Rice",
+        "Bot(Halvar)",
+        "Zortopos"
+      ],
+      "gameTypeId": null,
+      "tests": [
+        "test_header_compat",
+        "test_real_replays",
+        "test_water_geometry",
+        "test_social_v1_source_grades",
+        "test_social_v1_metric_grade_candidates",
+        "test_social_v1_source_measurements"
+      ]
+    },
+    {
+      "path": "fixtures/Multiple-team.aoe2record",
+      "sha256": "4bc000405e0ddc714713aacfba5fc5ffb6a3db64f56c29483c9670be132cb292",
+      "bytes": 6060187,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "T90Official",
+        "Popovici",
+        "Savage_Sevro",
+        "Sex Haver (has sex)",
+        "GermfreeBlock88",
+        "fabio93na",
+        "BeeeDawg",
+        "Mario"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit"
+      ]
+    },
+    {
+      "path": "fixtures/aof-test-game-1.aoe2record",
+      "sha256": "df9fe94378c08d58e4d60b3f161c5f2f862d72f333472aad4cfdfa119730ed80",
+      "bytes": 2619696,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "NOC | Target331"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit",
+        "test_water_geometry",
+        "test_worker_speed",
+        "gzip-upload-emulator.mjs",
+        "recording-version.test.mjs",
+        "nov9-original-fixtures.test.mjs",
+        "t90-personality-cohort"
+      ]
+    },
+    {
+      "path": "fixtures/aof-test-game-2.aoe2record",
+      "sha256": "f7eee7367005051dab146f0cec2734c344aa467844290323062f465c29e4b815",
+      "bytes": 4631112,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "NOC | Target331"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit",
+        "test_water_geometry",
+        "test_recorded_events_stream",
+        "nov9-original-fixtures.test.mjs",
+        "t90-personality-cohort"
+      ]
+    },
+    {
+      "path": "fixtures/aof-test-game-3.aoe2record",
+      "sha256": "c0c32f6e04a4b678abfc48b76f02894b900b1b9141ca7285f6c8103c1b11f5da",
+      "bytes": 5314748,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "Mununez",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit",
+        "nov9-original-fixtures.test.mjs",
+        "t90-personality-cohort"
+      ]
+    },
+    {
+      "path": "fixtures/nomad.aoe2record",
+      "sha256": "772854712edc7f892efbf92db0ac59f577dfa3357e25810d584b70d6e29ea2c1",
+      "bytes": 4119304,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "xrw",
+        "Sherpder",
+        "\u8c37\u5f97\u8d85\u52c1",
+        "ai",
+        "\u7121\u63a9\u9ad4\u5e1d\u738b\u5e72\u62c9",
+        "\u6211\u907f\u4ed6\u950b\u8292\uff1f",
+        "\u52dd\u80a1\u6642\u4ee3",
+        "\u4eba\u8001\u624b\u4e0d\u6162"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit"
+      ]
+    },
+    {
+      "path": "fixtures/townbell-analyses/1v1_1_townbell.json",
+      "sha256": "d739720aa4657209575bdb8d94657fbdbf0fdc256be2f599f7e22316b068b722",
+      "bytes": 236053,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "Mr Greed",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "recording": "fixtures/1v1_1.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "fixtures/townbell-analyses/1v1_2_townbell.json",
+      "sha256": "0b0bb195b9346bdf2fe8e4ddd3ddeac46bc0fbac9bbb1183be912205feb25e32",
+      "bytes": 237956,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "Mr Greed",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "recording": "fixtures/1v1_2.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "fixtures/townbell-analyses/1v1_townbell.json",
+      "sha256": "cf030962114f638b5bbc8176f5d1076a47ba2e91907dba042d1dba2006f8e4fe",
+      "bytes": 235644,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "Sherpder",
+        "\u5e03\u51e1"
+      ],
+      "gameTypeId": 0,
+      "recording": "fixtures/1v1.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "fixtures/townbell-analyses/2v2_townbell.json",
+      "sha256": "b796b749e4231ae8bc62536d81c3d7e04dfc2c4309f032c390f683e1f26acfbc",
+      "bytes": 303415,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "Radiant Mind",
+        "RBase96",
+        "ThreeMinuteHero",
+        "Lorhey"
+      ],
+      "gameTypeId": 0,
+      "recording": "fixtures/2v2.aoe2record",
+      "tests": [
+        "personality-context-admission.test.mjs"
+      ]
+    },
+    {
+      "path": "fixtures/townbell-analyses/3v3_townbell.json",
+      "sha256": "309c830bf6f15a8501642b410338a37262e90d2ef90bb570be193b1c2a8baaad",
+      "bytes": 335460,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "William Wallace",
+        "Shirls",
+        "Liability Lou",
+        "Scogs",
+        "Sherpder",
+        "Dudezilla"
+      ],
+      "gameTypeId": 0,
+      "recording": "fixtures/3v3.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "fixtures/townbell-analyses/4v4_townbell.json",
+      "sha256": "b7606a363fc81154821f9f5793bba99200ac1a8ed9f9ae3640d83134226c992f",
+      "bytes": 818893,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "tomicoro7367",
+        "Gauntlet",
+        "terbo",
+        "Sherpder",
+        "Q8.Rasheed2",
+        "Lazordos",
+        "SMNT-Chifuego",
+        "Selobate"
+      ],
+      "gameTypeId": 0,
+      "recording": "fixtures/4v4.aoe2record",
+      "tests": [
+        "personality-context-admission.test.mjs"
+      ]
+    },
+    {
+      "path": "fixtures/townbell-analyses/multiple-team_townbell.json",
+      "sha256": "52ab13f7facc617cd3e7fa59762e82de4dcecb3c36f280251a508ac827f58143",
+      "bytes": 1362913,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "T90Official",
+        "Popovici",
+        "Savage_Sevro",
+        "Sex Haver (has sex)",
+        "GermfreeBlock88",
+        "fabio93na",
+        "BeeeDawg",
+        "Mario"
+      ],
+      "gameTypeId": 0,
+      "recording": "fixtures/Multiple-team.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "fixtures/townbell-analyses/nomad_townbell.json",
+      "sha256": "00922badb643482075106ccba52fb8d636f88462cba7e00c4cbc7645253e3000",
+      "bytes": 777687,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "xrw",
+        "Sherpder",
+        "\u8c37\u5f97\u8d85\u52c1",
+        "ai",
+        "\u7121\u63a9\u9ad4\u5e1d\u738b\u5e72\u62c9",
+        "\u6211\u907f\u4ed6\u950b\u8292\uff1f",
+        "\u52dd\u80a1\u6642\u4ee3",
+        "\u4eba\u8001\u624b\u4e0d\u6162"
+      ],
+      "gameTypeId": 0,
+      "recording": "fixtures/nomad.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "fixtures/townbell-analyses/water_townbell.json",
+      "sha256": "08396ffc4c82a3d44ae2f6faa3e2b640dc1e83dd2f66fba7f53ab32bc2f09e0a",
+      "bytes": 910834,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "Sherpder",
+        "Chompitter Jones",
+        "Zenar",
+        "'The Glue'",
+        "LaPosta",
+        "Jean-Claude de Footfoot",
+        "SKULLBLAZER",
+        "plaster_prince"
+      ],
+      "gameTypeId": 0,
+      "recording": "fixtures/water.aoe2record",
+      "tests": []
+    },
+    {
+      "path": "fixtures/townbell-ffa-save68.aoe2record",
+      "sha256": "2dd7a9a63f1b1b74f7e43dc1de1e70417089bb7f3ff667424591dea7db1e9ec9",
+      "bytes": 7631541,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "pcnerd",
+        "Sherpder",
+        "FrostTheBigTopMasterDog",
+        "The Healing Monk",
+        "Fluffy",
+        "Lorhey",
+        "Frederick",
+        "mchill37"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit",
+        "test_real_replays",
+        "test_worker_speed"
+      ]
+    },
+    {
+      "path": "fixtures/upstream-duel-save66.6.aoe2record",
+      "sha256": "dc1a630ea33b197703f70fab0386b476d02b5bdd43916ec012f971ef580d3985",
+      "bytes": 4680734,
+      "build": 158041,
+      "saveVersion": 66.6,
+      "players": [
+        "_LY_\u6296\u97f3\u80a5\u9f99",
+        "YT Jian Hei live"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "test_real_replays",
+        "test_social_v1_context"
+      ]
+    },
+    {
+      "path": "fixtures/water.aoe2record",
+      "sha256": "d24efba7fe50c78c454a3f40fc7b34c0d370944b7c31b83db07bb1a69508d910",
+      "bytes": 5010973,
+      "build": 180059,
+      "saveVersion": 68.0,
+      "players": [
+        "Sherpder",
+        "Chompitter Jones",
+        "Zenar",
+        "'The Glue'",
+        "LaPosta",
+        "Jean-Claude de Footfoot",
+        "SKULLBLAZER",
+        "plaster_prince"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "test_header_compat",
+        "social_context_audit",
+        "test_water_geometry"
+      ]
+    },
+    {
+      "path": "regression-185872/1v1_t90-deak.aoe2record",
+      "sha256": "3f2ee71756017332182620ee9f273e249b3fe6bc61222637df26bb7a84d400ef",
+      "bytes": 3781255,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "deaKer"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "local-processing-comparison",
+        "parity-and-performance",
+        "native-worker",
+        "chronicle-auth",
+        "authentic-history",
+        "ordinary-upload",
+        "genuine-185872-multiformat",
+        "combined-private-read",
+        "genuine-multiuser-progression",
+        "gzip-upload-emulator.mjs(optional)",
+        "speed-regression"
+      ]
+    },
+    {
+      "path": "regression-185872/1v1_t90-dobb.aoe2record",
+      "sha256": "f4122159245f2374ba90989501869b0f0609f2741144d9723feb6cabba631763",
+      "bytes": 5218884,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "Dobbs351",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "local-processing-comparison",
+        "chronicle-auth",
+        "authentic-history",
+        "combined-private-read",
+        "genuine-multiuser-progression",
+        "gzip-upload-emulator.mjs(optional)"
+      ]
+    },
+    {
+      "path": "regression-185872/1v1_t90-hack.aoe2record",
+      "sha256": "350b41c28ca9660185c3d67ecb2c11686ee7a52acf259ab5ff0510f450adc109",
+      "bytes": 2909127,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "Hackali"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "local-processing-comparison",
+        "gzip-upload-emulator.mjs(optional)"
+      ]
+    },
+    {
+      "path": "regression-185872/1v1_t90-resi.aoe2record",
+      "sha256": "ca2adc2e65bd09631438ef2508f91a1368d24eca93d1c3d25f53b622cd72c7ab",
+      "bytes": 4151092,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "Resilience",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "local-processing-comparison",
+        "candidate",
+        "gzip-upload-emulator.mjs(optional)"
+      ]
+    },
+    {
+      "path": "regression-185872/2v2_arabia.aoe2record",
+      "sha256": "b80aec98153eaacb92e14a7759e209d21218858f306551eb5c14b6c432b0ad05",
+      "bytes": 5558786,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "PUB | Fanjita",
+        "DanMT",
+        "T90Official",
+        "[ASYNC]GodsPrisoner"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "local-processing-comparison",
+        "native-worker",
+        "ordinary-upload",
+        "genuine-185872-multiformat",
+        "combined-private-read",
+        "genuine-multiuser-progression",
+        "gzip-upload-emulator.mjs(optional)",
+        "speed-regression"
+      ]
+    },
+    {
+      "path": "regression-185872/2v2_chaos.aoe2record",
+      "sha256": "74e6f5e3dbcaaeb008a487c9c0d3a47da30ab28ed728817388260d29893aeddb",
+      "bytes": 10145636,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "PUB | Fanjita",
+        "DanMT",
+        "T90Official",
+        "[ASYNC]GodsPrisoner"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "local-processing-comparison",
+        "candidate",
+        "parity-and-performance",
+        "native-worker",
+        "gzip-upload-emulator.mjs(optional)",
+        "speed-regression"
+      ]
+    },
+    {
+      "path": "regression-185872/2v2_nomad.aoe2record",
+      "sha256": "e4d5126dc074bbb00893c991040b80bda19f0a45201654a920931e495d2b6931",
+      "bytes": 3043602,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "PUB | Fanjita",
+        "T90Official",
+        "[ASYNC]GodsPrisoner",
+        "DanMT"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "local-processing-comparison",
+        "gzip-upload-emulator.mjs(optional)"
+      ]
+    },
+    {
+      "path": "regression-185872/4v4_arabia.aoe2record",
+      "sha256": "ad3d7716d8e6a52f73997812a281f1e158bd181f482fdafe8d0c5e8617d6d2d7",
+      "bytes": 5129372,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "noru-ego",
+        "T90Official",
+        "VEN\u00d3N | BOTZANGA",
+        "NO MAMES",
+        "[C82]sasuke",
+        "kerwin",
+        "FutureEwe5582",
+        "Kuvikoc"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "local-processing-comparison",
+        "candidate",
+        "parity-and-performance",
+        "native-worker",
+        "ordinary-upload",
+        "genuine-185872-multiformat",
+        "combined-private-read",
+        "genuine-multiuser-progression",
+        "gzip-upload-emulator.mjs(optional)",
+        "speed-regression"
+      ]
+    },
+    {
+      "path": "regression-185872/FFA_7.aoe2record",
+      "sha256": "d86ba4dfafdc430d9c125f75ca20e90dee41e27c5e207edbd5561058e41531b8",
+      "bytes": 5314319,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "AI",
+        "Mihai",
+        "LB1404",
+        "Rijkel97",
+        "7thPage",
+        "mikkel",
+        "Sven, The Razing Fanatic",
+        "sammydelan2000"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "local-processing-comparison",
+        "candidate",
+        "parity-and-performance",
+        "native-worker",
+        "ordinary-upload",
+        "genuine-185872-multiformat",
+        "combined-private-read",
+        "genuine-multiuser-progression",
+        "gzip-upload-emulator.mjs(optional)",
+        "speed-regression"
+      ]
+    },
+    {
+      "path": "regression-185872/townbell_build-185872/1v1_t90-deak.json",
+      "sha256": "f03e2bff7c60856a4e4e696668714ed7c8a05831b48d56db4e85884f8b52c980",
+      "bytes": 220517,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "deaKer"
+      ],
+      "gameTypeId": 0,
+      "recording": "regression-185872/1v1_t90-deak.aoe2record",
+      "tests": [
+        "local-processing-comparison",
+        "parity-and-performance",
+        "native-worker",
+        "chronicle-auth",
+        "authentic-history",
+        "ordinary-upload",
+        "genuine-185872-multiformat",
+        "combined-private-read",
+        "genuine-multiuser-progression"
+      ]
+    },
+    {
+      "path": "regression-185872/townbell_build-185872/1v1_t90-dobb.json",
+      "sha256": "8092f13ed2ca150804cd7ed2ad419eecf2932100773e19955fb8799c9dfd48cd",
+      "bytes": 226860,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "Dobbs351",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "recording": "regression-185872/1v1_t90-dobb.aoe2record",
+      "tests": [
+        "local-processing-comparison",
+        "chronicle-auth",
+        "authentic-history",
+        "combined-private-read",
+        "genuine-multiuser-progression"
+      ]
+    },
+    {
+      "path": "regression-185872/townbell_build-185872/1v1_t90-hack.json",
+      "sha256": "f892ec3d793cb0fe8446d4fe3f2e640100c4da124a0771bc23e59505be612cdf",
+      "bytes": 152658,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "Hackali"
+      ],
+      "gameTypeId": 0,
+      "recording": "regression-185872/1v1_t90-hack.aoe2record",
+      "tests": [
+        "local-processing-comparison"
+      ]
+    },
+    {
+      "path": "regression-185872/townbell_build-185872/1v1_t90-resi.json",
+      "sha256": "de5052e0afbe2b4259d3b716d2c3c10b86c5afc12e9ac5ba0908ba9a75a6d0eb",
+      "bytes": 191074,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "Resilience",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "recording": "regression-185872/1v1_t90-resi.aoe2record",
+      "tests": [
+        "local-processing-comparison",
+        "candidate"
+      ]
+    },
+    {
+      "path": "regression-185872/townbell_build-185872/2v2_arabia.json",
+      "sha256": "c5f0dd26004cd55e1918c7b14814ccba83c9e94cd25804b9c2f61208cc9725f6",
+      "bytes": 379997,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "PUB | Fanjita",
+        "DanMT",
+        "T90Official",
+        "[ASYNC]GodsPrisoner"
+      ],
+      "gameTypeId": 0,
+      "recording": "regression-185872/2v2_arabia.aoe2record",
+      "tests": [
+        "local-processing-comparison",
+        "native-worker",
+        "ordinary-upload",
+        "genuine-185872-multiformat",
+        "combined-private-read",
+        "genuine-multiuser-progression"
+      ]
+    },
+    {
+      "path": "regression-185872/townbell_build-185872/2v2_chaos.json",
+      "sha256": "3617cfe8aaa2f80f0f076720e273044dee6d145569cc30623e2c68fd84c6cb7c",
+      "bytes": 833586,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "PUB | Fanjita",
+        "DanMT",
+        "T90Official",
+        "[ASYNC]GodsPrisoner"
+      ],
+      "gameTypeId": 0,
+      "recording": "regression-185872/2v2_chaos.aoe2record",
+      "tests": [
+        "local-processing-comparison",
+        "candidate",
+        "parity-and-performance",
+        "native-worker"
+      ]
+    },
+    {
+      "path": "regression-185872/townbell_build-185872/2v2_nomad.json",
+      "sha256": "6e6f37fd626c4290e29a7dcbdb844136b722e5a76fa5362bdf89d81cd37db19e",
+      "bytes": 245456,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "PUB | Fanjita",
+        "T90Official",
+        "[ASYNC]GodsPrisoner",
+        "DanMT"
+      ],
+      "gameTypeId": 0,
+      "recording": "regression-185872/2v2_nomad.aoe2record",
+      "tests": [
+        "local-processing-comparison"
+      ]
+    },
+    {
+      "path": "regression-185872/townbell_build-185872/4v4_arabia.json",
+      "sha256": "737367d6489d8e7d2175097b72fa3b2c25847bc019776775cb557e7f9e55dbe4",
+      "bytes": 777550,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "noru-ego",
+        "T90Official",
+        "VEN\u00d3N | BOTZANGA",
+        "NO MAMES",
+        "[C82]sasuke",
+        "kerwin",
+        "FutureEwe5582",
+        "Kuvikoc"
+      ],
+      "gameTypeId": 0,
+      "recording": "regression-185872/4v4_arabia.aoe2record",
+      "tests": [
+        "local-processing-comparison",
+        "candidate",
+        "parity-and-performance",
+        "native-worker",
+        "ordinary-upload",
+        "genuine-185872-multiformat",
+        "combined-private-read",
+        "genuine-multiuser-progression"
+      ]
+    },
+    {
+      "path": "regression-185872/townbell_build-185872/FFA_7.json",
+      "sha256": "cadb5a82f248d109a7842b3c4c4cdedc2b5ee2080e22df75418e681a4d00bad1",
+      "bytes": 1727582,
+      "build": 185872,
+      "saveVersion": 68.9,
+      "players": [
+        "AI",
+        "Mihai",
+        "LB1404",
+        "Rijkel97",
+        "7thPage",
+        "mikkel",
+        "Sven, The Razing Fanatic",
+        "sammydelan2000"
+      ],
+      "gameTypeId": 0,
+      "recording": "regression-185872/FFA_7.aoe2record",
+      "tests": [
+        "local-processing-comparison",
+        "candidate",
+        "parity-and-performance",
+        "native-worker",
+        "ordinary-upload",
+        "genuine-185872-multiformat",
+        "combined-private-read",
+        "genuine-multiuser-progression"
+      ]
+    },
+    {
+      "path": "current-188329/3v3.aoe2record",
+      "sha256": "697147d66ac2ad0419b85225f27d791a6165cade728a11e3f9366054cde58f9d",
+      "bytes": 5764804,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "RoR | Klobaska",
+        "LaaaaaN",
+        "pren",
+        "dse",
+        "DS_Dragonstar"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/4v4_188329.aoe2record",
+      "sha256": "2d7a0dcb2fdb91142a28f10129606d77640a56c7395a859496697cc0d10a1260",
+      "bytes": 5601296,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Ukabeyn",
+        "\u5e73\u539f\u541b",
+        "Ganso_lm",
+        "\u53ea\u4f1a\u79cd\u7530",
+        "miki_bb /VL/",
+        "Not noob.Just tired.",
+        "Tylenol",
+        "MrFUNAN"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/Blackheart_T90Official.aoe2record",
+      "sha256": "41c49465108d9bc6031bb5d3add3b71966552bac43e8261d07561a828db4f64e",
+      "bytes": 9379374,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Blackheart",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/FFA_188329_1.aoe2record",
+      "sha256": "085565a380d8d23eb3f80dcc277eb26008c3b9b9b95f5e6078b150b609dc7628",
+      "bytes": 7894504,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "TuTas",
+        "stan96",
+        "gasbasman",
+        "wodaex",
+        "Sari",
+        "Kalveryan",
+        "Vasile the Everlasting Prince",
+        "\u0444\u0456\u043d\u0441\u044c\u043a\u0430"
+      ],
+      "gameTypeId": null,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/FFA_188329_2.aoe2record",
+      "sha256": "b15332cf74fc1839b75b93660eb0c3cbd5c1b7fcc4bd333cfee139372d5203fe",
+      "bytes": 5673770,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Vasile the Everlasting Prince",
+        "Kalveryan",
+        "gasbasman",
+        "Sari",
+        "wodaex",
+        "TruePizza",
+        "--",
+        "--"
+      ],
+      "gameTypeId": null,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/T90Official_CC.aoe2record",
+      "sha256": "e7e05bb7a3ad984a616af4e79abb7774b9a201975cf4f437ce0634ebed65b7ee",
+      "bytes": 4393099,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "CC"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings",
+        "build-smoke",
+        "speed-regression",
+        "gzip-upload-emulator.mjs(optional)"
+      ]
+    },
+    {
+      "path": "current-188329/T90Official_SalzZ_wide.aoe2record",
+      "sha256": "7d090a50fae70605779297ca646280dbba8e8162e895b04d411170400d7ea539",
+      "bytes": 4645678,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "SalzZ_wide"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/T90Official_Smokey.aoe2record",
+      "sha256": "c18462cd74a6ce5a435c2aed0177d68b2a831537cb56fd80fbb4f522387e4d94",
+      "bytes": 5434555,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "Smokey"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/Valle_t90official.aoe2record",
+      "sha256": "d8f29cdf700663d2c4465b342166498cceb427615ef21f99328da88a4d4aa072",
+      "bytes": 6793819,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Valle",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/Warlock_Ndk_T90Official.aoe2record",
+      "sha256": "f14931b793134ff6cd48a636732b4471cb46f1b7f32b9c5fc5b7748f16cb5bd2",
+      "bytes": 4761327,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Warlock_Ndk",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/t90_jua.aoe2record",
+      "sha256": "2e1f68f886abb730a5ad5c15a04cd9182f8c378dc692fafe2384cf7085492cda",
+      "bytes": 4587437,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "\u2663 Juanmpi \u2663"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/t90_os.aoe2record",
+      "sha256": "b84baae2e9c725d066d4300fa69a41bc10a55cad0e3bcdd6b383d43e90888066",
+      "bytes": 4309874,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "OS+ | R4v3N_",
+        "T90Official"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "current-188329/t90_win.aoe2record",
+      "sha256": "7a90722cd2a2c42f2edceb2318f1231b43cb1923cafa25a3bee9204dbe578dd3",
+      "bytes": 3889705,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "T90Official",
+        "Wingardium Leviosa"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "verify_current_recordings"
+      ]
+    },
+    {
+      "path": "fixtures/audit/FFA.aoe2record",
+      "bytes": 11047042,
+      "sha256": "dc9ae15cf923f1ce08021e329214d664e2e5ffa8b9ff9d9ad86eb01e34666e37",
+      "build": 180419,
+      "saveVersion": 68.0,
+      "players": [
+        "Popovici",
+        "Emu Warrior",
+        "ANKR.Blve",
+        "RoR | Kamigawa",
+        "The Tragedy of Russell",
+        "Schlumpf",
+        "Margougou",
+        "Lord Tatami II"
+      ],
+      "gameTypeId": 0,
+      "tests": [
+        "social_context_audit"
+      ]
+    }
+  ]
+}
