@@ -1,0 +1,11765 @@
+{
+ "schema_version": 2,
+ "meta": {
+  "degraded": null,
+  "duration_ms": 1684215,
+  "save_version": 68.9,
+  "game_build": 188329,
+  "entity_data_version": "2026.07.6",
+  "played_at_unix": 1794863093,
+  "guid": "93a48a9f-db92-714f-bb63-745890589074",
+  "pov_number": 1,
+  "settings": {
+   "speed_factor": 1.69,
+   "speed_label": "normal",
+   "population_limit": 200,
+   "map_name": "Arabia",
+   "rms_filename": "",
+   "rms_map_id": 9,
+   "rms_mod_id": null,
+   "victory_type_id": 1,
+   "starting_age_id": 0,
+   "ending_age_id": 3,
+   "starting_resources_id": 0,
+   "difficulty_id": 0,
+   "rated": true,
+   "lobby_name": "",
+   "hidden_civs": false,
+   "team_together": true,
+   "lock_teams": true,
+   "treaty_length": 0,
+   "multiplayer": true,
+   "all_technologies": false
+  },
+  "map": {
+   "name": "Arabia",
+   "dimension": 120,
+   "forest_tile_ratio": 0.1302,
+   "water_tile_ratio": 0.0016,
+   "character": {
+    "openness": "open",
+    "water": "none",
+    "forest_ratio": 0.1302,
+    "water_ratio": 0.0016,
+    "tree_count": 2360,
+    "fish_count": 7,
+    "measured": true,
+    "basis": "forest cover 13% of 14,400 tiles, water 0%, 7 fish"
+   },
+   "high_ground_ratio": 0.2288,
+   "terrain": {
+    "dim": 120,
+    "rows": [
+     "18l1f2l6f70l23f",
+     "17l11f71l21f",
+     "16l11f73l20f",
+     "16l11f40l2f31l10f2l8f",
+     "15l10f43l4f29l8f4l7f",
+     "13l11f42l7f28l8f5l6f",
+     "15l8f40l10f29l7f4l7f",
+     "13l6f46l9f26l11f2l7f",
+     "14l4f45l12f33l2f5l5f",
+     "14l5f46l11f39l5f",
+     "15l3f45l10f43l4f",
+     "65l7f44l4f",
+     "65l8f45l2f",
+     "65l3f2l4f45l1f",
+     "57l1f7l1f6l1f47l",
+     "55l5f37l2f21l",
+     "54l7f35l5f19l",
+     "48l13f30l11f18l",
+     "48l13f31l9f19l",
+     "26l3f19l13f31l9f19l",
+     "23l8f16l10f36l10f17l",
+     "23l6f18l3f5l2f35l12f16l",
+     "23l7f17l3f1l3w40l3f1l4f18l",
+     "23l7f21l2w67l",
+     "23l6f91l",
+     "21l9f90l",
+     "21l9f90l",
+     "22l8f90l",
+     "22l8f90l",
+     "22l8f90l",
+     "25l7f88l",
+     "25l1f3l1f90l",
+     "29l1f90l",
+     "120l",
+     "81l1f38l",
+     "28l1f52l2f37l",
+     "23l2f2l5f49l3f36l",
+     "24l7f39l1f11l3f35l",
+     "23l7f27l6f4l4f11l3f35l",
+     "23l7f27l14f11l3f35l",
+     "21l10f27l12f10l6f34l",
+     "21l10f30l10f9l6f34l",
+     "19l10f32l10f9l6f34l",
+     "20l8f35l7f10l5f35l",
+     "1l1f2l1f2l3f11l9f15l1f1l1f15l7f10l7f33l",
+     "1l11f10l6f17l3f16l6f11l7f32l",
+     "10f13l4f17l5f16l5f12l6f10l4f18l",
+     "11f13l1f19l1f2l2f17l2f13l3f2l1f8l8f17l",
+     "12f35l2f33l1f11l10f16l",
+     "13f34l1f34l1f11l12f14l",
+     "11f71l1f14l8f15l",
+     "7f2l1f85l12f13l",
+     "3l4f2l1f88l6f16l",
+     "97l7f16l",
+     "101l2f17l",
+     "120l",
+     "120l",
+     "120l",
+     "120l",
+     "120l",
+     "11l1f108l",
+     "9l3f108l",
+     "9l3f45l2f2l1f58l",
+     "6l7f44l7f9l6f41l",
+     "3l9f44l8f10l1f1l3f41l",
+     "3l8f44l11f11l2f1l1f39l",
+     "3l9f43l9f13l3f40l",
+     "2l10f43l10f54l1f",
+     "3l9f42l11f52l3f",
+     "3l10f41l13f29l3f14l7f",
+     "2l7f2l1f47l8f28l1f4l1f12l7f",
+     "3l4f52l7f48l6f",
+     "3l3f53l3f2l1f32l3f12l8f",
+     "2l4f91l3f12l8f",
+     "112l8f",
+     "113l7f",
+     "114l6f",
+     "115l5f",
+     "88l1f26l5f",
+     "87l3f24l6f",
+     "87l4f24l5f",
+     "29l7f52l4f2l1f20l5f",
+     "28l5f2l1f52l7f21l1f2l1f",
+     "27l6f56l6f25l",
+     "26l8f86l",
+     "25l11f29l7f18l4w26l",
+     "24l12f17l1f10l10f14l1f1l5w25l",
+     "24l9f20l5f7l9f13l2f1l5w25l",
+     "24l7f21l6f6l10f14l1f2l4w25l",
+     "52l6f6l9f15l2f6l1f23l",
+     "51l6f7l9f17l6f24l",
+     "7l1f43l6f7l8f19l6f23l",
+     "5l3f43l7f6l8f19l5f17l4f3l",
+     "5l3f43l7f6l7f24l1f16l6f2l",
+     "3l5f43l7f6l2f2l2f45l2f3l",
+     "2l6f43l7f7l1f49l2f3l",
+     "6f47l5f7l1f54l",
+     "6f49l2f63l",
+     "7f113l",
+     "8f112l",
+     "4f116l",
+     "6f114l",
+     "8f112l",
+     "8f112l",
+     "2l5f113l",
+     "3l4f113l",
+     "1l7f70l2f40l",
+     "2l5f71l3f39l",
+     "6l1f69l7f37l",
+     "25l1f50l7f37l",
+     "25l3f48l8f28l7f1l",
+     "24l10f41l9f26l10f",
+     "22l12f44l6f27l9f",
+     "22l12f41l9f26l10f",
+     "21l12f41l10f25l11f",
+     "22l10f44l7f28l9f",
+     "23l4f49l6f30l8f",
+     "23l2f52l5f29l2f2l5f",
+     "77l5f33l4f1l",
+     "78l4f32l6f"
+    ]
+   },
+   "resource_counts": {
+    "gold": 36,
+    "stone": 24,
+    "berries": 12,
+    "hunt": 14,
+    "herdables": 14,
+    "relics": 5,
+    "fish": 7,
+    "trees": 2360
+   },
+   "species_counts": {
+    "berries": {
+     "Fruit Bush": 12
+    },
+    "hunt": {
+     "Deer": 14
+    },
+    "herdables": {
+     "Goose": 14
+    },
+    "fish": {
+     "Box Turtles": 2
+    }
+   },
+   "resources": {
+    "gold": [
+     [
+      35.5,
+      89.5
+     ],
+     [
+      35.5,
+      90.5
+     ],
+     [
+      36.5,
+      90.5
+     ],
+     [
+      34.5,
+      89.5
+     ],
+     [
+      34.5,
+      88.5
+     ],
+     [
+      35.5,
+      88.5
+     ],
+     [
+      36.5,
+      88.5
+     ],
+     [
+      107.5,
+      28.5
+     ],
+     [
+      107.5,
+      27.5
+     ],
+     [
+      106.5,
+      27.5
+     ],
+     [
+      108.5,
+      28.5
+     ],
+     [
+      108.5,
+      29.5
+     ],
+     [
+      108.5,
+      27.5
+     ],
+     [
+      106.5,
+      28.5
+     ],
+     [
+      61.5,
+      93.5
+     ],
+     [
+      62.5,
+      93.5
+     ],
+     [
+      62.5,
+      92.5
+     ],
+     [
+      61.5,
+      92.5
+     ],
+     [
+      110.5,
+      51.5
+     ],
+     [
+      110.5,
+      52.5
+     ],
+     [
+      109.5,
+      52.5
+     ],
+     [
+      110.5,
+      50.5
+     ],
+     [
+      12.5,
+      97.5
+     ],
+     [
+      12.5,
+      96.5
+     ],
+     [
+      11.5,
+      96.5
+     ],
+     [
+      11.5,
+      97.5
+     ],
+     [
+      88.5,
+      61.5
+     ],
+     [
+      87.5,
+      61.5
+     ],
+     [
+      88.5,
+      60.5
+     ],
+     [
+      87.5,
+      62.5
+     ],
+     [
+      47.5,
+      54.5
+     ],
+     [
+      48.5,
+      54.5
+     ],
+     [
+      48.5,
+      53.5
+     ],
+     [
+      50.5,
+      36.5
+     ],
+     [
+      50.5,
+      35.5
+     ],
+     [
+      49.5,
+      35.5
+     ]
+    ],
+    "stone": [
+     [
+      25.5,
+      106.5
+     ],
+     [
+      25.5,
+      107.5
+     ],
+     [
+      26.5,
+      107.5
+     ],
+     [
+      26.5,
+      106.5
+     ],
+     [
+      26.5,
+      105.5
+     ],
+     [
+      88.5,
+      17.5
+     ],
+     [
+      88.5,
+      16.5
+     ],
+     [
+      87.5,
+      17.5
+     ],
+     [
+      87.5,
+      18.5
+     ],
+     [
+      88.5,
+      18.5
+     ],
+     [
+      49.5,
+      79.5
+     ],
+     [
+      48.5,
+      79.5
+     ],
+     [
+      49.5,
+      78.5
+     ],
+     [
+      48.5,
+      78.5
+     ],
+     [
+      76.5,
+      45.5
+     ],
+     [
+      77.5,
+      45.5
+     ],
+     [
+      77.5,
+      46.5
+     ],
+     [
+      76.5,
+      46.5
+     ],
+     [
+      86.5,
+      106.5
+     ],
+     [
+      86.5,
+      107.5
+     ],
+     [
+      87.5,
+      106.5
+     ],
+     [
+      56.5,
+      11.5
+     ],
+     [
+      56.5,
+      10.5
+     ],
+     [
+      57.5,
+      10.5
+     ]
+    ],
+    "berries": [
+     [
+      50.5,
+      107.5
+     ],
+     [
+      50.5,
+      106.5
+     ],
+     [
+      51.5,
+      106.5
+     ],
+     [
+      50.5,
+      108.5
+     ],
+     [
+      49.5,
+      108.5
+     ],
+     [
+      51.5,
+      108.5
+     ],
+     [
+      84.5,
+      30.5
+     ],
+     [
+      85.5,
+      30.5
+     ],
+     [
+      84.5,
+      31.5
+     ],
+     [
+      85.5,
+      31.5
+     ],
+     [
+      83.5,
+      31.5
+     ],
+     [
+      83.5,
+      30.5
+     ]
+    ],
+    "hunt": [
+     [
+      57.5,
+      84.5
+     ],
+     [
+      57.5,
+      82.5
+     ],
+     [
+      56.5,
+      83.5
+     ],
+     [
+      112.5,
+      15.5
+     ],
+     [
+      111.5,
+      16.5
+     ],
+     [
+      112.5,
+      16.5
+     ],
+     [
+      43.5,
+      60.5
+     ],
+     [
+      44.5,
+      60.5
+     ],
+     [
+      44.5,
+      58.5
+     ],
+     [
+      43.5,
+      59.5
+     ],
+     [
+      80.5,
+      72.5
+     ],
+     [
+      80.5,
+      71.5
+     ],
+     [
+      81.5,
+      70.5
+     ],
+     [
+      81.5,
+      71.5
+     ]
+    ],
+    "herdables": [
+     [
+      31.5,
+      103.5
+     ],
+     [
+      98.5,
+      43.5
+     ],
+     [
+      31.5,
+      106.5
+     ],
+     [
+      98.5,
+      41.5
+     ],
+     [
+      35.5,
+      102.5
+     ],
+     [
+      96.5,
+      40.5
+     ],
+     [
+      43.5,
+      77.5
+     ],
+     [
+      42.5,
+      78.5
+     ],
+     [
+      18.5,
+      109.5
+     ],
+     [
+      19.5,
+      107.5
+     ],
+     [
+      85.5,
+      55.5
+     ],
+     [
+      87.5,
+      53.5
+     ],
+     [
+      90.5,
+      10.5
+     ],
+     [
+      88.5,
+      12.5
+     ]
+    ],
+    "relics": [
+     [
+      54.5,
+      52.5
+     ],
+     [
+      12.5,
+      84.5
+     ],
+     [
+      66.5,
+      81.5
+     ],
+     [
+      67.5,
+      19.5
+     ],
+     [
+      91.5,
+      66.5
+     ]
+    ],
+    "fish": [
+     [
+      91,
+      86
+     ],
+     [
+      90,
+      85
+     ],
+     [
+      94,
+      87
+     ],
+     [
+      51,
+      22
+     ],
+     [
+      91,
+      88
+     ],
+     [
+      90.5,
+      86.5
+     ],
+     [
+      52.5,
+      23.5
+     ]
+    ]
+   }
+  },
+  "players": [
+   {
+    "number": 1,
+    "name": "T90Official",
+    "profile_id": 197930,
+    "civilization": "Romans",
+    "civilization_id": 43,
+    "civ_facts": [],
+    "color_id": 1,
+    "team_id": 2,
+    "rating": 2496,
+    "rank": 103,
+    "winner": true,
+    "resign_time_ms": null,
+    "is_pov": true
+   },
+   {
+    "number": 2,
+    "name": "Wingardium Leviosa",
+    "profile_id": 243785,
+    "civilization": "Sicilians",
+    "civilization_id": 37,
+    "civ_facts": [],
+    "color_id": 0,
+    "team_id": 3,
+    "rating": 1892,
+    "rank": 1146,
+    "winner": false,
+    "resign_time_ms": 1684215,
+    "is_pov": false
+   }
+  ],
+  "is_1v1": true,
+  "winner_basis": "resign_all",
+  "accounting": {
+   "total_ops": 253832,
+   "op_counts": {
+    "SYNC": 125425,
+    "VIEWLOCK": 125425,
+    "CHAT": 8,
+    "ACTION": 2973,
+    "POSTGAME": 1
+   },
+   "actions_total": 2973,
+   "action_counts": {
+    "GAME": 3,
+    "DE_QUEUE": 213,
+    "BUILD": 113,
+    "MOVE": 1559,
+    "GATHER_POINT": 268,
+    "ORDER": 428,
+    "STANCE": 43,
+    "FOLLOW": 36,
+    "DE_107_A": 3,
+    "UNGARRISON": 45,
+    "SPECIAL": 73,
+    "RESEARCH": 37,
+    "WALL": 30,
+    "DELETE": 17,
+    "PATROL": 20,
+    "BACK_TO_WORK": 6,
+    "FORMATION": 28,
+    "STOP": 40,
+    "REPAIR": 2,
+    "DE_AUTOSCOUT": 1,
+    "DE_MULTI_GATHERPOINT": 5,
+    "ATTACK_GROUND": 2,
+    "RESIGN": 1
+   },
+   "actions_with_undecoded_payload": {},
+   "camera_points_total": 125425,
+   "camera_points_kept": 7339,
+   "chat_total": 8,
+   "postgame_present": true
+  }
+ },
+ "catalog": [
+  {
+   "id": "feudal_click",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "feudal_reached",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "castle_click",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "castle_reached",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "imperial_click",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "imperial_reached",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "pop_at_feudal_click",
+   "category": "opening",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "pop_at_castle_click",
+   "category": "opening",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "feudal_efficiency_delta",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": [
+    20,
+    60
+   ],
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "loom_time",
+   "category": "opening",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "loom_before_feudal",
+   "category": "opening",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "opening_strategy",
+   "category": "opening",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_military_unit",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_barracks",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_range",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_stable",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_mill",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_lumber_camp",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_mining_camp",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_dock",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_house",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "houses_before_feudal",
+   "category": "opening",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_scout_command",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_wall",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "wall_tiles_before_castle",
+   "category": "opening",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "second_town_center",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "dark_age_idle_gap",
+   "category": "opening",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "villagers_trained",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "villagers"
+  },
+  {
+   "id": "villagers_at_20min",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "villagers"
+  },
+  {
+   "id": "villager_rate_dark_age",
+   "category": "economy",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "villagers"
+  },
+  {
+   "id": "tc_idle_dark_age",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": [
+    15,
+    45
+   ],
+   "pov_only": false,
+   "group": "town_centers"
+  },
+  {
+   "id": "tc_utilization_total",
+   "category": "economy",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": [
+    85,
+    65
+   ],
+   "pov_only": false,
+   "group": "town_centers"
+  },
+  {
+   "id": "villager_rate_per_tc",
+   "category": "economy",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": [
+    2,
+    1.5
+   ],
+   "pov_only": false,
+   "group": "villagers"
+  },
+  {
+   "id": "town_center_count",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "town_centers"
+  },
+  {
+   "id": "third_town_center",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "town_centers"
+  },
+  {
+   "id": "wheelbarrow_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "eco_tech"
+  },
+  {
+   "id": "hand_cart_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "eco_tech"
+  },
+  {
+   "id": "horse_collar_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "double_bit_axe_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "wood"
+  },
+  {
+   "id": "gold_mining_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "gold_stone"
+  },
+  {
+   "id": "eco_techs_researched",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "eco_tech"
+  },
+  {
+   "id": "farms_built",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "first_farm",
+   "category": "economy",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "farms_before_horse_collar",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "market_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "market_transactions",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "market_volume",
+   "category": "economy",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "market_first_use",
+   "category": "economy",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "market_sells",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "market_buys",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "spend_total",
+   "category": "economy",
+   "unit": "resources",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "spending"
+  },
+  {
+   "id": "spend_food",
+   "category": "economy",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "spending"
+  },
+  {
+   "id": "spend_wood",
+   "category": "economy",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "spending"
+  },
+  {
+   "id": "spend_gold",
+   "category": "economy",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "spending"
+  },
+  {
+   "id": "spend_stone",
+   "category": "economy",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "spending"
+  },
+  {
+   "id": "spend_rate",
+   "category": "economy",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "spending"
+  },
+  {
+   "id": "eco_spend_share",
+   "category": "economy",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "spending"
+  },
+  {
+   "id": "eco_military_ratio_15min",
+   "category": "economy",
+   "unit": "ratio",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "spending"
+  },
+  {
+   "id": "fishing_ships_trained",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "naval"
+  },
+  {
+   "id": "eco_buildings_built",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "general"
+  },
+  {
+   "id": "houses_built",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "housing"
+  },
+  {
+   "id": "early_supply_buffer",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "housing"
+  },
+  {
+   "id": "military_units_trained",
+   "category": "military",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "military_spend",
+   "category": "military",
+   "unit": "resources",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "first_military_building",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "production"
+  },
+  {
+   "id": "military_buildings_total",
+   "category": "military",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "production"
+  },
+  {
+   "id": "military_buildings_at_castle",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "production"
+  },
+  {
+   "id": "composition_diversity",
+   "category": "military",
+   "unit": "ratio",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "dominant_unit_class",
+   "category": "military",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "dominant_unit",
+   "category": "military",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "infantry_trained",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "archers_trained",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "cavalry_trained",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "siege_trained",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "monks_trained",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "warships_trained",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "naval"
+  },
+  {
+   "id": "gunpowder_trained",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "trebuchets_trained",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "first_siege",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "siege_workshop"
+  },
+  {
+   "id": "blacksmith_upgrades",
+   "category": "military",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "blacksmith"
+  },
+  {
+   "id": "first_blacksmith_upgrade",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "blacksmith"
+  },
+  {
+   "id": "attack_upgrades_20min",
+   "category": "military",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "blacksmith"
+  },
+  {
+   "id": "armor_upgrades_20min",
+   "category": "military",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "blacksmith"
+  },
+  {
+   "id": "upgrade_lag_dominant_line",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "blacksmith"
+  },
+  {
+   "id": "unit_line_upgrades",
+   "category": "military",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "blacksmith"
+  },
+  {
+   "id": "university_techs",
+   "category": "military",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "university"
+  },
+  {
+   "id": "ballistics_time",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "university"
+  },
+  {
+   "id": "bloodlines_time",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "stable"
+  },
+  {
+   "id": "thumb_ring_time",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "archery"
+  },
+  {
+   "id": "castles_built",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "production"
+  },
+  {
+   "id": "first_castle",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "production"
+  },
+  {
+   "id": "tech_switches",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "army_value_before_first_fight",
+   "category": "military",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "production_intensity_castle_age",
+   "category": "military",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "production"
+  },
+  {
+   "id": "fights_count",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_fight",
+   "category": "combat",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "total_fight_time",
+   "category": "combat",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "fight_command_share",
+   "category": "combat",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "apm_in_fights",
+   "category": "combat",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "eco_actions_during_fights",
+   "category": "combat",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "formations_set",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "preferred_formation",
+   "category": "combat",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "stance_changes",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "patrol_commands",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "attack_ground_commands",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "attack_move_commands",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "garrison_commands",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "ungarrison_commands",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "back_to_work_commands",
+   "category": "combat",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "deletions",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "stop_commands",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "raids_suffered",
+   "category": "combat",
+   "unit": "count",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "raid_response_time",
+   "category": "combat",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": [
+    5,
+    15
+   ],
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "raids_initiated",
+   "category": "combat",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "micro_intensity",
+   "category": "combat",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "army_matchup",
+   "category": "combat",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "army_matchup_margin",
+   "category": "combat",
+   "unit": "ratio",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "missing_upgrade",
+   "category": "combat",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "missing_upgrade_gain",
+   "category": "combat",
+   "unit": "ratio",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "upgrade_deficit_family",
+   "category": "combat",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "fights_on_low_ground",
+   "category": "combat",
+   "unit": "count",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "fight_elevation_delta",
+   "category": "combat",
+   "unit": "ratio",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "forward_buildings",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "deepest_forward_building",
+   "category": "map_control",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "building_spread",
+   "category": "map_control",
+   "unit": "tiles",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "expansions_claimed",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "map_command_coverage",
+   "category": "map_control",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "enemy_half_presence",
+   "category": "map_control",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "scout_coverage_5min",
+   "category": "map_control",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "scout_commands_5min",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_enemy_base_look",
+   "category": "map_control",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "wall_tiles_total",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "palisade_tiles",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "stone_wall_tiles",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "gates_built",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "towers_built",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "forward_towers",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "wall_segments",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "avg_wall_segment_tiles",
+   "category": "map_control",
+   "unit": "ratio",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "nearest_gold_distance",
+   "category": "map_control",
+   "unit": "tiles",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "nearest_stone_distance",
+   "category": "map_control",
+   "unit": "tiles",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "hunt_nearby",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "camera_coverage",
+   "category": "map_control",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": true,
+   "group": null
+  },
+  {
+   "id": "camera_home_share",
+   "category": "map_control",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": true,
+   "group": null
+  },
+  {
+   "id": "camera_on_fights",
+   "category": "map_control",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": true,
+   "group": null
+  },
+  {
+   "id": "camera_entropy",
+   "category": "map_control",
+   "unit": "ratio",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": true,
+   "group": null
+  },
+  {
+   "id": "gold_near_start",
+   "category": "map_control",
+   "unit": "resources",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "stone_near_start",
+   "category": "map_control",
+   "unit": "resources",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "food_objects_near_start",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "mining_camp_distance",
+   "category": "map_control",
+   "unit": "tiles",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "mill_distance",
+   "category": "map_control",
+   "unit": "tiles",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "map_character",
+   "category": "map_control",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "map_water",
+   "category": "map_control",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_aggression",
+   "category": "tempo",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "aggression_balance",
+   "category": "tempo",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "fights_initiated_share",
+   "category": "tempo",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "longest_inactivity",
+   "category": "tempo",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "median_action_gap",
+   "category": "tempo",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "castle_power_spike_use",
+   "category": "tempo",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "imperial_power_spike_use",
+   "category": "tempo",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "villagers_during_fights",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "defensive_investment",
+   "category": "tempo",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "playstyle",
+   "category": "tempo",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "resign_context",
+   "category": "tempo",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "gg_etiquette",
+   "category": "tempo",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "chat_messages",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "flares_used",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "game_pauses",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "actions_total",
+   "category": "mechanics",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "apm",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "eapm",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "apm_efficiency",
+   "category": "mechanics",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "peak_apm_minute",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "apm_growth",
+   "category": "mechanics",
+   "unit": "ratio",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "avg_selection_size",
+   "category": "mechanics",
+   "unit": "ratio",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "max_selection_size",
+   "category": "mechanics",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "production_batch_size",
+   "category": "mechanics",
+   "unit": "ratio",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "shift_queue_share",
+   "category": "mechanics",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "gather_points_set",
+   "category": "mechanics",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "gather_points_to_target",
+   "category": "mechanics",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "gather_points_to_resource",
+   "category": "mechanics",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "primary_gather_point_target",
+   "category": "mechanics",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "move_vs_action_discipline",
+   "category": "mechanics",
+   "unit": "percent",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "actions_in_bursts",
+   "category": "mechanics",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "camera_jumps_per_min",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": true,
+   "group": null
+  },
+  {
+   "id": "offscreen_commands",
+   "category": "mechanics",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": true,
+   "group": null
+  },
+  {
+   "id": "dark_age_apm",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "actions_per_fight",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "command_type_breadth",
+   "category": "mechanics",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_tower",
+   "category": "opening",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "feudal_military_buildings",
+   "category": "opening",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "pre_feudal_wall_tiles",
+   "category": "opening",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "opening_wall_style",
+   "category": "opening",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_sheep_task",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "first_boar_lure",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "first_deer_task",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "first_berry_task",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "boars_taken",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "deer_taken",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "herdables_worked",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "lumber_camps_built",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "wood"
+  },
+  {
+   "id": "mining_camps_built",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "gold_stone"
+  },
+  {
+   "id": "docks_built",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "naval"
+  },
+  {
+   "id": "farms_before_castle",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "villager_rate_feudal",
+   "category": "economy",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "villagers"
+  },
+  {
+   "id": "villager_rate_castle",
+   "category": "economy",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "villagers"
+  },
+  {
+   "id": "eco_rebound_after_raids",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "general"
+  },
+  {
+   "id": "army_value_10min",
+   "category": "military",
+   "unit": "resources",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "army_value_15min",
+   "category": "military",
+   "unit": "resources",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "army_value_20min",
+   "category": "military",
+   "unit": "resources",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "military_added_feudal",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "military_added_castle",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "military_added_imperial",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "trash_units_trained",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "trash_army_share",
+   "category": "military",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "composition"
+  },
+  {
+   "id": "barracks_built",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "production"
+  },
+  {
+   "id": "ranges_built",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "archery"
+  },
+  {
+   "id": "stables_built",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "stable"
+  },
+  {
+   "id": "siege_workshops_built",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "siege_workshop"
+  },
+  {
+   "id": "first_monastery",
+   "category": "military",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "monastery"
+  },
+  {
+   "id": "fights_per_10min",
+   "category": "combat",
+   "unit": "ratio",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "fight_location_bias",
+   "category": "combat",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "disengage_moves",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "garrisons_during_raids",
+   "category": "combat",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "town_bell_uses",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "repair_commands",
+   "category": "combat",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "attack_ground_per_siege",
+   "category": "combat",
+   "unit": "ratio",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_raid_suffered",
+   "category": "combat",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_raid_initiated",
+   "category": "combat",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "gold_control_share",
+   "category": "map_control",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "hunt_control_share",
+   "category": "map_control",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "camps_avg_distance",
+   "category": "map_control",
+   "unit": "tiles",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "forward_wall_tiles",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "nearest_berries_distance",
+   "category": "map_control",
+   "unit": "tiles",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "fights_feudal",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "fights_castle",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "fights_imperial",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "raids_suffered_feudal",
+   "category": "tempo",
+   "unit": "count",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "pressure_minutes",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "reinforce_delay",
+   "category": "tempo",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "age_spend_feudal",
+   "category": "tempo",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "age_spend_castle",
+   "category": "tempo",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "age_spend_imperial",
+   "category": "tempo",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "apm_feudal",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "apm_castle",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "apm_imperial",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "apm_variability",
+   "category": "mechanics",
+   "unit": "ratio",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "camera_pan_share",
+   "category": "mechanics",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": true,
+   "group": null
+  },
+  {
+   "id": "first_command_time",
+   "category": "mechanics",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "feudal_transition_apm",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "heavy_plow_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "crop_rotation_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "food"
+  },
+  {
+   "id": "bow_saw_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "wood"
+  },
+  {
+   "id": "two_man_saw_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "wood"
+  },
+  {
+   "id": "gold_shaft_mining_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "gold_stone"
+  },
+  {
+   "id": "stone_mining_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "gold_stone"
+  },
+  {
+   "id": "guilds_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "banking_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "coinage_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "caravan_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "husbandry_time",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "stable"
+  },
+  {
+   "id": "town_watch_time",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "general"
+  },
+  {
+   "id": "forging_time",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "blacksmith"
+  },
+  {
+   "id": "fletching_time",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "blacksmith"
+  },
+  {
+   "id": "bodkin_arrow_time",
+   "category": "military",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "blacksmith"
+  },
+  {
+   "id": "eco_upgrades_by_castle",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "eco_tech"
+  },
+  {
+   "id": "eco_upgrades_total",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "eco_tech"
+  },
+  {
+   "id": "first_market",
+   "category": "economy",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "first_university",
+   "category": "military",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "university"
+  },
+  {
+   "id": "university_tech_count",
+   "category": "military",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "university"
+  },
+  {
+   "id": "blacksmith_count",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "blacksmith"
+  },
+  {
+   "id": "first_siege_workshop",
+   "category": "military",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "siege_workshop"
+  },
+  {
+   "id": "longest_idle_gap",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "town_centers"
+  },
+  {
+   "id": "idle_gaps_over_30s",
+   "category": "economy",
+   "unit": "count",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "town_centers"
+  },
+  {
+   "id": "first_five_min_commands",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "general"
+  },
+  {
+   "id": "extra_tc_count",
+   "category": "economy",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "town_centers"
+  },
+  {
+   "id": "first_extra_tc_time",
+   "category": "economy",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "town_centers"
+  },
+  {
+   "id": "first_monk_time",
+   "category": "military",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "monastery"
+  },
+  {
+   "id": "first_siege_unit",
+   "category": "military",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "siege_workshop"
+  },
+  {
+   "id": "delete_commands",
+   "category": "mechanics",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "median_selection_size",
+   "category": "mechanics",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "commands_per_fight",
+   "category": "tempo",
+   "unit": "ratio",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "long_lulls",
+   "category": "tempo",
+   "unit": "count",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "tribute_sent_total",
+   "category": "economy",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "tribute_received_total",
+   "category": "economy",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "tribute_net",
+   "category": "economy",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "first_tribute_sent",
+   "category": "economy",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "trade_units_trained",
+   "category": "economy",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "first_trade_unit",
+   "category": "economy",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "market"
+  },
+  {
+   "id": "first_relic_touch",
+   "category": "map_control",
+   "unit": "duration",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "relic_commands",
+   "category": "map_control",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "first_gate",
+   "category": "map_control",
+   "unit": "duration",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "monastery_techs",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "monastery"
+  },
+  {
+   "id": "techs_feudal_age",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "techs_castle_age",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "techs_imperial_age",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "techs_total",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "ally_fight_participation",
+   "category": "combat",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "flares_sent",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "attack_move_share",
+   "category": "combat",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "formation_types_used",
+   "category": "mechanics",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "apm_peak_minute",
+   "category": "mechanics",
+   "unit": "per_min",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "team_role",
+   "category": "map_control",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "nearest_enemy_distance",
+   "category": "map_control",
+   "unit": "tiles",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "age_spend_dark",
+   "category": "tempo",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "military_added_dark",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "military_spend_feudal_age",
+   "category": "military",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "military_spend_castle_age",
+   "category": "military",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "military_spend_imperial_age",
+   "category": "military",
+   "unit": "resources",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "buildings_dark_age",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "buildings_feudal_age",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "buildings_castle_age",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "buildings_imperial_age",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "villagers_per_tc_spread",
+   "category": "economy",
+   "unit": "count",
+   "direction": -1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "town_centers"
+  },
+  {
+   "id": "production_buildings_used",
+   "category": "military",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": "army_value"
+  },
+  {
+   "id": "research_buildings_used",
+   "category": "tempo",
+   "unit": "count",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "attributed_production_share",
+   "category": "mechanics",
+   "unit": "percent",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "build_order",
+   "category": "opening",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "build_order_adherence",
+   "category": "opening",
+   "unit": "percent",
+   "direction": 1,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  },
+  {
+   "id": "build_order_first_gap",
+   "category": "opening",
+   "unit": "text",
+   "direction": 0,
+   "thresholds": null,
+   "pov_only": false,
+   "group": null
+  }
+ ],
+ "categories": [
+  "opening",
+  "economy",
+  "military",
+  "combat",
+  "map_control",
+  "tempo",
+  "mechanics"
+ ],
+ "players": {
+  "1": {
+   "metrics": {
+    "feudal_click": {
+     "value": 389.9
+    },
+    "feudal_reached": {
+     "value": 519.9
+    },
+    "castle_click": {
+     "value": 1058.8
+    },
+    "castle_reached": {
+     "value": 1218.8
+    },
+    "imperial_click": {
+     "value": null
+    },
+    "imperial_reached": {
+     "value": null
+    },
+    "pop_at_feudal_click": {
+     "value": 20
+    },
+    "pop_at_castle_click": {
+     "value": 58
+    },
+    "feudal_efficiency_delta": {
+     "value": 0
+    },
+    "loom_time": {
+     "value": 392.1
+    },
+    "loom_before_feudal": {
+     "value": "after"
+    },
+    "opening_strategy": {
+     "value": "scouts"
+    },
+    "first_military_unit": {
+     "value": 573.7
+    },
+    "first_barracks": {
+     "value": 472.8
+    },
+    "first_range": {
+     "value": 719.2
+    },
+    "first_stable": {
+     "value": 534.1
+    },
+    "first_mill": {
+     "value": 326.9
+    },
+    "first_lumber_camp": {
+     "value": 113.2
+    },
+    "first_mining_camp": {
+     "value": 733.6
+    },
+    "first_dock": {
+     "value": null
+    },
+    "first_house": {
+     "value": 1.6
+    },
+    "houses_before_feudal": {
+     "value": 3
+    },
+    "first_scout_command": {
+     "value": 3.4
+    },
+    "first_wall": {
+     "value": 485
+    },
+    "wall_tiles_before_castle": {
+     "value": 39
+    },
+    "second_town_center": {
+     "value": 1244.6
+    },
+    "dark_age_idle_gap": {
+     "value": 8.5
+    },
+    "villagers_trained": {
+     "value": 78
+    },
+    "villagers_at_20min": {
+     "value": 42
+    },
+    "villager_rate_dark_age": {
+     "value": 2.46
+    },
+    "tc_idle_dark_age": {
+     "value": 0
+    },
+    "tc_utilization_total": {
+     "value": 100
+    },
+    "villager_rate_per_tc": {
+     "value": 2.16
+    },
+    "town_center_count": {
+     "value": 3
+    },
+    "third_town_center": {
+     "value": 1442.3
+    },
+    "wheelbarrow_time": {
+     "value": 1166.6
+    },
+    "hand_cart_time": {
+     "value": 1585.3
+    },
+    "horse_collar_time": {
+     "value": 581
+    },
+    "double_bit_axe_time": {
+     "value": 547.7
+    },
+    "gold_mining_time": {
+     "value": 1120.7
+    },
+    "eco_techs_researched": {
+     "value": 12
+    },
+    "farms_built": {
+     "value": 27
+    },
+    "first_farm": {
+     "value": 595.7
+    },
+    "farms_before_horse_collar": {
+     "value": 0
+    },
+    "market_time": {
+     "value": null
+    },
+    "market_transactions": {
+     "value": 0
+    },
+    "market_volume": {
+     "value": 0
+    },
+    "market_first_use": {
+     "value": null
+    },
+    "market_sells": {
+     "value": 0
+    },
+    "market_buys": {
+     "value": 0
+    },
+    "spend_total": {
+     "value": 19166
+    },
+    "spend_food": {
+     "value": 8850
+    },
+    "spend_wood": {
+     "value": 7086
+    },
+    "spend_gold": {
+     "value": 3030
+    },
+    "spend_stone": {
+     "value": 200
+    },
+    "spend_rate": {
+     "value": 682.8
+    },
+    "eco_spend_share": {
+     "value": 59.8
+    },
+    "eco_military_ratio_15min": {
+     "value": 2.24
+    },
+    "fishing_ships_trained": {
+     "value": 0
+    },
+    "eco_buildings_built": {
+     "value": 51
+    },
+    "houses_built": {
+     "value": 18
+    },
+    "early_supply_buffer": {
+     "value": 0
+    },
+    "military_units_trained": {
+     "value": 43
+    },
+    "military_spend": {
+     "value": 7696
+    },
+    "first_military_building": {
+     "value": 472.8
+    },
+    "military_buildings_total": {
+     "value": 6
+    },
+    "military_buildings_at_castle": {
+     "value": 4
+    },
+    "composition_diversity": {
+     "value": 1.04
+    },
+    "dominant_unit_class": {
+     "value": "archer"
+    },
+    "dominant_unit": {
+     "value": "Archer"
+    },
+    "infantry_trained": {
+     "value": 0
+    },
+    "archers_trained": {
+     "value": 34
+    },
+    "cavalry_trained": {
+     "value": 5
+    },
+    "siege_trained": {
+     "value": 2
+    },
+    "monks_trained": {
+     "value": 2
+    },
+    "warships_trained": {
+     "value": 0
+    },
+    "gunpowder_trained": {
+     "value": null,
+     "na_reason": "civ"
+    },
+    "trebuchets_trained": {
+     "value": 0
+    },
+    "first_siege": {
+     "value": 1371.8
+    },
+    "blacksmith_upgrades": {
+     "value": 5
+    },
+    "first_blacksmith_upgrade": {
+     "value": 853.6
+    },
+    "attack_upgrades_20min": {
+     "value": 2
+    },
+    "armor_upgrades_20min": {
+     "value": 1
+    },
+    "upgrade_lag_dominant_line": {
+     "value": -172.5
+    },
+    "unit_line_upgrades": {
+     "value": 2
+    },
+    "university_techs": {
+     "value": 1
+    },
+    "ballistics_time": {
+     "value": 1624.9
+    },
+    "bloodlines_time": {
+     "value": null
+    },
+    "thumb_ring_time": {
+     "value": null,
+     "na_reason": "civ"
+    },
+    "castles_built": {
+     "value": 0
+    },
+    "first_castle": {
+     "value": null
+    },
+    "tech_switches": {
+     "value": 1
+    },
+    "army_value_before_first_fight": {
+     "value": 160
+    },
+    "production_intensity_castle_age": {
+     "value": 2.84
+    },
+    "fights_count": {
+     "value": 9
+    },
+    "first_fight": {
+     "value": 614.5
+    },
+    "total_fight_time": {
+     "value": 104.2
+    },
+    "fight_command_share": {
+     "value": 30.7
+    },
+    "apm_in_fights": {
+     "value": 52.9
+    },
+    "eco_actions_during_fights": {
+     "value": 11
+    },
+    "formations_set": {
+     "value": 28
+    },
+    "preferred_formation": {
+     "value": "box"
+    },
+    "stance_changes": {
+     "value": 38
+    },
+    "patrol_commands": {
+     "value": 18
+    },
+    "attack_ground_commands": {
+     "value": 0
+    },
+    "attack_move_commands": {
+     "value": 0
+    },
+    "garrison_commands": {
+     "value": 16
+    },
+    "ungarrison_commands": {
+     "value": 23
+    },
+    "back_to_work_commands": {
+     "value": 5
+    },
+    "deletions": {
+     "value": 11
+    },
+    "stop_commands": {
+     "value": 25
+    },
+    "raids_suffered": {
+     "value": 0
+    },
+    "raid_response_time": {
+     "value": null
+    },
+    "raids_initiated": {
+     "value": 10
+    },
+    "micro_intensity": {
+     "value": 7.6
+    },
+    "army_matchup": {
+     "value": "theirs"
+    },
+    "army_matchup_margin": {
+     "value": -25.4
+    },
+    "missing_upgrade": {
+     "value": "Ring Archer Armor"
+    },
+    "missing_upgrade_gain": {
+     "value": 24.8
+    },
+    "upgrade_deficit_family": {
+     "value": "ranged_armor"
+    },
+    "fights_on_low_ground": {
+     "value": 0
+    },
+    "fight_elevation_delta": {
+     "value": 0.06
+    },
+    "forward_buildings": {
+     "value": 1
+    },
+    "deepest_forward_building": {
+     "value": 49.9
+    },
+    "building_spread": {
+     "value": 14.4
+    },
+    "expansions_claimed": {
+     "value": 0
+    },
+    "map_command_coverage": {
+     "value": 63.2
+    },
+    "enemy_half_presence": {
+     "value": 65.9
+    },
+    "scout_coverage_5min": {
+     "value": 12.5
+    },
+    "scout_commands_5min": {
+     "value": 42
+    },
+    "first_enemy_base_look": {
+     "value": 384.8
+    },
+    "wall_tiles_total": {
+     "value": 43
+    },
+    "palisade_tiles": {
+     "value": 43
+    },
+    "stone_wall_tiles": {
+     "value": 0
+    },
+    "gates_built": {
+     "value": 0
+    },
+    "towers_built": {
+     "value": 0
+    },
+    "forward_towers": {
+     "value": 0
+    },
+    "wall_segments": {
+     "value": 21
+    },
+    "avg_wall_segment_tiles": {
+     "value": 2.05
+    },
+    "nearest_gold_distance": {
+     "value": 10.1
+    },
+    "nearest_stone_distance": {
+     "value": 14.6
+    },
+    "hunt_nearby": {
+     "value": 0
+    },
+    "camera_coverage": {
+     "value": 53.5
+    },
+    "camera_home_share": {
+     "value": 54.1
+    },
+    "camera_on_fights": {
+     "value": 59.5
+    },
+    "camera_entropy": {
+     "value": 4.14
+    },
+    "gold_near_start": {
+     "value": 5600
+    },
+    "stone_near_start": {
+     "value": 1750
+    },
+    "food_objects_near_start": {
+     "value": 9
+    },
+    "mining_camp_distance": {
+     "value": 2.5
+    },
+    "mill_distance": {
+     "value": 1.6
+    },
+    "map_character": {
+     "value": "open"
+    },
+    "map_water": {
+     "value": "none"
+    },
+    "first_aggression": {
+     "value": 532.1
+    },
+    "aggression_balance": {
+     "value": 52.4
+    },
+    "fights_initiated_share": {
+     "value": 22.2
+    },
+    "longest_inactivity": {
+     "value": 11.4
+    },
+    "median_action_gap": {
+     "value": 0.81
+    },
+    "castle_power_spike_use": {
+     "value": 113.2
+    },
+    "imperial_power_spike_use": {
+     "value": null
+    },
+    "villagers_during_fights": {
+     "value": 5
+    },
+    "defensive_investment": {
+     "value": 86
+    },
+    "playstyle": {
+     "value": "boom"
+    },
+    "resign_context": {
+     "value": "did_not_resign"
+    },
+    "gg_etiquette": {
+     "value": "said_gg"
+    },
+    "chat_messages": {
+     "value": 4
+    },
+    "flares_used": {
+     "value": 0
+    },
+    "game_pauses": {
+     "value": 1
+    },
+    "actions_total": {
+     "value": 1439
+    },
+    "apm": {
+     "value": 51.3
+    },
+    "eapm": {
+     "value": 43.2
+    },
+    "apm_efficiency": {
+     "value": 84.3
+    },
+    "peak_apm_minute": {
+     "value": 78
+    },
+    "apm_growth": {
+     "value": 1.08
+    },
+    "avg_selection_size": {
+     "value": 4.2
+    },
+    "max_selection_size": {
+     "value": 14
+    },
+    "production_batch_size": {
+     "value": 1.16
+    },
+    "shift_queue_share": {
+     "value": 9.6
+    },
+    "gather_points_set": {
+     "value": 118
+    },
+    "gather_points_to_target": {
+     "value": 71.7
+    },
+    "gather_points_to_resource": {
+     "value": 46.6
+    },
+    "primary_gather_point_target": {
+     "value": "building"
+    },
+    "move_vs_action_discipline": {
+     "value": 75.7
+    },
+    "actions_in_bursts": {
+     "value": 36.4
+    },
+    "camera_jumps_per_min": {
+     "value": 15.5
+    },
+    "offscreen_commands": {
+     "value": 20.4
+    },
+    "dark_age_apm": {
+     "value": 50.2
+    },
+    "actions_per_fight": {
+     "value": 3
+    },
+    "command_type_breadth": {
+     "value": 20
+    },
+    "first_tower": {
+     "value": null
+    },
+    "feudal_military_buildings": {
+     "value": 4
+    },
+    "pre_feudal_wall_tiles": {
+     "value": 0
+    },
+    "opening_wall_style": {
+     "value": "partial"
+    },
+    "first_sheep_task": {
+     "value": 19.1
+    },
+    "first_boar_lure": {
+     "value": null,
+     "na_reason": "unobservable"
+    },
+    "first_deer_task": {
+     "value": 139.6
+    },
+    "first_berry_task": {
+     "value": 301.1
+    },
+    "boars_taken": {
+     "value": 0
+    },
+    "deer_taken": {
+     "value": 7
+    },
+    "herdables_worked": {
+     "value": 7
+    },
+    "lumber_camps_built": {
+     "value": 4
+    },
+    "mining_camps_built": {
+     "value": 1
+    },
+    "docks_built": {
+     "value": 0
+    },
+    "farms_before_castle": {
+     "value": 15
+    },
+    "villager_rate_feudal": {
+     "value": 1.89
+    },
+    "villager_rate_castle": {
+     "value": 5.03
+    },
+    "eco_rebound_after_raids": {
+     "value": null
+    },
+    "army_value_10min": {
+     "value": 160
+    },
+    "army_value_15min": {
+     "value": 810
+    },
+    "army_value_20min": {
+     "value": 1510
+    },
+    "military_added_feudal": {
+     "value": 21
+    },
+    "military_added_castle": {
+     "value": 22
+    },
+    "military_added_imperial": {
+     "value": null
+    },
+    "trash_units_trained": {
+     "value": 6
+    },
+    "trash_army_share": {
+     "value": 14
+    },
+    "barracks_built": {
+     "value": 1
+    },
+    "ranges_built": {
+     "value": 2
+    },
+    "stables_built": {
+     "value": 1
+    },
+    "siege_workshops_built": {
+     "value": 1
+    },
+    "first_monastery": {
+     "value": 1411.4
+    },
+    "fights_per_10min": {
+     "value": 3.21
+    },
+    "fight_location_bias": {
+     "value": 73.7
+    },
+    "disengage_moves": {
+     "value": 8
+    },
+    "garrisons_during_raids": {
+     "value": null
+    },
+    "town_bell_uses": {
+     "value": 0
+    },
+    "repair_commands": {
+     "value": 1
+    },
+    "attack_ground_per_siege": {
+     "value": 0
+    },
+    "first_raid_suffered": {
+     "value": null
+    },
+    "first_raid_initiated": {
+     "value": 714.7
+    },
+    "gold_control_share": {
+     "value": 33.3
+    },
+    "hunt_control_share": {
+     "value": 70
+    },
+    "camps_avg_distance": {
+     "value": 14.8
+    },
+    "forward_wall_tiles": {
+     "value": 0
+    },
+    "nearest_berries_distance": {
+     "value": 12.3
+    },
+    "fights_feudal": {
+     "value": 6
+    },
+    "fights_castle": {
+     "value": 3
+    },
+    "fights_imperial": {
+     "value": null
+    },
+    "raids_suffered_feudal": {
+     "value": 0
+    },
+    "pressure_minutes": {
+     "value": 20
+    },
+    "reinforce_delay": {
+     "value": 25.5
+    },
+    "age_spend_feudal": {
+     "value": 8018
+    },
+    "age_spend_castle": {
+     "value": 9145
+    },
+    "age_spend_imperial": {
+     "value": null
+    },
+    "apm_feudal": {
+     "value": 49.4
+    },
+    "apm_castle": {
+     "value": 55
+    },
+    "apm_imperial": {
+     "value": null
+    },
+    "apm_variability": {
+     "value": 0.23
+    },
+    "camera_pan_share": {
+     "value": 65.3
+    },
+    "first_command_time": {
+     "value": 0.7
+    },
+    "feudal_transition_apm": {
+     "value": 51.2
+    },
+    "heavy_plow_time": {
+     "value": 1272.9
+    },
+    "crop_rotation_time": {
+     "value": null
+    },
+    "bow_saw_time": {
+     "value": 1230.6
+    },
+    "two_man_saw_time": {
+     "value": null,
+     "na_reason": "civ"
+    },
+    "gold_shaft_mining_time": {
+     "value": 1259.5
+    },
+    "stone_mining_time": {
+     "value": null
+    },
+    "guilds_time": {
+     "value": null
+    },
+    "banking_time": {
+     "value": null
+    },
+    "coinage_time": {
+     "value": null
+    },
+    "caravan_time": {
+     "value": null
+    },
+    "husbandry_time": {
+     "value": null
+    },
+    "town_watch_time": {
+     "value": 1402.3
+    },
+    "forging_time": {
+     "value": null
+    },
+    "fletching_time": {
+     "value": 853.6
+    },
+    "bodkin_arrow_time": {
+     "value": 1313.3
+    },
+    "eco_upgrades_by_castle": {
+     "value": 4
+    },
+    "eco_upgrades_total": {
+     "value": 10
+    },
+    "first_market": {
+     "value": null
+    },
+    "first_university": {
+     "value": 1503
+    },
+    "university_tech_count": {
+     "value": 0
+    },
+    "blacksmith_count": {
+     "value": 1
+    },
+    "first_siege_workshop": {
+     "value": 1301.7
+    },
+    "longest_idle_gap": {
+     "value": 11.4
+    },
+    "idle_gaps_over_30s": {
+     "value": 0
+    },
+    "first_five_min_commands": {
+     "value": 257
+    },
+    "extra_tc_count": {
+     "value": 2
+    },
+    "first_extra_tc_time": {
+     "value": 1244.6
+    },
+    "first_monk_time": {
+     "value": 1455.1
+    },
+    "first_siege_unit": {
+     "value": 1371.8
+    },
+    "delete_commands": {
+     "value": 11
+    },
+    "median_selection_size": {
+     "value": 2
+    },
+    "commands_per_fight": {
+     "value": 3
+    },
+    "long_lulls": {
+     "value": 0
+    },
+    "tribute_sent_total": {
+     "value": null
+    },
+    "tribute_received_total": {
+     "value": null
+    },
+    "tribute_net": {
+     "value": null
+    },
+    "first_tribute_sent": {
+     "value": null
+    },
+    "trade_units_trained": {
+     "value": 0
+    },
+    "first_trade_unit": {
+     "value": null
+    },
+    "first_relic_touch": {
+     "value": 1534.7
+    },
+    "relic_commands": {
+     "value": 1
+    },
+    "first_gate": {
+     "value": null
+    },
+    "monastery_techs": {
+     "value": 0
+    },
+    "techs_feudal_age": {
+     "value": 10
+    },
+    "techs_castle_age": {
+     "value": 11
+    },
+    "techs_imperial_age": {
+     "value": null
+    },
+    "techs_total": {
+     "value": 23
+    },
+    "ally_fight_participation": {
+     "value": null
+    },
+    "flares_sent": {
+     "value": 0
+    },
+    "attack_move_share": {
+     "value": 0
+    },
+    "formation_types_used": {
+     "value": 3
+    },
+    "apm_peak_minute": {
+     "value": 78
+    },
+    "team_role": {
+     "value": null
+    },
+    "nearest_enemy_distance": {
+     "value": 86.6
+    },
+    "age_spend_dark": {
+     "value": 2003
+    },
+    "military_added_dark": {
+     "value": 0
+    },
+    "military_spend_feudal_age": {
+     "value": 2643
+    },
+    "military_spend_castle_age": {
+     "value": 4850
+    },
+    "military_spend_imperial_age": {
+     "value": null
+    },
+    "buildings_dark_age": {
+     "value": 8
+    },
+    "buildings_feudal_age": {
+     "value": 31
+    },
+    "buildings_castle_age": {
+     "value": 22
+    },
+    "buildings_imperial_age": {
+     "value": null
+    },
+    "villagers_per_tc_spread": {
+     "value": 51.5
+    },
+    "production_buildings_used": {
+     "value": 5
+    },
+    "research_buildings_used": {
+     "value": 10
+    },
+    "attributed_production_share": {
+     "value": 100
+    },
+    "build_order": {
+     "value": "scouts"
+    },
+    "build_order_adherence": {
+     "value": 100
+    },
+    "build_order_first_gap": {
+     "value": null
+    }
+   },
+   "data_coverage": {
+    "unknown_gather_target_ids": {
+     "2737": 8
+    }
+   },
+   "buildings": {
+    "instances": [
+     {
+      "instance_id": 3316,
+      "kind": "Town Center",
+      "first_ms": 0,
+      "last_ms": 1651104,
+      "villagers": 57.2,
+      "military": 0,
+      "techs": 5,
+      "shared_units": 14.2,
+      "position": [
+       40,
+       100
+      ]
+     },
+     {
+      "instance_id": 4450,
+      "kind": "Archery Range",
+      "first_ms": 763035,
+      "last_ms": 1630382,
+      "villagers": 0,
+      "military": 21.5,
+      "techs": 0,
+      "shared_units": 12.5,
+      "position": null
+     },
+     {
+      "instance_id": 5490,
+      "kind": "Town Center",
+      "first_ms": 1356368,
+      "last_ms": 1651104,
+      "villagers": 15.2,
+      "military": 0,
+      "techs": 2,
+      "shared_units": 14.2,
+      "position": null
+     },
+     {
+      "instance_id": 4631,
+      "kind": "Archery Range",
+      "first_ms": 1026090,
+      "last_ms": 1630382,
+      "villagers": 0,
+      "military": 12.5,
+      "techs": 2,
+      "shared_units": 12.5,
+      "position": null
+     },
+     {
+      "instance_id": 5944,
+      "kind": "Town Center",
+      "first_ms": 1512979,
+      "last_ms": 1651104,
+      "villagers": 5.7,
+      "military": 0,
+      "techs": 1,
+      "shared_units": 5.7,
+      "position": null
+     },
+     {
+      "instance_id": 4368,
+      "kind": "Stable",
+      "first_ms": 573729,
+      "last_ms": 690118,
+      "villagers": 0,
+      "military": 5,
+      "techs": 0,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 4506,
+      "kind": "Blacksmith",
+      "first_ms": 853632,
+      "last_ms": 1313507,
+      "villagers": 0,
+      "military": 0,
+      "techs": 5,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 5382,
+      "kind": "Siege Workshop",
+      "first_ms": 1371799,
+      "last_ms": 1385215,
+      "villagers": 0,
+      "military": 2,
+      "techs": 0,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 5520,
+      "kind": "Monastery",
+      "first_ms": 1455090,
+      "last_ms": 1533493,
+      "villagers": 0,
+      "military": 2,
+      "techs": 0,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 4321,
+      "kind": "Lumber Camp",
+      "first_ms": 547729,
+      "last_ms": 547924,
+      "villagers": 0,
+      "military": 0,
+      "techs": 2,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 4304,
+      "kind": "Mill",
+      "first_ms": 581035,
+      "last_ms": 1272882,
+      "villagers": 0,
+      "military": 0,
+      "techs": 2,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 4460,
+      "kind": "Mining Camp",
+      "first_ms": 1120743,
+      "last_ms": 1259479,
+      "villagers": 0,
+      "military": 0,
+      "techs": 2,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 4869,
+      "kind": "Lumber Camp",
+      "first_ms": 1230632,
+      "last_ms": 1230632,
+      "villagers": 0,
+      "military": 0,
+      "techs": 1,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 5924,
+      "kind": "University",
+      "first_ms": 1624896,
+      "last_ms": 1624896,
+      "villagers": 0,
+      "military": 0,
+      "techs": 1,
+      "shared_units": 0,
+      "position": null
+     }
+    ],
+    "attribution": {
+     "exact": 62,
+     "shared": 59,
+     "unattributed": 0
+    }
+   }
+  },
+  "2": {
+   "metrics": {
+    "feudal_click": {
+     "value": 402.1
+    },
+    "feudal_reached": {
+     "value": 532.1
+    },
+    "castle_click": {
+     "value": 1096.4
+    },
+    "castle_reached": {
+     "value": 1256.4
+    },
+    "imperial_click": {
+     "value": null
+    },
+    "imperial_reached": {
+     "value": null
+    },
+    "pop_at_feudal_click": {
+     "value": 21
+    },
+    "pop_at_castle_click": {
+     "value": 63
+    },
+    "feudal_efficiency_delta": {
+     "value": 0
+    },
+    "loom_time": {
+     "value": 353.7
+    },
+    "loom_before_feudal": {
+     "value": "before"
+    },
+    "opening_strategy": {
+     "value": "infantry"
+    },
+    "first_military_unit": {
+     "value": 633
+    },
+    "first_barracks": {
+     "value": null
+    },
+    "first_range": {
+     "value": 559.9
+    },
+    "first_stable": {
+     "value": null
+    },
+    "first_mill": {
+     "value": 257.3
+    },
+    "first_lumber_camp": {
+     "value": 107.5
+    },
+    "first_mining_camp": {
+     "value": 360.6
+    },
+    "first_dock": {
+     "value": null
+    },
+    "first_house": {
+     "value": 2.6
+    },
+    "houses_before_feudal": {
+     "value": 3
+    },
+    "first_scout_command": {
+     "value": 5.9
+    },
+    "first_wall": {
+     "value": 458.4
+    },
+    "wall_tiles_before_castle": {
+     "value": 32
+    },
+    "second_town_center": {
+     "value": 1428.7
+    },
+    "dark_age_idle_gap": {
+     "value": 10.8
+    },
+    "villagers_trained": {
+     "value": 68
+    },
+    "villagers_at_20min": {
+     "value": 46
+    },
+    "villager_rate_dark_age": {
+     "value": 2.54
+    },
+    "tc_idle_dark_age": {
+     "value": 0
+    },
+    "tc_utilization_total": {
+     "value": 100
+    },
+    "villager_rate_per_tc": {
+     "value": 2.21
+    },
+    "town_center_count": {
+     "value": 3
+    },
+    "third_town_center": {
+     "value": 1574.5
+    },
+    "wheelbarrow_time": {
+     "value": 1534.7
+    },
+    "hand_cart_time": {
+     "value": null
+    },
+    "horse_collar_time": {
+     "value": 607.6
+    },
+    "double_bit_axe_time": {
+     "value": 1160.5
+    },
+    "gold_mining_time": {
+     "value": null
+    },
+    "eco_techs_researched": {
+     "value": 6
+    },
+    "farms_built": {
+     "value": 21
+    },
+    "first_farm": {
+     "value": 555.5
+    },
+    "farms_before_horse_collar": {
+     "value": 1
+    },
+    "market_time": {
+     "value": 1240.8
+    },
+    "market_transactions": {
+     "value": 0
+    },
+    "market_volume": {
+     "value": 0
+    },
+    "market_first_use": {
+     "value": null
+    },
+    "market_sells": {
+     "value": 0
+    },
+    "market_buys": {
+     "value": 0
+    },
+    "spend_total": {
+     "value": 14604
+    },
+    "spend_food": {
+     "value": 6555
+    },
+    "spend_wood": {
+     "value": 5774
+    },
+    "spend_gold": {
+     "value": 1900
+    },
+    "spend_stone": {
+     "value": 375
+    },
+    "spend_rate": {
+     "value": 520.3
+    },
+    "eco_spend_share": {
+     "value": 56.6
+    },
+    "eco_military_ratio_15min": {
+     "value": 2.16
+    },
+    "fishing_ships_trained": {
+     "value": 0
+    },
+    "eco_buildings_built": {
+     "value": 44
+    },
+    "houses_built": {
+     "value": 18
+    },
+    "early_supply_buffer": {
+     "value": 0
+    },
+    "military_units_trained": {
+     "value": 36
+    },
+    "military_spend": {
+     "value": 6344
+    },
+    "first_military_building": {
+     "value": 413.3
+    },
+    "military_buildings_total": {
+     "value": 4
+    },
+    "military_buildings_at_castle": {
+     "value": 2
+    },
+    "composition_diversity": {
+     "value": 0.82
+    },
+    "dominant_unit_class": {
+     "value": "archer"
+    },
+    "dominant_unit": {
+     "value": "Skirmisher"
+    },
+    "infantry_trained": {
+     "value": 3
+    },
+    "archers_trained": {
+     "value": 30
+    },
+    "cavalry_trained": {
+     "value": 0
+    },
+    "siege_trained": {
+     "value": 3
+    },
+    "monks_trained": {
+     "value": 0
+    },
+    "warships_trained": {
+     "value": 0
+    },
+    "gunpowder_trained": {
+     "value": null,
+     "na_reason": "civ"
+    },
+    "trebuchets_trained": {
+     "value": 0
+    },
+    "first_siege": {
+     "value": 1510.3
+    },
+    "blacksmith_upgrades": {
+     "value": 5
+    },
+    "first_blacksmith_upgrade": {
+     "value": 771.6
+    },
+    "attack_upgrades_20min": {
+     "value": 1
+    },
+    "armor_upgrades_20min": {
+     "value": 1
+    },
+    "upgrade_lag_dominant_line": {
+     "value": -130.8
+    },
+    "unit_line_upgrades": {
+     "value": 1
+    },
+    "university_techs": {
+     "value": 0
+    },
+    "ballistics_time": {
+     "value": null
+    },
+    "bloodlines_time": {
+     "value": null
+    },
+    "thumb_ring_time": {
+     "value": null,
+     "na_reason": "civ"
+    },
+    "castles_built": {
+     "value": 0
+    },
+    "first_castle": {
+     "value": null
+    },
+    "tech_switches": {
+     "value": 0
+    },
+    "army_value_before_first_fight": {
+     "value": 0
+    },
+    "production_intensity_castle_age": {
+     "value": 1.82
+    },
+    "fights_count": {
+     "value": 9
+    },
+    "first_fight": {
+     "value": 614.5
+    },
+    "total_fight_time": {
+     "value": 104.2
+    },
+    "fight_command_share": {
+     "value": 69.3
+    },
+    "apm_in_fights": {
+     "value": 68.3
+    },
+    "eco_actions_during_fights": {
+     "value": 11
+    },
+    "formations_set": {
+     "value": 0
+    },
+    "preferred_formation": {
+     "value": null
+    },
+    "stance_changes": {
+     "value": 5
+    },
+    "patrol_commands": {
+     "value": 2
+    },
+    "attack_ground_commands": {
+     "value": 2
+    },
+    "attack_move_commands": {
+     "value": 0
+    },
+    "garrison_commands": {
+     "value": 22
+    },
+    "ungarrison_commands": {
+     "value": 22
+    },
+    "back_to_work_commands": {
+     "value": 1
+    },
+    "deletions": {
+     "value": 6
+    },
+    "stop_commands": {
+     "value": 15
+    },
+    "raids_suffered": {
+     "value": 10
+    },
+    "raid_response_time": {
+     "value": 3.5
+    },
+    "raids_initiated": {
+     "value": 0
+    },
+    "micro_intensity": {
+     "value": 1.6
+    },
+    "army_matchup": {
+     "value": "mine"
+    },
+    "army_matchup_margin": {
+     "value": 25.4
+    },
+    "missing_upgrade": {
+     "value": "Ring Archer Armor"
+    },
+    "missing_upgrade_gain": {
+     "value": 16.3
+    },
+    "upgrade_deficit_family": {
+     "value": "ranged_armor"
+    },
+    "fights_on_low_ground": {
+     "value": 0
+    },
+    "fight_elevation_delta": {
+     "value": -0.06
+    },
+    "forward_buildings": {
+     "value": 0
+    },
+    "deepest_forward_building": {
+     "value": 14.2
+    },
+    "building_spread": {
+     "value": 12.9
+    },
+    "expansions_claimed": {
+     "value": 0
+    },
+    "map_command_coverage": {
+     "value": 58.3
+    },
+    "enemy_half_presence": {
+     "value": 11.8
+    },
+    "scout_coverage_5min": {
+     "value": 6.9
+    },
+    "scout_commands_5min": {
+     "value": 20
+    },
+    "first_enemy_base_look": {
+     "value": 610.1
+    },
+    "wall_tiles_total": {
+     "value": 32
+    },
+    "palisade_tiles": {
+     "value": 32
+    },
+    "stone_wall_tiles": {
+     "value": 0
+    },
+    "gates_built": {
+     "value": 1
+    },
+    "towers_built": {
+     "value": 0
+    },
+    "forward_towers": {
+     "value": 0
+    },
+    "wall_segments": {
+     "value": 9
+    },
+    "avg_wall_segment_tiles": {
+     "value": 3.56
+    },
+    "nearest_gold_distance": {
+     "value": 11.9
+    },
+    "nearest_stone_distance": {
+     "value": 17.2
+    },
+    "hunt_nearby": {
+     "value": 0
+    },
+    "camera_coverage": {
+     "value": null
+    },
+    "camera_home_share": {
+     "value": null
+    },
+    "camera_on_fights": {
+     "value": null
+    },
+    "camera_entropy": {
+     "value": null
+    },
+    "gold_near_start": {
+     "value": 5600
+    },
+    "stone_near_start": {
+     "value": 1750
+    },
+    "food_objects_near_start": {
+     "value": 9
+    },
+    "mining_camp_distance": {
+     "value": 2.1
+    },
+    "mill_distance": {
+     "value": 1.6
+    },
+    "map_character": {
+     "value": "open"
+    },
+    "map_water": {
+     "value": "none"
+    },
+    "first_aggression": {
+     "value": 614.5
+    },
+    "aggression_balance": {
+     "value": 47.6
+    },
+    "fights_initiated_share": {
+     "value": 77.8
+    },
+    "longest_inactivity": {
+     "value": 12.4
+    },
+    "median_action_gap": {
+     "value": 0.61
+    },
+    "castle_power_spike_use": {
+     "value": 7.4
+    },
+    "imperial_power_spike_use": {
+     "value": null
+    },
+    "villagers_during_fights": {
+     "value": 6
+    },
+    "defensive_investment": {
+     "value": 64
+    },
+    "playstyle": {
+     "value": "boom"
+    },
+    "resign_context": {
+     "value": "after_final_fight"
+    },
+    "gg_etiquette": {
+     "value": "said_gg"
+    },
+    "chat_messages": {
+     "value": 4
+    },
+    "flares_used": {
+     "value": 0
+    },
+    "game_pauses": {
+     "value": 2
+    },
+    "actions_total": {
+     "value": 1534
+    },
+    "apm": {
+     "value": 54.6
+    },
+    "eapm": {
+     "value": 45.9
+    },
+    "apm_efficiency": {
+     "value": 84
+    },
+    "peak_apm_minute": {
+     "value": 88
+    },
+    "apm_growth": {
+     "value": 1.1
+    },
+    "avg_selection_size": {
+     "value": 2.6
+    },
+    "max_selection_size": {
+     "value": 13
+    },
+    "production_batch_size": {
+     "value": 1
+    },
+    "shift_queue_share": {
+     "value": 0
+    },
+    "gather_points_set": {
+     "value": 155
+    },
+    "gather_points_to_target": {
+     "value": 61.9
+    },
+    "gather_points_to_resource": {
+     "value": 76.3
+    },
+    "primary_gather_point_target": {
+     "value": "trees"
+    },
+    "move_vs_action_discipline": {
+     "value": 76.7
+    },
+    "actions_in_bursts": {
+     "value": 48.3
+    },
+    "camera_jumps_per_min": {
+     "value": null
+    },
+    "offscreen_commands": {
+     "value": null
+    },
+    "dark_age_apm": {
+     "value": 48.3
+    },
+    "actions_per_fight": {
+     "value": 6.8
+    },
+    "command_type_breadth": {
+     "value": 20
+    },
+    "first_tower": {
+     "value": null
+    },
+    "feudal_military_buildings": {
+     "value": 2
+    },
+    "pre_feudal_wall_tiles": {
+     "value": 0
+    },
+    "opening_wall_style": {
+     "value": "partial"
+    },
+    "first_sheep_task": {
+     "value": 9.7
+    },
+    "first_boar_lure": {
+     "value": null,
+     "na_reason": "unobservable"
+    },
+    "first_deer_task": {
+     "value": 169.9
+    },
+    "first_berry_task": {
+     "value": 224.1
+    },
+    "boars_taken": {
+     "value": 0
+    },
+    "deer_taken": {
+     "value": 3
+    },
+    "herdables_worked": {
+     "value": 2
+    },
+    "lumber_camps_built": {
+     "value": 2
+    },
+    "mining_camps_built": {
+     "value": 1
+    },
+    "docks_built": {
+     "value": 0
+    },
+    "farms_before_castle": {
+     "value": 16
+    },
+    "villager_rate_feudal": {
+     "value": 1.99
+    },
+    "villager_rate_castle": {
+     "value": 3.51
+    },
+    "eco_rebound_after_raids": {
+     "value": 18
+    },
+    "army_value_10min": {
+     "value": 0
+    },
+    "army_value_15min": {
+     "value": 845
+    },
+    "army_value_20min": {
+     "value": 1315
+    },
+    "military_added_feudal": {
+     "value": 23
+    },
+    "military_added_castle": {
+     "value": 13
+    },
+    "military_added_imperial": {
+     "value": null
+    },
+    "trash_units_trained": {
+     "value": 18
+    },
+    "trash_army_share": {
+     "value": 50
+    },
+    "barracks_built": {
+     "value": 0
+    },
+    "ranges_built": {
+     "value": 2
+    },
+    "stables_built": {
+     "value": 0
+    },
+    "siege_workshops_built": {
+     "value": 1
+    },
+    "first_monastery": {
+     "value": null
+    },
+    "fights_per_10min": {
+     "value": 3.21
+    },
+    "fight_location_bias": {
+     "value": 26.3
+    },
+    "disengage_moves": {
+     "value": 7
+    },
+    "garrisons_during_raids": {
+     "value": 6
+    },
+    "town_bell_uses": {
+     "value": 0
+    },
+    "repair_commands": {
+     "value": 1
+    },
+    "attack_ground_per_siege": {
+     "value": 0.67
+    },
+    "first_raid_suffered": {
+     "value": 714.7
+    },
+    "first_raid_initiated": {
+     "value": null
+    },
+    "gold_control_share": {
+     "value": 66.7
+    },
+    "hunt_control_share": {
+     "value": 30
+    },
+    "camps_avg_distance": {
+     "value": 11.2
+    },
+    "forward_wall_tiles": {
+     "value": 0
+    },
+    "nearest_berries_distance": {
+     "value": 10.8
+    },
+    "fights_feudal": {
+     "value": 7
+    },
+    "fights_castle": {
+     "value": 2
+    },
+    "fights_imperial": {
+     "value": null
+    },
+    "raids_suffered_feudal": {
+     "value": 7
+    },
+    "pressure_minutes": {
+     "value": 4
+    },
+    "reinforce_delay": {
+     "value": 12.1
+    },
+    "age_spend_feudal": {
+     "value": 6327
+    },
+    "age_spend_castle": {
+     "value": 6095
+    },
+    "age_spend_imperial": {
+     "value": null
+    },
+    "apm_feudal": {
+     "value": 54.2
+    },
+    "apm_castle": {
+     "value": 63.1
+    },
+    "apm_imperial": {
+     "value": null
+    },
+    "apm_variability": {
+     "value": 0.25
+    },
+    "camera_pan_share": {
+     "value": null
+    },
+    "first_command_time": {
+     "value": 0.4
+    },
+    "feudal_transition_apm": {
+     "value": 48.5
+    },
+    "heavy_plow_time": {
+     "value": 1632
+    },
+    "crop_rotation_time": {
+     "value": null
+    },
+    "bow_saw_time": {
+     "value": 1370
+    },
+    "two_man_saw_time": {
+     "value": null,
+     "na_reason": "civ"
+    },
+    "gold_shaft_mining_time": {
+     "value": null
+    },
+    "stone_mining_time": {
+     "value": null
+    },
+    "guilds_time": {
+     "value": null
+    },
+    "banking_time": {
+     "value": null
+    },
+    "coinage_time": {
+     "value": null
+    },
+    "caravan_time": {
+     "value": null
+    },
+    "husbandry_time": {
+     "value": null
+    },
+    "town_watch_time": {
+     "value": null
+    },
+    "forging_time": {
+     "value": null
+    },
+    "fletching_time": {
+     "value": 771.6
+    },
+    "bodkin_arrow_time": {
+     "value": 1261.9
+    },
+    "eco_upgrades_by_castle": {
+     "value": 2
+    },
+    "eco_upgrades_total": {
+     "value": 6
+    },
+    "first_market": {
+     "value": 1240.8
+    },
+    "first_university": {
+     "value": null
+    },
+    "university_tech_count": {
+     "value": 0
+    },
+    "blacksmith_count": {
+     "value": 1
+    },
+    "first_siege_workshop": {
+     "value": 1475.6
+    },
+    "longest_idle_gap": {
+     "value": 12.4
+    },
+    "idle_gaps_over_30s": {
+     "value": 0
+    },
+    "first_five_min_commands": {
+     "value": 248
+    },
+    "extra_tc_count": {
+     "value": 2
+    },
+    "first_extra_tc_time": {
+     "value": 1428.7
+    },
+    "first_monk_time": {
+     "value": null
+    },
+    "first_siege_unit": {
+     "value": 1510.3
+    },
+    "delete_commands": {
+     "value": 6
+    },
+    "median_selection_size": {
+     "value": 1
+    },
+    "commands_per_fight": {
+     "value": 6.8
+    },
+    "long_lulls": {
+     "value": 0
+    },
+    "tribute_sent_total": {
+     "value": null
+    },
+    "tribute_received_total": {
+     "value": null
+    },
+    "tribute_net": {
+     "value": null
+    },
+    "first_tribute_sent": {
+     "value": null
+    },
+    "trade_units_trained": {
+     "value": 0
+    },
+    "first_trade_unit": {
+     "value": null
+    },
+    "first_relic_touch": {
+     "value": null
+    },
+    "relic_commands": {
+     "value": 0
+    },
+    "first_gate": {
+     "value": 709.6
+    },
+    "monastery_techs": {
+     "value": 0
+    },
+    "techs_feudal_age": {
+     "value": 5
+    },
+    "techs_castle_age": {
+     "value": 7
+    },
+    "techs_imperial_age": {
+     "value": null
+    },
+    "techs_total": {
+     "value": 14
+    },
+    "ally_fight_participation": {
+     "value": null
+    },
+    "flares_sent": {
+     "value": 0
+    },
+    "attack_move_share": {
+     "value": 0
+    },
+    "formation_types_used": {
+     "value": 0
+    },
+    "apm_peak_minute": {
+     "value": 88
+    },
+    "team_role": {
+     "value": null
+    },
+    "nearest_enemy_distance": {
+     "value": 86.6
+    },
+    "age_spend_dark": {
+     "value": 2182
+    },
+    "military_added_dark": {
+     "value": 0
+    },
+    "military_spend_feudal_age": {
+     "value": 2367
+    },
+    "military_spend_castle_age": {
+     "value": 3695
+    },
+    "military_spend_imperial_age": {
+     "value": null
+    },
+    "buildings_dark_age": {
+     "value": 8
+    },
+    "buildings_feudal_age": {
+     "value": 31
+    },
+    "buildings_castle_age": {
+     "value": 13
+    },
+    "buildings_imperial_age": {
+     "value": null
+    },
+    "villagers_per_tc_spread": {
+     "value": 61
+    },
+    "production_buildings_used": {
+     "value": 4
+    },
+    "research_buildings_used": {
+     "value": 6
+    },
+    "attributed_production_share": {
+     "value": 100
+    },
+    "build_order": {
+     "value": "men_at_arms"
+    },
+    "build_order_adherence": {
+     "value": 50
+    },
+    "build_order_first_gap": {
+     "value": "pressure_applied"
+    }
+   },
+   "data_coverage": {
+    "unknown_unit_ids": {
+     "2700": 5
+    },
+    "unknown_gather_target_ids": {
+     "2737": 20
+    }
+   },
+   "buildings": {
+    "instances": [
+     {
+      "instance_id": 3323,
+      "kind": "Town Center",
+      "first_ms": 0,
+      "last_ms": 1666951,
+      "villagers": 62.3,
+      "military": 0,
+      "techs": 3,
+      "shared_units": 4.3,
+      "position": [
+       96,
+       34
+      ]
+     },
+     {
+      "instance_id": 4376,
+      "kind": "Archery Range",
+      "first_ms": 655174,
+      "last_ms": 1674660,
+      "villagers": 0,
+      "military": 23,
+      "techs": 0,
+      "shared_units": 9.5,
+      "position": null
+     },
+     {
+      "instance_id": 4857,
+      "kind": "Archery Range",
+      "first_ms": 1205035,
+      "last_ms": 1674660,
+      "villagers": 0,
+      "military": 7,
+      "techs": 1,
+      "shared_units": 9.5,
+      "position": null
+     },
+     {
+      "instance_id": 5915,
+      "kind": "Town Center",
+      "first_ms": 1514201,
+      "last_ms": 1666951,
+      "villagers": 4.3,
+      "military": 0,
+      "techs": 1,
+      "shared_units": 4.3,
+      "position": null
+     },
+     {
+      "instance_id": 4435,
+      "kind": "Blacksmith",
+      "first_ms": 771576,
+      "last_ms": 1276535,
+      "villagers": 0,
+      "military": 0,
+      "techs": 5,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 4323,
+      "kind": "Barracks",
+      "first_ms": 633035,
+      "last_ms": 832104,
+      "villagers": 0,
+      "military": 3,
+      "techs": 0,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 5763,
+      "kind": "Siege Workshop",
+      "first_ms": 1510340,
+      "last_ms": 1638104,
+      "villagers": 0,
+      "military": 3,
+      "techs": 0,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 4293,
+      "kind": "Mill",
+      "first_ms": 607646,
+      "last_ms": 1632007,
+      "villagers": 0,
+      "military": 0,
+      "techs": 2,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 4650,
+      "kind": "Lumber Camp",
+      "first_ms": 1160549,
+      "last_ms": 1369979,
+      "villagers": 0,
+      "military": 0,
+      "techs": 2,
+      "shared_units": 0,
+      "position": null
+     },
+     {
+      "instance_id": 6459,
+      "kind": "Town Center",
+      "first_ms": 1627132,
+      "last_ms": 1666951,
+      "villagers": 1.3,
+      "military": 0,
+      "techs": 0,
+      "shared_units": 1.3,
+      "position": null
+     }
+    ],
+    "attribution": {
+     "exact": 80,
+     "shared": 29,
+     "unattributed": 0
+    }
+   }
+  }
+ },
+ "charts": {
+  "spend": {
+   "1": [
+    {
+     "t": 0,
+     "total": 0,
+     "food": 0,
+     "wood": 0,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 30,
+     "total": 200,
+     "food": 150,
+     "wood": 50,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 60,
+     "total": 250,
+     "food": 200,
+     "wood": 50,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 90,
+     "total": 300,
+     "food": 250,
+     "wood": 50,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 120,
+     "total": 400,
+     "food": 250,
+     "wood": 150,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 150,
+     "total": 500,
+     "food": 350,
+     "wood": 150,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 180,
+     "total": 575,
+     "food": 400,
+     "wood": 175,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 210,
+     "total": 675,
+     "food": 500,
+     "wood": 175,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 240,
+     "total": 725,
+     "food": 550,
+     "wood": 175,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 270,
+     "total": 775,
+     "food": 600,
+     "wood": 175,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 300,
+     "total": 875,
+     "food": 700,
+     "wood": 175,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 330,
+     "total": 1075,
+     "food": 800,
+     "wood": 275,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 360,
+     "total": 1075,
+     "food": 800,
+     "wood": 275,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 390,
+     "total": 1575,
+     "food": 1300,
+     "wood": 275,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 420,
+     "total": 1725,
+     "food": 1300,
+     "wood": 375,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 450,
+     "total": 1800,
+     "food": 1350,
+     "wood": 400,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 480,
+     "total": 1975,
+     "food": 1350,
+     "wood": 575,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 510,
+     "total": 2001,
+     "food": 1350,
+     "wood": 601,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 540,
+     "total": 2228,
+     "food": 1400,
+     "wood": 778,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 570,
+     "total": 2528,
+     "food": 1600,
+     "wood": 878,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 600,
+     "total": 2998,
+     "food": 1885,
+     "wood": 1063,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 630,
+     "total": 3278,
+     "food": 2045,
+     "wood": 1183,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 660,
+     "total": 3498,
+     "food": 2145,
+     "wood": 1303,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 690,
+     "total": 3718,
+     "food": 2245,
+     "wood": 1423,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 720,
+     "total": 3973,
+     "food": 2325,
+     "wood": 1598,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 750,
+     "total": 4202,
+     "food": 2425,
+     "wood": 1727,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 780,
+     "total": 4459,
+     "food": 2525,
+     "wood": 1839,
+     "gold": 95,
+     "stone": 0
+    },
+    {
+     "t": 810,
+     "total": 4789,
+     "food": 2600,
+     "wood": 2049,
+     "gold": 140,
+     "stone": 0
+    },
+    {
+     "t": 840,
+     "total": 4959,
+     "food": 2700,
+     "wood": 2074,
+     "gold": 185,
+     "stone": 0
+    },
+    {
+     "t": 870,
+     "total": 5639,
+     "food": 3100,
+     "wood": 2209,
+     "gold": 330,
+     "stone": 0
+    },
+    {
+     "t": 900,
+     "total": 5906,
+     "food": 3150,
+     "wood": 2381,
+     "gold": 375,
+     "stone": 0
+    },
+    {
+     "t": 930,
+     "total": 6086,
+     "food": 3200,
+     "wood": 2466,
+     "gold": 420,
+     "stone": 0
+    },
+    {
+     "t": 960,
+     "total": 6216,
+     "food": 3200,
+     "wood": 2551,
+     "gold": 465,
+     "stone": 0
+    },
+    {
+     "t": 990,
+     "total": 6511,
+     "food": 3250,
+     "wood": 2751,
+     "gold": 510,
+     "stone": 0
+    },
+    {
+     "t": 1020,
+     "total": 6630,
+     "food": 3250,
+     "wood": 2870,
+     "gold": 510,
+     "stone": 0
+    },
+    {
+     "t": 1050,
+     "total": 6828,
+     "food": 3300,
+     "wood": 2928,
+     "gold": 600,
+     "stone": 0
+    },
+    {
+     "t": 1080,
+     "total": 9193,
+     "food": 4900,
+     "wood": 3113,
+     "gold": 1180,
+     "stone": 0
+    },
+    {
+     "t": 1110,
+     "total": 9301,
+     "food": 5000,
+     "wood": 3121,
+     "gold": 1180,
+     "stone": 0
+    },
+    {
+     "t": 1140,
+     "total": 9596,
+     "food": 5150,
+     "wood": 3221,
+     "gold": 1225,
+     "stone": 0
+    },
+    {
+     "t": 1170,
+     "total": 9821,
+     "food": 5325,
+     "wood": 3271,
+     "gold": 1225,
+     "stone": 0
+    },
+    {
+     "t": 1200,
+     "total": 10021,
+     "food": 5325,
+     "wood": 3471,
+     "gold": 1225,
+     "stone": 0
+    },
+    {
+     "t": 1230,
+     "total": 10421,
+     "food": 5575,
+     "wood": 3471,
+     "gold": 1375,
+     "stone": 0
+    },
+    {
+     "t": 1260,
+     "total": 11446,
+     "food": 5975,
+     "wood": 3996,
+     "gold": 1375,
+     "stone": 100
+    },
+    {
+     "t": 1290,
+     "total": 11746,
+     "food": 6150,
+     "wood": 4121,
+     "gold": 1375,
+     "stone": 100
+    },
+    {
+     "t": 1320,
+     "total": 12606,
+     "food": 6550,
+     "wood": 4381,
+     "gold": 1575,
+     "stone": 100
+    },
+    {
+     "t": 1350,
+     "total": 13036,
+     "food": 6600,
+     "wood": 4671,
+     "gold": 1665,
+     "stone": 100
+    },
+    {
+     "t": 1380,
+     "total": 13656,
+     "food": 6900,
+     "wood": 4856,
+     "gold": 1800,
+     "stone": 100
+    },
+    {
+     "t": 1410,
+     "total": 14101,
+     "food": 7050,
+     "wood": 5016,
+     "gold": 1935,
+     "stone": 100
+    },
+    {
+     "t": 1440,
+     "total": 14786,
+     "food": 7300,
+     "wood": 5361,
+     "gold": 2025,
+     "stone": 100
+    },
+    {
+     "t": 1470,
+     "total": 15536,
+     "food": 7350,
+     "wood": 5771,
+     "gold": 2215,
+     "stone": 200
+    },
+    {
+     "t": 1500,
+     "total": 15986,
+     "food": 7600,
+     "wood": 5881,
+     "gold": 2305,
+     "stone": 200
+    },
+    {
+     "t": 1530,
+     "total": 16686,
+     "food": 7850,
+     "wood": 6286,
+     "gold": 2350,
+     "stone": 200
+    },
+    {
+     "t": 1560,
+     "total": 17096,
+     "food": 7900,
+     "wood": 6411,
+     "gold": 2585,
+     "stone": 200
+    },
+    {
+     "t": 1590,
+     "total": 17761,
+     "food": 8200,
+     "wood": 6686,
+     "gold": 2675,
+     "stone": 200
+    },
+    {
+     "t": 1620,
+     "total": 18101,
+     "food": 8400,
+     "wood": 6736,
+     "gold": 2765,
+     "stone": 200
+    },
+    {
+     "t": 1650,
+     "total": 19116,
+     "food": 8800,
+     "wood": 7086,
+     "gold": 3030,
+     "stone": 200
+    },
+    {
+     "t": 1680,
+     "total": 19166,
+     "food": 8850,
+     "wood": 7086,
+     "gold": 3030,
+     "stone": 200
+    },
+    {
+     "t": 1710,
+     "total": 19166,
+     "food": 8850,
+     "wood": 7086,
+     "gold": 3030,
+     "stone": 200
+    }
+   ],
+   "2": [
+    {
+     "t": 0,
+     "total": 0,
+     "food": 0,
+     "wood": 0,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 30,
+     "total": 250,
+     "food": 200,
+     "wood": 50,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 60,
+     "total": 250,
+     "food": 200,
+     "wood": 50,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 90,
+     "total": 350,
+     "food": 300,
+     "wood": 50,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 120,
+     "total": 450,
+     "food": 300,
+     "wood": 150,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 150,
+     "total": 550,
+     "food": 400,
+     "wood": 150,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 180,
+     "total": 600,
+     "food": 450,
+     "wood": 150,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 210,
+     "total": 650,
+     "food": 500,
+     "wood": 150,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 240,
+     "total": 775,
+     "food": 600,
+     "wood": 175,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 270,
+     "total": 925,
+     "food": 650,
+     "wood": 275,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 300,
+     "total": 1025,
+     "food": 750,
+     "wood": 275,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 330,
+     "total": 1075,
+     "food": 800,
+     "wood": 275,
+     "gold": 0,
+     "stone": 0
+    },
+    {
+     "t": 360,
+     "total": 1175,
+     "food": 850,
+     "wood": 275,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 390,
+     "total": 1275,
+     "food": 850,
+     "wood": 375,
+     "gold": 50,
+     "stone": 0
+    },
+    {
+     "t": 420,
+     "total": 2025,
+     "food": 1350,
+     "wood": 450,
+     "gold": 50,
+     "stone": 175
+    },
+    {
+     "t": 450,
+     "total": 2025,
+     "food": 1350,
+     "wood": 450,
+     "gold": 50,
+     "stone": 175
+    },
+    {
+     "t": 480,
+     "total": 2064,
+     "food": 1350,
+     "wood": 489,
+     "gold": 50,
+     "stone": 175
+    },
+    {
+     "t": 510,
+     "total": 2114,
+     "food": 1400,
+     "wood": 489,
+     "gold": 50,
+     "stone": 175
+    },
+    {
+     "t": 540,
+     "total": 2184,
+     "food": 1450,
+     "wood": 509,
+     "gold": 50,
+     "stone": 175
+    },
+    {
+     "t": 570,
+     "total": 2529,
+     "food": 1550,
+     "wood": 754,
+     "gold": 50,
+     "stone": 175
+    },
+    {
+     "t": 600,
+     "total": 2593,
+     "food": 1600,
+     "wood": 768,
+     "gold": 50,
+     "stone": 175
+    },
+    {
+     "t": 630,
+     "total": 2843,
+     "food": 1775,
+     "wood": 843,
+     "gold": 50,
+     "stone": 175
+    },
+    {
+     "t": 660,
+     "total": 3170,
+     "food": 1920,
+     "wood": 945,
+     "gold": 130,
+     "stone": 175
+    },
+    {
+     "t": 690,
+     "total": 3340,
+     "food": 2020,
+     "wood": 970,
+     "gold": 175,
+     "stone": 175
+    },
+    {
+     "t": 720,
+     "total": 3647,
+     "food": 2120,
+     "wood": 1177,
+     "gold": 175,
+     "stone": 175
+    },
+    {
+     "t": 750,
+     "total": 3862,
+     "food": 2170,
+     "wood": 1252,
+     "gold": 265,
+     "stone": 175
+    },
+    {
+     "t": 780,
+     "total": 4192,
+     "food": 2320,
+     "wood": 1337,
+     "gold": 360,
+     "stone": 175
+    },
+    {
+     "t": 810,
+     "total": 4447,
+     "food": 2370,
+     "wood": 1542,
+     "gold": 360,
+     "stone": 175
+    },
+    {
+     "t": 840,
+     "total": 4817,
+     "food": 2455,
+     "wood": 1737,
+     "gold": 450,
+     "stone": 175
+    },
+    {
+     "t": 870,
+     "total": 5057,
+     "food": 2505,
+     "wood": 1882,
+     "gold": 495,
+     "stone": 175
+    },
+    {
+     "t": 900,
+     "total": 5252,
+     "food": 2605,
+     "wood": 1932,
+     "gold": 540,
+     "stone": 175
+    },
+    {
+     "t": 930,
+     "total": 5562,
+     "food": 2655,
+     "wood": 2102,
+     "gold": 630,
+     "stone": 175
+    },
+    {
+     "t": 960,
+     "total": 5742,
+     "food": 2705,
+     "wood": 2187,
+     "gold": 675,
+     "stone": 175
+    },
+    {
+     "t": 990,
+     "total": 6007,
+     "food": 2755,
+     "wood": 2357,
+     "gold": 720,
+     "stone": 175
+    },
+    {
+     "t": 1020,
+     "total": 6157,
+     "food": 2805,
+     "wood": 2457,
+     "gold": 720,
+     "stone": 175
+    },
+    {
+     "t": 1050,
+     "total": 6159,
+     "food": 2805,
+     "wood": 2459,
+     "gold": 720,
+     "stone": 175
+    },
+    {
+     "t": 1080,
+     "total": 6339,
+     "food": 2855,
+     "wood": 2544,
+     "gold": 765,
+     "stone": 175
+    },
+    {
+     "t": 1110,
+     "total": 7449,
+     "food": 3705,
+     "wood": 2604,
+     "gold": 965,
+     "stone": 175
+    },
+    {
+     "t": 1140,
+     "total": 7449,
+     "food": 3705,
+     "wood": 2604,
+     "gold": 965,
+     "stone": 175
+    },
+    {
+     "t": 1170,
+     "total": 7984,
+     "food": 3980,
+     "wood": 2864,
+     "gold": 965,
+     "stone": 175
+    },
+    {
+     "t": 1200,
+     "total": 8044,
+     "food": 4005,
+     "wood": 2899,
+     "gold": 965,
+     "stone": 175
+    },
+    {
+     "t": 1230,
+     "total": 8214,
+     "food": 4055,
+     "wood": 3019,
+     "gold": 965,
+     "stone": 175
+    },
+    {
+     "t": 1260,
+     "total": 8509,
+     "food": 4105,
+     "wood": 3264,
+     "gold": 965,
+     "stone": 175
+    },
+    {
+     "t": 1290,
+     "total": 9689,
+     "food": 4730,
+     "wood": 3419,
+     "gold": 1365,
+     "stone": 175
+    },
+    {
+     "t": 1320,
+     "total": 9814,
+     "food": 4830,
+     "wood": 3444,
+     "gold": 1365,
+     "stone": 175
+    },
+    {
+     "t": 1350,
+     "total": 10274,
+     "food": 4930,
+     "wood": 3674,
+     "gold": 1495,
+     "stone": 175
+    },
+    {
+     "t": 1380,
+     "total": 10674,
+     "food": 5230,
+     "wood": 3774,
+     "gold": 1495,
+     "stone": 175
+    },
+    {
+     "t": 1410,
+     "total": 10724,
+     "food": 5280,
+     "wood": 3774,
+     "gold": 1495,
+     "stone": 175
+    },
+    {
+     "t": 1440,
+     "total": 11149,
+     "food": 5330,
+     "wood": 4049,
+     "gold": 1495,
+     "stone": 275
+    },
+    {
+     "t": 1470,
+     "total": 11349,
+     "food": 5480,
+     "wood": 4099,
+     "gold": 1495,
+     "stone": 275
+    },
+    {
+     "t": 1500,
+     "total": 11649,
+     "food": 5580,
+     "wood": 4299,
+     "gold": 1495,
+     "stone": 275
+    },
+    {
+     "t": 1530,
+     "total": 12044,
+     "food": 5680,
+     "wood": 4459,
+     "gold": 1630,
+     "stone": 275
+    },
+    {
+     "t": 1560,
+     "total": 12319,
+     "food": 5905,
+     "wood": 4509,
+     "gold": 1630,
+     "stone": 275
+    },
+    {
+     "t": 1590,
+     "total": 13209,
+     "food": 6055,
+     "wood": 5014,
+     "gold": 1765,
+     "stone": 375
+    },
+    {
+     "t": 1620,
+     "total": 13379,
+     "food": 6155,
+     "wood": 5084,
+     "gold": 1765,
+     "stone": 375
+    },
+    {
+     "t": 1650,
+     "total": 14444,
+     "food": 6430,
+     "wood": 5739,
+     "gold": 1900,
+     "stone": 375
+    },
+    {
+     "t": 1680,
+     "total": 14604,
+     "food": 6555,
+     "wood": 5774,
+     "gold": 1900,
+     "stone": 375
+    },
+    {
+     "t": 1710,
+     "total": 14604,
+     "food": 6555,
+     "wood": 5774,
+     "gold": 1900,
+     "stone": 375
+    }
+   ]
+  },
+  "eco_military": {
+   "1": [
+    {
+     "t": 0,
+     "eco": 0,
+     "military": 0
+    },
+    {
+     "t": 30,
+     "eco": 200,
+     "military": 0
+    },
+    {
+     "t": 60,
+     "eco": 250,
+     "military": 0
+    },
+    {
+     "t": 90,
+     "eco": 300,
+     "military": 0
+    },
+    {
+     "t": 120,
+     "eco": 400,
+     "military": 0
+    },
+    {
+     "t": 150,
+     "eco": 500,
+     "military": 0
+    },
+    {
+     "t": 180,
+     "eco": 575,
+     "military": 0
+    },
+    {
+     "t": 210,
+     "eco": 675,
+     "military": 0
+    },
+    {
+     "t": 240,
+     "eco": 725,
+     "military": 0
+    },
+    {
+     "t": 270,
+     "eco": 775,
+     "military": 0
+    },
+    {
+     "t": 300,
+     "eco": 875,
+     "military": 0
+    },
+    {
+     "t": 330,
+     "eco": 1075,
+     "military": 0
+    },
+    {
+     "t": 360,
+     "eco": 1075,
+     "military": 0
+    },
+    {
+     "t": 390,
+     "eco": 1575,
+     "military": 0
+    },
+    {
+     "t": 420,
+     "eco": 1725,
+     "military": 0
+    },
+    {
+     "t": 450,
+     "eco": 1800,
+     "military": 0
+    },
+    {
+     "t": 480,
+     "eco": 1800,
+     "military": 175
+    },
+    {
+     "t": 510,
+     "eco": 1800,
+     "military": 201
+    },
+    {
+     "t": 540,
+     "eco": 1850,
+     "military": 378
+    },
+    {
+     "t": 570,
+     "eco": 2150,
+     "military": 378
+    },
+    {
+     "t": 600,
+     "eco": 2460,
+     "military": 538
+    },
+    {
+     "t": 630,
+     "eco": 2580,
+     "military": 698
+    },
+    {
+     "t": 660,
+     "eco": 2800,
+     "military": 698
+    },
+    {
+     "t": 690,
+     "eco": 3020,
+     "military": 698
+    },
+    {
+     "t": 720,
+     "eco": 3020,
+     "military": 953
+    },
+    {
+     "t": 750,
+     "eco": 3245,
+     "military": 957
+    },
+    {
+     "t": 780,
+     "eco": 3430,
+     "military": 1029
+    },
+    {
+     "t": 810,
+     "eco": 3480,
+     "military": 1309
+    },
+    {
+     "t": 840,
+     "eco": 3580,
+     "military": 1379
+    },
+    {
+     "t": 870,
+     "eco": 3890,
+     "military": 1749
+    },
+    {
+     "t": 900,
+     "eco": 4085,
+     "military": 1821
+    },
+    {
+     "t": 930,
+     "eco": 4195,
+     "military": 1891
+    },
+    {
+     "t": 960,
+     "eco": 4255,
+     "military": 1961
+    },
+    {
+     "t": 990,
+     "eco": 4305,
+     "military": 2206
+    },
+    {
+     "t": 1020,
+     "eco": 4390,
+     "military": 2240
+    },
+    {
+     "t": 1050,
+     "eco": 4440,
+     "military": 2388
+    },
+    {
+     "t": 1080,
+     "eco": 6525,
+     "military": 2668
+    },
+    {
+     "t": 1110,
+     "eco": 6525,
+     "military": 2776
+    },
+    {
+     "t": 1140,
+     "eco": 6750,
+     "military": 2846
+    },
+    {
+     "t": 1170,
+     "eco": 6975,
+     "military": 2846
+    },
+    {
+     "t": 1200,
+     "eco": 7175,
+     "military": 2846
+    },
+    {
+     "t": 1230,
+     "eco": 7175,
+     "military": 3246
+    },
+    {
+     "t": 1260,
+     "eco": 7825,
+     "military": 3621
+    },
+    {
+     "t": 1290,
+     "eco": 8125,
+     "military": 3621
+    },
+    {
+     "t": 1320,
+     "eco": 8185,
+     "military": 4421
+    },
+    {
+     "t": 1350,
+     "eco": 8475,
+     "military": 4561
+    },
+    {
+     "t": 1380,
+     "eco": 8800,
+     "military": 4856
+    },
+    {
+     "t": 1410,
+     "eco": 8950,
+     "military": 5151
+    },
+    {
+     "t": 1440,
+     "eco": 9320,
+     "military": 5466
+    },
+    {
+     "t": 1470,
+     "eco": 9455,
+     "military": 6081
+    },
+    {
+     "t": 1500,
+     "eco": 9765,
+     "military": 6221
+    },
+    {
+     "t": 1530,
+     "eco": 10195,
+     "military": 6491
+    },
+    {
+     "t": 1560,
+     "eco": 10295,
+     "military": 6801
+    },
+    {
+     "t": 1590,
+     "eco": 10820,
+     "military": 6941
+    },
+    {
+     "t": 1620,
+     "eco": 11020,
+     "military": 7081
+    },
+    {
+     "t": 1650,
+     "eco": 11420,
+     "military": 7696
+    },
+    {
+     "t": 1680,
+     "eco": 11470,
+     "military": 7696
+    },
+    {
+     "t": 1710,
+     "eco": 11470,
+     "military": 7696
+    }
+   ],
+   "2": [
+    {
+     "t": 0,
+     "eco": 0,
+     "military": 0
+    },
+    {
+     "t": 30,
+     "eco": 250,
+     "military": 0
+    },
+    {
+     "t": 60,
+     "eco": 250,
+     "military": 0
+    },
+    {
+     "t": 90,
+     "eco": 350,
+     "military": 0
+    },
+    {
+     "t": 120,
+     "eco": 450,
+     "military": 0
+    },
+    {
+     "t": 150,
+     "eco": 550,
+     "military": 0
+    },
+    {
+     "t": 180,
+     "eco": 600,
+     "military": 0
+    },
+    {
+     "t": 210,
+     "eco": 650,
+     "military": 0
+    },
+    {
+     "t": 240,
+     "eco": 775,
+     "military": 0
+    },
+    {
+     "t": 270,
+     "eco": 925,
+     "military": 0
+    },
+    {
+     "t": 300,
+     "eco": 1025,
+     "military": 0
+    },
+    {
+     "t": 330,
+     "eco": 1075,
+     "military": 0
+    },
+    {
+     "t": 360,
+     "eco": 1175,
+     "military": 0
+    },
+    {
+     "t": 390,
+     "eco": 1275,
+     "military": 0
+    },
+    {
+     "t": 420,
+     "eco": 1775,
+     "military": 250
+    },
+    {
+     "t": 450,
+     "eco": 1775,
+     "military": 250
+    },
+    {
+     "t": 480,
+     "eco": 1800,
+     "military": 264
+    },
+    {
+     "t": 510,
+     "eco": 1850,
+     "military": 264
+    },
+    {
+     "t": 540,
+     "eco": 1900,
+     "military": 284
+    },
+    {
+     "t": 570,
+     "eco": 2060,
+     "military": 469
+    },
+    {
+     "t": 600,
+     "eco": 2110,
+     "military": 483
+    },
+    {
+     "t": 630,
+     "eco": 2360,
+     "military": 483
+    },
+    {
+     "t": 660,
+     "eco": 2460,
+     "military": 710
+    },
+    {
+     "t": 690,
+     "eco": 2560,
+     "military": 780
+    },
+    {
+     "t": 720,
+     "eco": 2685,
+     "military": 962
+    },
+    {
+     "t": 750,
+     "eco": 2760,
+     "military": 1102
+    },
+    {
+     "t": 780,
+     "eco": 2870,
+     "military": 1322
+    },
+    {
+     "t": 810,
+     "eco": 3125,
+     "military": 1322
+    },
+    {
+     "t": 840,
+     "eco": 3295,
+     "military": 1522
+    },
+    {
+     "t": 870,
+     "eco": 3465,
+     "military": 1592
+    },
+    {
+     "t": 900,
+     "eco": 3590,
+     "military": 1662
+    },
+    {
+     "t": 930,
+     "eco": 3760,
+     "military": 1802
+    },
+    {
+     "t": 960,
+     "eco": 3870,
+     "military": 1872
+    },
+    {
+     "t": 990,
+     "eco": 4065,
+     "military": 1942
+    },
+    {
+     "t": 1020,
+     "eco": 4215,
+     "military": 1942
+    },
+    {
+     "t": 1050,
+     "eco": 4215,
+     "military": 1944
+    },
+    {
+     "t": 1080,
+     "eco": 4325,
+     "military": 2014
+    },
+    {
+     "t": 1110,
+     "eco": 5435,
+     "military": 2014
+    },
+    {
+     "t": 1140,
+     "eco": 5435,
+     "military": 2014
+    },
+    {
+     "t": 1170,
+     "eco": 5635,
+     "military": 2349
+    },
+    {
+     "t": 1200,
+     "eco": 5635,
+     "military": 2409
+    },
+    {
+     "t": 1230,
+     "eco": 5685,
+     "military": 2529
+    },
+    {
+     "t": 1260,
+     "eco": 5860,
+     "military": 2649
+    },
+    {
+     "t": 1290,
+     "eco": 5960,
+     "military": 3729
+    },
+    {
+     "t": 1320,
+     "eco": 6085,
+     "military": 3729
+    },
+    {
+     "t": 1350,
+     "eco": 6185,
+     "military": 4089
+    },
+    {
+     "t": 1380,
+     "eco": 6585,
+     "military": 4089
+    },
+    {
+     "t": 1410,
+     "eco": 6635,
+     "military": 4089
+    },
+    {
+     "t": 1440,
+     "eco": 6685,
+     "military": 4464
+    },
+    {
+     "t": 1470,
+     "eco": 6885,
+     "military": 4464
+    },
+    {
+     "t": 1500,
+     "eco": 6985,
+     "military": 4664
+    },
+    {
+     "t": 1530,
+     "eco": 7085,
+     "military": 4959
+    },
+    {
+     "t": 1560,
+     "eco": 7360,
+     "military": 4959
+    },
+    {
+     "t": 1590,
+     "eco": 7460,
+     "military": 5749
+    },
+    {
+     "t": 1620,
+     "eco": 7510,
+     "military": 5869
+    },
+    {
+     "t": 1650,
+     "eco": 8160,
+     "military": 6284
+    },
+    {
+     "t": 1680,
+     "eco": 8260,
+     "military": 6344
+    },
+    {
+     "t": 1710,
+     "eco": 8260,
+     "military": 6344
+    }
+   ]
+  },
+  "apm": {
+   "1": [
+    {
+     "t": 0,
+     "apm": 78
+    },
+    {
+     "t": 60,
+     "apm": 61
+    },
+    {
+     "t": 120,
+     "apm": 40
+    },
+    {
+     "t": 180,
+     "apm": 43
+    },
+    {
+     "t": 240,
+     "apm": 35
+    },
+    {
+     "t": 300,
+     "apm": 41
+    },
+    {
+     "t": 360,
+     "apm": 63
+    },
+    {
+     "t": 420,
+     "apm": 47
+    },
+    {
+     "t": 480,
+     "apm": 42
+    },
+    {
+     "t": 540,
+     "apm": 26
+    },
+    {
+     "t": 600,
+     "apm": 50
+    },
+    {
+     "t": 660,
+     "apm": 40
+    },
+    {
+     "t": 720,
+     "apm": 51
+    },
+    {
+     "t": 780,
+     "apm": 71
+    },
+    {
+     "t": 840,
+     "apm": 57
+    },
+    {
+     "t": 900,
+     "apm": 66
+    },
+    {
+     "t": 960,
+     "apm": 45
+    },
+    {
+     "t": 1020,
+     "apm": 46
+    },
+    {
+     "t": 1080,
+     "apm": 48
+    },
+    {
+     "t": 1140,
+     "apm": 46
+    },
+    {
+     "t": 1200,
+     "apm": 47
+    },
+    {
+     "t": 1260,
+     "apm": 57
+    },
+    {
+     "t": 1320,
+     "apm": 44
+    },
+    {
+     "t": 1380,
+     "apm": 51
+    },
+    {
+     "t": 1440,
+     "apm": 55
+    },
+    {
+     "t": 1500,
+     "apm": 76
+    },
+    {
+     "t": 1560,
+     "apm": 58
+    },
+    {
+     "t": 1620,
+     "apm": 54
+    },
+    {
+     "t": 1680,
+     "apm": 1
+    }
+   ],
+   "2": [
+    {
+     "t": 0,
+     "apm": 71
+    },
+    {
+     "t": 60,
+     "apm": 54
+    },
+    {
+     "t": 120,
+     "apm": 45
+    },
+    {
+     "t": 180,
+     "apm": 43
+    },
+    {
+     "t": 240,
+     "apm": 35
+    },
+    {
+     "t": 300,
+     "apm": 38
+    },
+    {
+     "t": 360,
+     "apm": 58
+    },
+    {
+     "t": 420,
+     "apm": 40
+    },
+    {
+     "t": 480,
+     "apm": 57
+    },
+    {
+     "t": 540,
+     "apm": 43
+    },
+    {
+     "t": 600,
+     "apm": 64
+    },
+    {
+     "t": 660,
+     "apm": 63
+    },
+    {
+     "t": 720,
+     "apm": 56
+    },
+    {
+     "t": 780,
+     "apm": 59
+    },
+    {
+     "t": 840,
+     "apm": 40
+    },
+    {
+     "t": 900,
+     "apm": 71
+    },
+    {
+     "t": 960,
+     "apm": 67
+    },
+    {
+     "t": 1020,
+     "apm": 32
+    },
+    {
+     "t": 1080,
+     "apm": 36
+    },
+    {
+     "t": 1140,
+     "apm": 54
+    },
+    {
+     "t": 1200,
+     "apm": 57
+    },
+    {
+     "t": 1260,
+     "apm": 88
+    },
+    {
+     "t": 1320,
+     "apm": 58
+    },
+    {
+     "t": 1380,
+     "apm": 39
+    },
+    {
+     "t": 1440,
+     "apm": 55
+    },
+    {
+     "t": 1500,
+     "apm": 69
+    },
+    {
+     "t": 1560,
+     "apm": 79
+    },
+    {
+     "t": 1620,
+     "apm": 62
+    },
+    {
+     "t": 1680,
+     "apm": 1
+    }
+   ]
+  },
+  "composition": {
+   "1": {
+    "light_cavalry": [
+     {
+      "t": 0,
+      "count": 0
+     },
+     {
+      "t": 30,
+      "count": 0
+     },
+     {
+      "t": 60,
+      "count": 0
+     },
+     {
+      "t": 90,
+      "count": 0
+     },
+     {
+      "t": 120,
+      "count": 0
+     },
+     {
+      "t": 150,
+      "count": 0
+     },
+     {
+      "t": 180,
+      "count": 0
+     },
+     {
+      "t": 210,
+      "count": 0
+     },
+     {
+      "t": 240,
+      "count": 0
+     },
+     {
+      "t": 270,
+      "count": 0
+     },
+     {
+      "t": 300,
+      "count": 0
+     },
+     {
+      "t": 330,
+      "count": 0
+     },
+     {
+      "t": 360,
+      "count": 0
+     },
+     {
+      "t": 390,
+      "count": 0
+     },
+     {
+      "t": 420,
+      "count": 0
+     },
+     {
+      "t": 450,
+      "count": 0
+     },
+     {
+      "t": 480,
+      "count": 0
+     },
+     {
+      "t": 510,
+      "count": 0
+     },
+     {
+      "t": 540,
+      "count": 0
+     },
+     {
+      "t": 570,
+      "count": 2
+     },
+     {
+      "t": 600,
+      "count": 4
+     },
+     {
+      "t": 630,
+      "count": 4
+     },
+     {
+      "t": 660,
+      "count": 4
+     },
+     {
+      "t": 690,
+      "count": 5
+     },
+     {
+      "t": 720,
+      "count": 5
+     },
+     {
+      "t": 750,
+      "count": 5
+     },
+     {
+      "t": 780,
+      "count": 5
+     },
+     {
+      "t": 810,
+      "count": 5
+     },
+     {
+      "t": 840,
+      "count": 5
+     },
+     {
+      "t": 870,
+      "count": 5
+     },
+     {
+      "t": 900,
+      "count": 5
+     },
+     {
+      "t": 930,
+      "count": 5
+     },
+     {
+      "t": 960,
+      "count": 5
+     },
+     {
+      "t": 990,
+      "count": 5
+     },
+     {
+      "t": 1020,
+      "count": 5
+     },
+     {
+      "t": 1050,
+      "count": 5
+     },
+     {
+      "t": 1080,
+      "count": 5
+     },
+     {
+      "t": 1110,
+      "count": 5
+     },
+     {
+      "t": 1140,
+      "count": 5
+     },
+     {
+      "t": 1170,
+      "count": 5
+     },
+     {
+      "t": 1200,
+      "count": 5
+     },
+     {
+      "t": 1230,
+      "count": 5
+     },
+     {
+      "t": 1260,
+      "count": 5
+     },
+     {
+      "t": 1290,
+      "count": 5
+     },
+     {
+      "t": 1320,
+      "count": 5
+     },
+     {
+      "t": 1350,
+      "count": 5
+     },
+     {
+      "t": 1380,
+      "count": 5
+     },
+     {
+      "t": 1410,
+      "count": 5
+     },
+     {
+      "t": 1440,
+      "count": 5
+     },
+     {
+      "t": 1470,
+      "count": 5
+     },
+     {
+      "t": 1500,
+      "count": 5
+     },
+     {
+      "t": 1530,
+      "count": 5
+     },
+     {
+      "t": 1560,
+      "count": 5
+     },
+     {
+      "t": 1590,
+      "count": 5
+     },
+     {
+      "t": 1620,
+      "count": 5
+     },
+     {
+      "t": 1650,
+      "count": 5
+     },
+     {
+      "t": 1680,
+      "count": 5
+     },
+     {
+      "t": 1710,
+      "count": 5
+     }
+    ],
+    "archer": [
+     {
+      "t": 0,
+      "count": 0
+     },
+     {
+      "t": 30,
+      "count": 0
+     },
+     {
+      "t": 60,
+      "count": 0
+     },
+     {
+      "t": 90,
+      "count": 0
+     },
+     {
+      "t": 120,
+      "count": 0
+     },
+     {
+      "t": 150,
+      "count": 0
+     },
+     {
+      "t": 180,
+      "count": 0
+     },
+     {
+      "t": 210,
+      "count": 0
+     },
+     {
+      "t": 240,
+      "count": 0
+     },
+     {
+      "t": 270,
+      "count": 0
+     },
+     {
+      "t": 300,
+      "count": 0
+     },
+     {
+      "t": 330,
+      "count": 0
+     },
+     {
+      "t": 360,
+      "count": 0
+     },
+     {
+      "t": 390,
+      "count": 0
+     },
+     {
+      "t": 420,
+      "count": 0
+     },
+     {
+      "t": 450,
+      "count": 0
+     },
+     {
+      "t": 480,
+      "count": 0
+     },
+     {
+      "t": 510,
+      "count": 0
+     },
+     {
+      "t": 540,
+      "count": 0
+     },
+     {
+      "t": 570,
+      "count": 0
+     },
+     {
+      "t": 600,
+      "count": 0
+     },
+     {
+      "t": 630,
+      "count": 0
+     },
+     {
+      "t": 660,
+      "count": 0
+     },
+     {
+      "t": 690,
+      "count": 0
+     },
+     {
+      "t": 720,
+      "count": 0
+     },
+     {
+      "t": 750,
+      "count": 1
+     },
+     {
+      "t": 780,
+      "count": 3
+     },
+     {
+      "t": 810,
+      "count": 4
+     },
+     {
+      "t": 840,
+      "count": 5
+     },
+     {
+      "t": 870,
+      "count": 6
+     },
+     {
+      "t": 900,
+      "count": 7
+     },
+     {
+      "t": 930,
+      "count": 8
+     },
+     {
+      "t": 960,
+      "count": 9
+     },
+     {
+      "t": 990,
+      "count": 9
+     },
+     {
+      "t": 1020,
+      "count": 11
+     },
+     {
+      "t": 1050,
+      "count": 15
+     },
+     {
+      "t": 1080,
+      "count": 15
+     },
+     {
+      "t": 1110,
+      "count": 16
+     },
+     {
+      "t": 1140,
+      "count": 16
+     },
+     {
+      "t": 1170,
+      "count": 16
+     },
+     {
+      "t": 1200,
+      "count": 16
+     },
+     {
+      "t": 1230,
+      "count": 16
+     },
+     {
+      "t": 1260,
+      "count": 16
+     },
+     {
+      "t": 1290,
+      "count": 16
+     },
+     {
+      "t": 1320,
+      "count": 18
+     },
+     {
+      "t": 1350,
+      "count": 18
+     },
+     {
+      "t": 1380,
+      "count": 18
+     },
+     {
+      "t": 1410,
+      "count": 20
+     },
+     {
+      "t": 1440,
+      "count": 22
+     },
+     {
+      "t": 1470,
+      "count": 24
+     },
+     {
+      "t": 1500,
+      "count": 25
+     },
+     {
+      "t": 1530,
+      "count": 28
+     },
+     {
+      "t": 1560,
+      "count": 30
+     },
+     {
+      "t": 1590,
+      "count": 32
+     },
+     {
+      "t": 1620,
+      "count": 34
+     },
+     {
+      "t": 1650,
+      "count": 34
+     },
+     {
+      "t": 1680,
+      "count": 34
+     },
+     {
+      "t": 1710,
+      "count": 34
+     }
+    ],
+    "siege": [
+     {
+      "t": 0,
+      "count": 0
+     },
+     {
+      "t": 30,
+      "count": 0
+     },
+     {
+      "t": 60,
+      "count": 0
+     },
+     {
+      "t": 90,
+      "count": 0
+     },
+     {
+      "t": 120,
+      "count": 0
+     },
+     {
+      "t": 150,
+      "count": 0
+     },
+     {
+      "t": 180,
+      "count": 0
+     },
+     {
+      "t": 210,
+      "count": 0
+     },
+     {
+      "t": 240,
+      "count": 0
+     },
+     {
+      "t": 270,
+      "count": 0
+     },
+     {
+      "t": 300,
+      "count": 0
+     },
+     {
+      "t": 330,
+      "count": 0
+     },
+     {
+      "t": 360,
+      "count": 0
+     },
+     {
+      "t": 390,
+      "count": 0
+     },
+     {
+      "t": 420,
+      "count": 0
+     },
+     {
+      "t": 450,
+      "count": 0
+     },
+     {
+      "t": 480,
+      "count": 0
+     },
+     {
+      "t": 510,
+      "count": 0
+     },
+     {
+      "t": 540,
+      "count": 0
+     },
+     {
+      "t": 570,
+      "count": 0
+     },
+     {
+      "t": 600,
+      "count": 0
+     },
+     {
+      "t": 630,
+      "count": 0
+     },
+     {
+      "t": 660,
+      "count": 0
+     },
+     {
+      "t": 690,
+      "count": 0
+     },
+     {
+      "t": 720,
+      "count": 0
+     },
+     {
+      "t": 750,
+      "count": 0
+     },
+     {
+      "t": 780,
+      "count": 0
+     },
+     {
+      "t": 810,
+      "count": 0
+     },
+     {
+      "t": 840,
+      "count": 0
+     },
+     {
+      "t": 870,
+      "count": 0
+     },
+     {
+      "t": 900,
+      "count": 0
+     },
+     {
+      "t": 930,
+      "count": 0
+     },
+     {
+      "t": 960,
+      "count": 0
+     },
+     {
+      "t": 990,
+      "count": 0
+     },
+     {
+      "t": 1020,
+      "count": 0
+     },
+     {
+      "t": 1050,
+      "count": 0
+     },
+     {
+      "t": 1080,
+      "count": 0
+     },
+     {
+      "t": 1110,
+      "count": 0
+     },
+     {
+      "t": 1140,
+      "count": 0
+     },
+     {
+      "t": 1170,
+      "count": 0
+     },
+     {
+      "t": 1200,
+      "count": 0
+     },
+     {
+      "t": 1230,
+      "count": 0
+     },
+     {
+      "t": 1260,
+      "count": 0
+     },
+     {
+      "t": 1290,
+      "count": 0
+     },
+     {
+      "t": 1320,
+      "count": 0
+     },
+     {
+      "t": 1350,
+      "count": 1
+     },
+     {
+      "t": 1380,
+      "count": 2
+     },
+     {
+      "t": 1410,
+      "count": 2
+     },
+     {
+      "t": 1440,
+      "count": 2
+     },
+     {
+      "t": 1470,
+      "count": 2
+     },
+     {
+      "t": 1500,
+      "count": 2
+     },
+     {
+      "t": 1530,
+      "count": 2
+     },
+     {
+      "t": 1560,
+      "count": 2
+     },
+     {
+      "t": 1590,
+      "count": 2
+     },
+     {
+      "t": 1620,
+      "count": 2
+     },
+     {
+      "t": 1650,
+      "count": 2
+     },
+     {
+      "t": 1680,
+      "count": 2
+     },
+     {
+      "t": 1710,
+      "count": 2
+     }
+    ],
+    "monk": [
+     {
+      "t": 0,
+      "count": 0
+     },
+     {
+      "t": 30,
+      "count": 0
+     },
+     {
+      "t": 60,
+      "count": 0
+     },
+     {
+      "t": 90,
+      "count": 0
+     },
+     {
+      "t": 120,
+      "count": 0
+     },
+     {
+      "t": 150,
+      "count": 0
+     },
+     {
+      "t": 180,
+      "count": 0
+     },
+     {
+      "t": 210,
+      "count": 0
+     },
+     {
+      "t": 240,
+      "count": 0
+     },
+     {
+      "t": 270,
+      "count": 0
+     },
+     {
+      "t": 300,
+      "count": 0
+     },
+     {
+      "t": 330,
+      "count": 0
+     },
+     {
+      "t": 360,
+      "count": 0
+     },
+     {
+      "t": 390,
+      "count": 0
+     },
+     {
+      "t": 420,
+      "count": 0
+     },
+     {
+      "t": 450,
+      "count": 0
+     },
+     {
+      "t": 480,
+      "count": 0
+     },
+     {
+      "t": 510,
+      "count": 0
+     },
+     {
+      "t": 540,
+      "count": 0
+     },
+     {
+      "t": 570,
+      "count": 0
+     },
+     {
+      "t": 600,
+      "count": 0
+     },
+     {
+      "t": 630,
+      "count": 0
+     },
+     {
+      "t": 660,
+      "count": 0
+     },
+     {
+      "t": 690,
+      "count": 0
+     },
+     {
+      "t": 720,
+      "count": 0
+     },
+     {
+      "t": 750,
+      "count": 0
+     },
+     {
+      "t": 780,
+      "count": 0
+     },
+     {
+      "t": 810,
+      "count": 0
+     },
+     {
+      "t": 840,
+      "count": 0
+     },
+     {
+      "t": 870,
+      "count": 0
+     },
+     {
+      "t": 900,
+      "count": 0
+     },
+     {
+      "t": 930,
+      "count": 0
+     },
+     {
+      "t": 960,
+      "count": 0
+     },
+     {
+      "t": 990,
+      "count": 0
+     },
+     {
+      "t": 1020,
+      "count": 0
+     },
+     {
+      "t": 1050,
+      "count": 0
+     },
+     {
+      "t": 1080,
+      "count": 0
+     },
+     {
+      "t": 1110,
+      "count": 0
+     },
+     {
+      "t": 1140,
+      "count": 0
+     },
+     {
+      "t": 1170,
+      "count": 0
+     },
+     {
+      "t": 1200,
+      "count": 0
+     },
+     {
+      "t": 1230,
+      "count": 0
+     },
+     {
+      "t": 1260,
+      "count": 0
+     },
+     {
+      "t": 1290,
+      "count": 0
+     },
+     {
+      "t": 1320,
+      "count": 0
+     },
+     {
+      "t": 1350,
+      "count": 0
+     },
+     {
+      "t": 1380,
+      "count": 0
+     },
+     {
+      "t": 1410,
+      "count": 0
+     },
+     {
+      "t": 1440,
+      "count": 1
+     },
+     {
+      "t": 1470,
+      "count": 1
+     },
+     {
+      "t": 1500,
+      "count": 1
+     },
+     {
+      "t": 1530,
+      "count": 2
+     },
+     {
+      "t": 1560,
+      "count": 2
+     },
+     {
+      "t": 1590,
+      "count": 2
+     },
+     {
+      "t": 1620,
+      "count": 2
+     },
+     {
+      "t": 1650,
+      "count": 2
+     },
+     {
+      "t": 1680,
+      "count": 2
+     },
+     {
+      "t": 1710,
+      "count": 2
+     }
+    ]
+   },
+   "2": {
+    "infantry": [
+     {
+      "t": 0,
+      "count": 0
+     },
+     {
+      "t": 30,
+      "count": 0
+     },
+     {
+      "t": 60,
+      "count": 0
+     },
+     {
+      "t": 90,
+      "count": 0
+     },
+     {
+      "t": 120,
+      "count": 0
+     },
+     {
+      "t": 150,
+      "count": 0
+     },
+     {
+      "t": 180,
+      "count": 0
+     },
+     {
+      "t": 210,
+      "count": 0
+     },
+     {
+      "t": 240,
+      "count": 0
+     },
+     {
+      "t": 270,
+      "count": 0
+     },
+     {
+      "t": 300,
+      "count": 0
+     },
+     {
+      "t": 330,
+      "count": 0
+     },
+     {
+      "t": 360,
+      "count": 0
+     },
+     {
+      "t": 390,
+      "count": 0
+     },
+     {
+      "t": 420,
+      "count": 0
+     },
+     {
+      "t": 450,
+      "count": 0
+     },
+     {
+      "t": 480,
+      "count": 0
+     },
+     {
+      "t": 510,
+      "count": 0
+     },
+     {
+      "t": 540,
+      "count": 0
+     },
+     {
+      "t": 570,
+      "count": 0
+     },
+     {
+      "t": 600,
+      "count": 0
+     },
+     {
+      "t": 630,
+      "count": 2
+     },
+     {
+      "t": 660,
+      "count": 2
+     },
+     {
+      "t": 690,
+      "count": 2
+     },
+     {
+      "t": 720,
+      "count": 2
+     },
+     {
+      "t": 750,
+      "count": 2
+     },
+     {
+      "t": 780,
+      "count": 2
+     },
+     {
+      "t": 810,
+      "count": 3
+     },
+     {
+      "t": 840,
+      "count": 3
+     },
+     {
+      "t": 870,
+      "count": 3
+     },
+     {
+      "t": 900,
+      "count": 3
+     },
+     {
+      "t": 930,
+      "count": 3
+     },
+     {
+      "t": 960,
+      "count": 3
+     },
+     {
+      "t": 990,
+      "count": 3
+     },
+     {
+      "t": 1020,
+      "count": 3
+     },
+     {
+      "t": 1050,
+      "count": 3
+     },
+     {
+      "t": 1080,
+      "count": 3
+     },
+     {
+      "t": 1110,
+      "count": 3
+     },
+     {
+      "t": 1140,
+      "count": 3
+     },
+     {
+      "t": 1170,
+      "count": 3
+     },
+     {
+      "t": 1200,
+      "count": 3
+     },
+     {
+      "t": 1230,
+      "count": 3
+     },
+     {
+      "t": 1260,
+      "count": 3
+     },
+     {
+      "t": 1290,
+      "count": 3
+     },
+     {
+      "t": 1320,
+      "count": 3
+     },
+     {
+      "t": 1350,
+      "count": 3
+     },
+     {
+      "t": 1380,
+      "count": 3
+     },
+     {
+      "t": 1410,
+      "count": 3
+     },
+     {
+      "t": 1440,
+      "count": 3
+     },
+     {
+      "t": 1470,
+      "count": 3
+     },
+     {
+      "t": 1500,
+      "count": 3
+     },
+     {
+      "t": 1530,
+      "count": 3
+     },
+     {
+      "t": 1560,
+      "count": 3
+     },
+     {
+      "t": 1590,
+      "count": 3
+     },
+     {
+      "t": 1620,
+      "count": 3
+     },
+     {
+      "t": 1650,
+      "count": 3
+     },
+     {
+      "t": 1680,
+      "count": 3
+     },
+     {
+      "t": 1710,
+      "count": 3
+     }
+    ],
+    "archer": [
+     {
+      "t": 0,
+      "count": 0
+     },
+     {
+      "t": 30,
+      "count": 0
+     },
+     {
+      "t": 60,
+      "count": 0
+     },
+     {
+      "t": 90,
+      "count": 0
+     },
+     {
+      "t": 120,
+      "count": 0
+     },
+     {
+      "t": 150,
+      "count": 0
+     },
+     {
+      "t": 180,
+      "count": 0
+     },
+     {
+      "t": 210,
+      "count": 0
+     },
+     {
+      "t": 240,
+      "count": 0
+     },
+     {
+      "t": 270,
+      "count": 0
+     },
+     {
+      "t": 300,
+      "count": 0
+     },
+     {
+      "t": 330,
+      "count": 0
+     },
+     {
+      "t": 360,
+      "count": 0
+     },
+     {
+      "t": 390,
+      "count": 0
+     },
+     {
+      "t": 420,
+      "count": 0
+     },
+     {
+      "t": 450,
+      "count": 0
+     },
+     {
+      "t": 480,
+      "count": 0
+     },
+     {
+      "t": 510,
+      "count": 0
+     },
+     {
+      "t": 540,
+      "count": 0
+     },
+     {
+      "t": 570,
+      "count": 0
+     },
+     {
+      "t": 600,
+      "count": 0
+     },
+     {
+      "t": 630,
+      "count": 1
+     },
+     {
+      "t": 660,
+      "count": 2
+     },
+     {
+      "t": 690,
+      "count": 2
+     },
+     {
+      "t": 720,
+      "count": 4
+     },
+     {
+      "t": 750,
+      "count": 5
+     },
+     {
+      "t": 780,
+      "count": 5
+     },
+     {
+      "t": 810,
+      "count": 7
+     },
+     {
+      "t": 840,
+      "count": 8
+     },
+     {
+      "t": 870,
+      "count": 9
+     },
+     {
+      "t": 900,
+      "count": 11
+     },
+     {
+      "t": 930,
+      "count": 12
+     },
+     {
+      "t": 960,
+      "count": 13
+     },
+     {
+      "t": 990,
+      "count": 13
+     },
+     {
+      "t": 1020,
+      "count": 13
+     },
+     {
+      "t": 1050,
+      "count": 14
+     },
+     {
+      "t": 1080,
+      "count": 14
+     },
+     {
+      "t": 1110,
+      "count": 14
+     },
+     {
+      "t": 1140,
+      "count": 15
+     },
+     {
+      "t": 1170,
+      "count": 16
+     },
+     {
+      "t": 1200,
+      "count": 18
+     },
+     {
+      "t": 1230,
+      "count": 20
+     },
+     {
+      "t": 1260,
+      "count": 23
+     },
+     {
+      "t": 1290,
+      "count": 23
+     },
+     {
+      "t": 1320,
+      "count": 23
+     },
+     {
+      "t": 1350,
+      "count": 23
+     },
+     {
+      "t": 1380,
+      "count": 23
+     },
+     {
+      "t": 1410,
+      "count": 23
+     },
+     {
+      "t": 1440,
+      "count": 23
+     },
+     {
+      "t": 1470,
+      "count": 23
+     },
+     {
+      "t": 1500,
+      "count": 23
+     },
+     {
+      "t": 1530,
+      "count": 23
+     },
+     {
+      "t": 1560,
+      "count": 25
+     },
+     {
+      "t": 1590,
+      "count": 27
+     },
+     {
+      "t": 1620,
+      "count": 29
+     },
+     {
+      "t": 1650,
+      "count": 30
+     },
+     {
+      "t": 1680,
+      "count": 30
+     },
+     {
+      "t": 1710,
+      "count": 30
+     }
+    ],
+    "siege": [
+     {
+      "t": 0,
+      "count": 0
+     },
+     {
+      "t": 30,
+      "count": 0
+     },
+     {
+      "t": 60,
+      "count": 0
+     },
+     {
+      "t": 90,
+      "count": 0
+     },
+     {
+      "t": 120,
+      "count": 0
+     },
+     {
+      "t": 150,
+      "count": 0
+     },
+     {
+      "t": 180,
+      "count": 0
+     },
+     {
+      "t": 210,
+      "count": 0
+     },
+     {
+      "t": 240,
+      "count": 0
+     },
+     {
+      "t": 270,
+      "count": 0
+     },
+     {
+      "t": 300,
+      "count": 0
+     },
+     {
+      "t": 330,
+      "count": 0
+     },
+     {
+      "t": 360,
+      "count": 0
+     },
+     {
+      "t": 390,
+      "count": 0
+     },
+     {
+      "t": 420,
+      "count": 0
+     },
+     {
+      "t": 450,
+      "count": 0
+     },
+     {
+      "t": 480,
+      "count": 0
+     },
+     {
+      "t": 510,
+      "count": 0
+     },
+     {
+      "t": 540,
+      "count": 0
+     },
+     {
+      "t": 570,
+      "count": 0
+     },
+     {
+      "t": 600,
+      "count": 0
+     },
+     {
+      "t": 630,
+      "count": 0
+     },
+     {
+      "t": 660,
+      "count": 0
+     },
+     {
+      "t": 690,
+      "count": 0
+     },
+     {
+      "t": 720,
+      "count": 0
+     },
+     {
+      "t": 750,
+      "count": 0
+     },
+     {
+      "t": 780,
+      "count": 0
+     },
+     {
+      "t": 810,
+      "count": 0
+     },
+     {
+      "t": 840,
+      "count": 0
+     },
+     {
+      "t": 870,
+      "count": 0
+     },
+     {
+      "t": 900,
+      "count": 0
+     },
+     {
+      "t": 930,
+      "count": 0
+     },
+     {
+      "t": 960,
+      "count": 0
+     },
+     {
+      "t": 990,
+      "count": 0
+     },
+     {
+      "t": 1020,
+      "count": 0
+     },
+     {
+      "t": 1050,
+      "count": 0
+     },
+     {
+      "t": 1080,
+      "count": 0
+     },
+     {
+      "t": 1110,
+      "count": 0
+     },
+     {
+      "t": 1140,
+      "count": 0
+     },
+     {
+      "t": 1170,
+      "count": 0
+     },
+     {
+      "t": 1200,
+      "count": 0
+     },
+     {
+      "t": 1230,
+      "count": 0
+     },
+     {
+      "t": 1260,
+      "count": 0
+     },
+     {
+      "t": 1290,
+      "count": 0
+     },
+     {
+      "t": 1320,
+      "count": 0
+     },
+     {
+      "t": 1350,
+      "count": 0
+     },
+     {
+      "t": 1380,
+      "count": 0
+     },
+     {
+      "t": 1410,
+      "count": 0
+     },
+     {
+      "t": 1440,
+      "count": 0
+     },
+     {
+      "t": 1470,
+      "count": 0
+     },
+     {
+      "t": 1500,
+      "count": 1
+     },
+     {
+      "t": 1530,
+      "count": 1
+     },
+     {
+      "t": 1560,
+      "count": 2
+     },
+     {
+      "t": 1590,
+      "count": 2
+     },
+     {
+      "t": 1620,
+      "count": 3
+     },
+     {
+      "t": 1650,
+      "count": 3
+     },
+     {
+      "t": 1680,
+      "count": 3
+     },
+     {
+      "t": 1710,
+      "count": 3
+     }
+    ]
+   }
+  },
+  "villagers": {
+   "1": [
+    {
+     "t": 0,
+     "count": 3
+    },
+    {
+     "t": 30,
+     "count": 6
+    },
+    {
+     "t": 60,
+     "count": 7
+    },
+    {
+     "t": 90,
+     "count": 8
+    },
+    {
+     "t": 120,
+     "count": 8
+    },
+    {
+     "t": 150,
+     "count": 10
+    },
+    {
+     "t": 180,
+     "count": 11
+    },
+    {
+     "t": 210,
+     "count": 13
+    },
+    {
+     "t": 240,
+     "count": 14
+    },
+    {
+     "t": 270,
+     "count": 15
+    },
+    {
+     "t": 300,
+     "count": 17
+    },
+    {
+     "t": 330,
+     "count": 19
+    },
+    {
+     "t": 360,
+     "count": 19
+    },
+    {
+     "t": 390,
+     "count": 19
+    },
+    {
+     "t": 420,
+     "count": 19
+    },
+    {
+     "t": 450,
+     "count": 20
+    },
+    {
+     "t": 480,
+     "count": 20
+    },
+    {
+     "t": 510,
+     "count": 20
+    },
+    {
+     "t": 540,
+     "count": 21
+    },
+    {
+     "t": 570,
+     "count": 21
+    },
+    {
+     "t": 600,
+     "count": 22
+    },
+    {
+     "t": 630,
+     "count": 22
+    },
+    {
+     "t": 660,
+     "count": 24
+    },
+    {
+     "t": 690,
+     "count": 26
+    },
+    {
+     "t": 720,
+     "count": 26
+    },
+    {
+     "t": 750,
+     "count": 28
+    },
+    {
+     "t": 780,
+     "count": 30
+    },
+    {
+     "t": 810,
+     "count": 31
+    },
+    {
+     "t": 840,
+     "count": 33
+    },
+    {
+     "t": 870,
+     "count": 37
+    },
+    {
+     "t": 900,
+     "count": 38
+    },
+    {
+     "t": 930,
+     "count": 39
+    },
+    {
+     "t": 960,
+     "count": 39
+    },
+    {
+     "t": 990,
+     "count": 40
+    },
+    {
+     "t": 1020,
+     "count": 40
+    },
+    {
+     "t": 1050,
+     "count": 41
+    },
+    {
+     "t": 1080,
+     "count": 41
+    },
+    {
+     "t": 1110,
+     "count": 41
+    },
+    {
+     "t": 1140,
+     "count": 42
+    },
+    {
+     "t": 1170,
+     "count": 42
+    },
+    {
+     "t": 1200,
+     "count": 42
+    },
+    {
+     "t": 1230,
+     "count": 42
+    },
+    {
+     "t": 1260,
+     "count": 43
+    },
+    {
+     "t": 1290,
+     "count": 44
+    },
+    {
+     "t": 1320,
+     "count": 44
+    },
+    {
+     "t": 1350,
+     "count": 45
+    },
+    {
+     "t": 1380,
+     "count": 51
+    },
+    {
+     "t": 1410,
+     "count": 51
+    },
+    {
+     "t": 1440,
+     "count": 56
+    },
+    {
+     "t": 1470,
+     "count": 57
+    },
+    {
+     "t": 1500,
+     "count": 62
+    },
+    {
+     "t": 1530,
+     "count": 67
+    },
+    {
+     "t": 1560,
+     "count": 68
+    },
+    {
+     "t": 1590,
+     "count": 68
+    },
+    {
+     "t": 1620,
+     "count": 72
+    },
+    {
+     "t": 1650,
+     "count": 80
+    },
+    {
+     "t": 1680,
+     "count": 81
+    },
+    {
+     "t": 1710,
+     "count": 81
+    }
+   ],
+   "2": [
+    {
+     "t": 0,
+     "count": 3
+    },
+    {
+     "t": 30,
+     "count": 7
+    },
+    {
+     "t": 60,
+     "count": 7
+    },
+    {
+     "t": 90,
+     "count": 9
+    },
+    {
+     "t": 120,
+     "count": 9
+    },
+    {
+     "t": 150,
+     "count": 11
+    },
+    {
+     "t": 180,
+     "count": 12
+    },
+    {
+     "t": 210,
+     "count": 13
+    },
+    {
+     "t": 240,
+     "count": 15
+    },
+    {
+     "t": 270,
+     "count": 16
+    },
+    {
+     "t": 300,
+     "count": 18
+    },
+    {
+     "t": 330,
+     "count": 19
+    },
+    {
+     "t": 360,
+     "count": 20
+    },
+    {
+     "t": 390,
+     "count": 20
+    },
+    {
+     "t": 420,
+     "count": 20
+    },
+    {
+     "t": 450,
+     "count": 20
+    },
+    {
+     "t": 480,
+     "count": 20
+    },
+    {
+     "t": 510,
+     "count": 21
+    },
+    {
+     "t": 540,
+     "count": 22
+    },
+    {
+     "t": 570,
+     "count": 24
+    },
+    {
+     "t": 600,
+     "count": 25
+    },
+    {
+     "t": 630,
+     "count": 27
+    },
+    {
+     "t": 660,
+     "count": 28
+    },
+    {
+     "t": 690,
+     "count": 30
+    },
+    {
+     "t": 720,
+     "count": 32
+    },
+    {
+     "t": 750,
+     "count": 33
+    },
+    {
+     "t": 780,
+     "count": 34
+    },
+    {
+     "t": 810,
+     "count": 35
+    },
+    {
+     "t": 840,
+     "count": 36
+    },
+    {
+     "t": 870,
+     "count": 37
+    },
+    {
+     "t": 900,
+     "count": 39
+    },
+    {
+     "t": 930,
+     "count": 40
+    },
+    {
+     "t": 960,
+     "count": 41
+    },
+    {
+     "t": 990,
+     "count": 42
+    },
+    {
+     "t": 1020,
+     "count": 43
+    },
+    {
+     "t": 1050,
+     "count": 43
+    },
+    {
+     "t": 1080,
+     "count": 44
+    },
+    {
+     "t": 1110,
+     "count": 45
+    },
+    {
+     "t": 1140,
+     "count": 45
+    },
+    {
+     "t": 1170,
+     "count": 46
+    },
+    {
+     "t": 1200,
+     "count": 46
+    },
+    {
+     "t": 1230,
+     "count": 46
+    },
+    {
+     "t": 1260,
+     "count": 46
+    },
+    {
+     "t": 1290,
+     "count": 47
+    },
+    {
+     "t": 1320,
+     "count": 49
+    },
+    {
+     "t": 1350,
+     "count": 51
+    },
+    {
+     "t": 1380,
+     "count": 54
+    },
+    {
+     "t": 1410,
+     "count": 55
+    },
+    {
+     "t": 1440,
+     "count": 56
+    },
+    {
+     "t": 1470,
+     "count": 59
+    },
+    {
+     "t": 1500,
+     "count": 61
+    },
+    {
+     "t": 1530,
+     "count": 63
+    },
+    {
+     "t": 1560,
+     "count": 64
+    },
+    {
+     "t": 1590,
+     "count": 66
+    },
+    {
+     "t": 1620,
+     "count": 67
+    },
+    {
+     "t": 1650,
+     "count": 69
+    },
+    {
+     "t": 1680,
+     "count": 71
+    },
+    {
+     "t": 1710,
+     "count": 71
+    }
+   ]
+  },
+  "fights": [
+   {
+    "start": 614,
+    "end": 622,
+    "active_s": 8,
+    "confidence": "medium",
+    "x": 53.4,
+    "y": 85.6,
+    "commands": 9,
+    "opener": 2,
+    "elevation": {
+     "1": 0.5,
+     "2": 0
+    }
+   },
+   {
+    "start": 659,
+    "end": 678,
+    "active_s": 12,
+    "confidence": "medium",
+    "x": 88.3,
+    "y": 54,
+    "commands": 13,
+    "opener": 1,
+    "elevation": {
+     "1": 0.43,
+     "2": 0.83
+    }
+   },
+   {
+    "start": 705,
+    "end": 725,
+    "active_s": 14,
+    "confidence": "medium",
+    "x": 80.9,
+    "y": 29.7,
+    "commands": 11,
+    "opener": 2,
+    "elevation": {
+     "1": 0,
+     "2": 0
+    }
+   },
+   {
+    "start": 799,
+    "end": 814,
+    "active_s": 15,
+    "confidence": "medium",
+    "x": 68.5,
+    "y": 34.4,
+    "commands": 8,
+    "opener": 2,
+    "elevation": {
+     "1": 2,
+     "2": 1.33
+    }
+   },
+   {
+    "start": 908,
+    "end": 929,
+    "active_s": 9,
+    "confidence": "medium",
+    "x": 94.2,
+    "y": 49.6,
+    "commands": 11,
+    "opener": 1,
+    "elevation": {
+     "1": 0.8,
+     "2": 1
+    }
+   },
+   {
+    "start": 1172,
+    "end": 1180,
+    "active_s": 8,
+    "confidence": "medium",
+    "x": 110.2,
+    "y": 51.1,
+    "commands": 6,
+    "opener": 2,
+    "elevation": {
+     "1": 0,
+     "2": 0
+    }
+   },
+   {
+    "start": 1241,
+    "end": 1254,
+    "active_s": 13,
+    "confidence": "medium",
+    "x": 113.9,
+    "y": 50,
+    "commands": 7,
+    "opener": 2,
+    "elevation": {
+     "1": 0,
+     "2": 0
+    }
+   },
+   {
+    "start": 1605,
+    "end": 1617,
+    "active_s": 12,
+    "confidence": "medium",
+    "x": 79.3,
+    "y": 36.9,
+    "commands": 17,
+    "opener": 2,
+    "elevation": {
+     "1": 0,
+     "2": 0
+    }
+   },
+   {
+    "start": 1657,
+    "end": 1670,
+    "active_s": 13,
+    "confidence": "medium",
+    "x": 109,
+    "y": 39.2,
+    "commands": 6,
+    "opener": 2,
+    "elevation": {
+     "1": 0,
+     "2": 0
+    }
+   }
+  ],
+  "timeline_events": [
+   {
+    "player": 1,
+    "kind": "feudal_click",
+    "t": 389
+   },
+   {
+    "player": 2,
+    "kind": "feudal_click",
+    "t": 402
+   },
+   {
+    "player": 1,
+    "kind": "feudal_reached",
+    "t": 519
+   },
+   {
+    "player": 2,
+    "kind": "feudal_reached",
+    "t": 532
+   },
+   {
+    "player": 1,
+    "kind": "castle_click",
+    "t": 1058
+   },
+   {
+    "player": 2,
+    "kind": "castle_click",
+    "t": 1096
+   },
+   {
+    "player": 1,
+    "kind": "castle_reached",
+    "t": 1218
+   },
+   {
+    "player": 1,
+    "kind": "town_center",
+    "t": 1244,
+    "x": 57,
+    "y": 84
+   },
+   {
+    "player": 2,
+    "kind": "castle_reached",
+    "t": 1256
+   },
+   {
+    "player": 2,
+    "kind": "town_center",
+    "t": 1428,
+    "x": 91,
+    "y": 15
+   },
+   {
+    "player": 1,
+    "kind": "town_center",
+    "t": 1442,
+    "x": 29,
+    "y": 109
+   },
+   {
+    "player": 2,
+    "kind": "town_center",
+    "t": 1574,
+    "x": 112,
+    "y": 26
+   }
+  ],
+  "camera_heatmap": {
+   "pov": 1,
+   "cell_size": 7,
+   "dimension": 120,
+   "cells": [
+    {
+     "cx": 1,
+     "cy": 15,
+     "n": 6
+    },
+    {
+     "cx": 1,
+     "cy": 16,
+     "n": 4
+    },
+    {
+     "cx": 2,
+     "cy": 11,
+     "n": 2
+    },
+    {
+     "cx": 2,
+     "cy": 12,
+     "n": 4
+    },
+    {
+     "cx": 2,
+     "cy": 13,
+     "n": 17
+    },
+    {
+     "cx": 2,
+     "cy": 14,
+     "n": 14
+    },
+    {
+     "cx": 2,
+     "cy": 15,
+     "n": 2
+    },
+    {
+     "cx": 2,
+     "cy": 16,
+     "n": 3
+    },
+    {
+     "cx": 2,
+     "cy": 17,
+     "n": 6
+    },
+    {
+     "cx": 3,
+     "cy": 9,
+     "n": 8
+    },
+    {
+     "cx": 3,
+     "cy": 11,
+     "n": 4
+    },
+    {
+     "cx": 3,
+     "cy": 12,
+     "n": 4
+    },
+    {
+     "cx": 3,
+     "cy": 13,
+     "n": 2
+    },
+    {
+     "cx": 3,
+     "cy": 14,
+     "n": 25
+    },
+    {
+     "cx": 3,
+     "cy": 15,
+     "n": 69
+    },
+    {
+     "cx": 3,
+     "cy": 16,
+     "n": 61
+    },
+    {
+     "cx": 4,
+     "cy": 11,
+     "n": 5
+    },
+    {
+     "cx": 4,
+     "cy": 12,
+     "n": 8
+    },
+    {
+     "cx": 4,
+     "cy": 13,
+     "n": 28
+    },
+    {
+     "cx": 4,
+     "cy": 14,
+     "n": 12
+    },
+    {
+     "cx": 4,
+     "cy": 15,
+     "n": 475
+    },
+    {
+     "cx": 4,
+     "cy": 16,
+     "n": 22
+    },
+    {
+     "cx": 5,
+     "cy": 5,
+     "n": 5
+    },
+    {
+     "cx": 5,
+     "cy": 10,
+     "n": 3
+    },
+    {
+     "cx": 5,
+     "cy": 12,
+     "n": 141
+    },
+    {
+     "cx": 5,
+     "cy": 13,
+     "n": 44
+    },
+    {
+     "cx": 5,
+     "cy": 14,
+     "n": 2502
+    },
+    {
+     "cx": 5,
+     "cy": 15,
+     "n": 15
+    },
+    {
+     "cx": 6,
+     "cy": 5,
+     "n": 5
+    },
+    {
+     "cx": 6,
+     "cy": 7,
+     "n": 20
+    },
+    {
+     "cx": 6,
+     "cy": 9,
+     "n": 16
+    },
+    {
+     "cx": 6,
+     "cy": 11,
+     "n": 6
+    },
+    {
+     "cx": 6,
+     "cy": 12,
+     "n": 40
+    },
+    {
+     "cx": 6,
+     "cy": 13,
+     "n": 139
+    },
+    {
+     "cx": 6,
+     "cy": 14,
+     "n": 27
+    },
+    {
+     "cx": 6,
+     "cy": 15,
+     "n": 18
+    },
+    {
+     "cx": 6,
+     "cy": 16,
+     "n": 19
+    },
+    {
+     "cx": 7,
+     "cy": 3,
+     "n": 2
+    },
+    {
+     "cx": 7,
+     "cy": 6,
+     "n": 15
+    },
+    {
+     "cx": 7,
+     "cy": 7,
+     "n": 4
+    },
+    {
+     "cx": 7,
+     "cy": 9,
+     "n": 6
+    },
+    {
+     "cx": 7,
+     "cy": 10,
+     "n": 4
+    },
+    {
+     "cx": 7,
+     "cy": 11,
+     "n": 42
+    },
+    {
+     "cx": 7,
+     "cy": 12,
+     "n": 127
+    },
+    {
+     "cx": 7,
+     "cy": 13,
+     "n": 19
+    },
+    {
+     "cx": 7,
+     "cy": 14,
+     "n": 73
+    },
+    {
+     "cx": 7,
+     "cy": 15,
+     "n": 25
+    },
+    {
+     "cx": 8,
+     "cy": 5,
+     "n": 11
+    },
+    {
+     "cx": 8,
+     "cy": 7,
+     "n": 10
+    },
+    {
+     "cx": 8,
+     "cy": 8,
+     "n": 19
+    },
+    {
+     "cx": 8,
+     "cy": 9,
+     "n": 4
+    },
+    {
+     "cx": 8,
+     "cy": 10,
+     "n": 23
+    },
+    {
+     "cx": 8,
+     "cy": 11,
+     "n": 53
+    },
+    {
+     "cx": 8,
+     "cy": 12,
+     "n": 135
+    },
+    {
+     "cx": 8,
+     "cy": 13,
+     "n": 7
+    },
+    {
+     "cx": 8,
+     "cy": 14,
+     "n": 2
+    },
+    {
+     "cx": 9,
+     "cy": 2,
+     "n": 10
+    },
+    {
+     "cx": 9,
+     "cy": 3,
+     "n": 3
+    },
+    {
+     "cx": 9,
+     "cy": 4,
+     "n": 56
+    },
+    {
+     "cx": 9,
+     "cy": 5,
+     "n": 35
+    },
+    {
+     "cx": 9,
+     "cy": 6,
+     "n": 8
+    },
+    {
+     "cx": 9,
+     "cy": 7,
+     "n": 34
+    },
+    {
+     "cx": 9,
+     "cy": 8,
+     "n": 24
+    },
+    {
+     "cx": 9,
+     "cy": 9,
+     "n": 16
+    },
+    {
+     "cx": 9,
+     "cy": 10,
+     "n": 38
+    },
+    {
+     "cx": 9,
+     "cy": 11,
+     "n": 74
+    },
+    {
+     "cx": 9,
+     "cy": 12,
+     "n": 14
+    },
+    {
+     "cx": 10,
+     "cy": 2,
+     "n": 34
+    },
+    {
+     "cx": 10,
+     "cy": 3,
+     "n": 2
+    },
+    {
+     "cx": 10,
+     "cy": 4,
+     "n": 122
+    },
+    {
+     "cx": 10,
+     "cy": 5,
+     "n": 62
+    },
+    {
+     "cx": 10,
+     "cy": 6,
+     "n": 80
+    },
+    {
+     "cx": 10,
+     "cy": 7,
+     "n": 12
+    },
+    {
+     "cx": 10,
+     "cy": 8,
+     "n": 25
+    },
+    {
+     "cx": 10,
+     "cy": 9,
+     "n": 20
+    },
+    {
+     "cx": 10,
+     "cy": 10,
+     "n": 29
+    },
+    {
+     "cx": 10,
+     "cy": 11,
+     "n": 38
+    },
+    {
+     "cx": 11,
+     "cy": 3,
+     "n": 24
+    },
+    {
+     "cx": 11,
+     "cy": 4,
+     "n": 50
+    },
+    {
+     "cx": 11,
+     "cy": 5,
+     "n": 121
+    },
+    {
+     "cx": 11,
+     "cy": 6,
+     "n": 40
+    },
+    {
+     "cx": 11,
+     "cy": 7,
+     "n": 96
+    },
+    {
+     "cx": 11,
+     "cy": 8,
+     "n": 48
+    },
+    {
+     "cx": 11,
+     "cy": 9,
+     "n": 25
+    },
+    {
+     "cx": 11,
+     "cy": 10,
+     "n": 125
+    },
+    {
+     "cx": 11,
+     "cy": 11,
+     "n": 15
+    },
+    {
+     "cx": 12,
+     "cy": 2,
+     "n": 12
+    },
+    {
+     "cx": 12,
+     "cy": 3,
+     "n": 4
+    },
+    {
+     "cx": 12,
+     "cy": 4,
+     "n": 31
+    },
+    {
+     "cx": 12,
+     "cy": 5,
+     "n": 24
+    },
+    {
+     "cx": 12,
+     "cy": 6,
+     "n": 148
+    },
+    {
+     "cx": 12,
+     "cy": 7,
+     "n": 59
+    },
+    {
+     "cx": 12,
+     "cy": 8,
+     "n": 71
+    },
+    {
+     "cx": 12,
+     "cy": 9,
+     "n": 111
+    },
+    {
+     "cx": 12,
+     "cy": 10,
+     "n": 4
+    },
+    {
+     "cx": 13,
+     "cy": 2,
+     "n": 31
+    },
+    {
+     "cx": 13,
+     "cy": 3,
+     "n": 27
+    },
+    {
+     "cx": 13,
+     "cy": 4,
+     "n": 2
+    },
+    {
+     "cx": 13,
+     "cy": 5,
+     "n": 14
+    },
+    {
+     "cx": 13,
+     "cy": 6,
+     "n": 191
+    },
+    {
+     "cx": 13,
+     "cy": 7,
+     "n": 100
+    },
+    {
+     "cx": 13,
+     "cy": 8,
+     "n": 48
+    },
+    {
+     "cx": 13,
+     "cy": 9,
+     "n": 10
+    },
+    {
+     "cx": 14,
+     "cy": 3,
+     "n": 10
+    },
+    {
+     "cx": 14,
+     "cy": 4,
+     "n": 68
+    },
+    {
+     "cx": 14,
+     "cy": 5,
+     "n": 36
+    },
+    {
+     "cx": 14,
+     "cy": 6,
+     "n": 57
+    },
+    {
+     "cx": 14,
+     "cy": 7,
+     "n": 23
+    },
+    {
+     "cx": 14,
+     "cy": 8,
+     "n": 51
+    },
+    {
+     "cx": 14,
+     "cy": 9,
+     "n": 7
+    },
+    {
+     "cx": 14,
+     "cy": 10,
+     "n": 3
+    },
+    {
+     "cx": 15,
+     "cy": 0,
+     "n": 7
+    },
+    {
+     "cx": 15,
+     "cy": 2,
+     "n": 7
+    },
+    {
+     "cx": 15,
+     "cy": 3,
+     "n": 40
+    },
+    {
+     "cx": 15,
+     "cy": 4,
+     "n": 49
+    },
+    {
+     "cx": 15,
+     "cy": 5,
+     "n": 44
+    },
+    {
+     "cx": 15,
+     "cy": 6,
+     "n": 151
+    },
+    {
+     "cx": 15,
+     "cy": 7,
+     "n": 44
+    },
+    {
+     "cx": 15,
+     "cy": 8,
+     "n": 81
+    },
+    {
+     "cx": 15,
+     "cy": 9,
+     "n": 1
+    },
+    {
+     "cx": 16,
+     "cy": 2,
+     "n": 15
+    },
+    {
+     "cx": 16,
+     "cy": 3,
+     "n": 3
+    },
+    {
+     "cx": 16,
+     "cy": 4,
+     "n": 1
+    },
+    {
+     "cx": 16,
+     "cy": 5,
+     "n": 16
+    },
+    {
+     "cx": 16,
+     "cy": 6,
+     "n": 3
+    },
+    {
+     "cx": 16,
+     "cy": 7,
+     "n": 89
+    },
+    {
+     "cx": 16,
+     "cy": 8,
+     "n": 4
+    }
+   ]
+  },
+  "map_overlay": {
+   "1": {
+    "start": {
+     "x": 40,
+     "y": 100
+    },
+    "buildings": [
+     {
+      "t": 1,
+      "id": 70,
+      "kind": "house",
+      "x": 41,
+      "y": 91,
+      "name": "House"
+     },
+     {
+      "t": 2,
+      "id": 70,
+      "kind": "house",
+      "x": 37,
+      "y": 108,
+      "name": "House"
+     },
+     {
+      "t": 113,
+      "id": 562,
+      "kind": "lumber_camp",
+      "x": 29,
+      "y": 110,
+      "name": "Lumber Camp"
+     },
+     {
+      "t": 174,
+      "id": 70,
+      "kind": "house",
+      "x": 24,
+      "y": 108,
+      "name": "House"
+     },
+     {
+      "t": 326,
+      "id": 68,
+      "kind": "mill",
+      "x": 49,
+      "y": 107,
+      "name": "Mill"
+     },
+     {
+      "t": 408,
+      "id": 562,
+      "kind": "lumber_camp",
+      "x": 29,
+      "y": 90,
+      "name": "Lumber Camp"
+     },
+     {
+      "t": 441,
+      "id": 70,
+      "kind": "house",
+      "x": 53,
+      "y": 105,
+      "name": "House"
+     },
+     {
+      "t": 472,
+      "id": 12,
+      "kind": "barracks",
+      "x": 52.5,
+      "y": 102.5,
+      "name": "Barracks"
+     },
+     {
+      "t": 534,
+      "id": 101,
+      "kind": "stable",
+      "x": 49.5,
+      "y": 102.5,
+      "name": "Stable"
+     },
+     {
+      "t": 583,
+      "id": 70,
+      "kind": "house",
+      "x": 51,
+      "y": 110,
+      "name": "House"
+     },
+     {
+      "t": 584,
+      "id": 70,
+      "kind": "house",
+      "x": 50,
+      "y": 112,
+      "name": "House"
+     },
+     {
+      "t": 595,
+      "id": 50,
+      "kind": "farm",
+      "x": 40.5,
+      "y": 103.5,
+      "name": "Farm"
+     },
+     {
+      "t": 613,
+      "id": 50,
+      "kind": "farm",
+      "x": 37.5,
+      "y": 103.5,
+      "name": "Farm"
+     },
+     {
+      "t": 626,
+      "id": 50,
+      "kind": "farm",
+      "x": 43.5,
+      "y": 100.5,
+      "name": "Farm"
+     },
+     {
+      "t": 642,
+      "id": 50,
+      "kind": "farm",
+      "x": 34.5,
+      "y": 103.5,
+      "name": "Farm"
+     },
+     {
+      "t": 647,
+      "id": 50,
+      "kind": "farm",
+      "x": 39.5,
+      "y": 96.5,
+      "name": "Farm"
+     },
+     {
+      "t": 673,
+      "id": 50,
+      "kind": "farm",
+      "x": 43.5,
+      "y": 97.5,
+      "name": "Farm"
+     },
+     {
+      "t": 681,
+      "id": 50,
+      "kind": "farm",
+      "x": 43.5,
+      "y": 103.5,
+      "name": "Farm"
+     },
+     {
+      "t": 719,
+      "id": 87,
+      "kind": "archery_range",
+      "x": 40.5,
+      "y": 85.5,
+      "name": "Archery Range"
+     },
+     {
+      "t": 733,
+      "id": 584,
+      "kind": "mining_camp",
+      "x": 39,
+      "y": 89,
+      "name": "Mining Camp"
+     },
+     {
+      "t": 746,
+      "id": 70,
+      "kind": "house",
+      "x": 38,
+      "y": 85,
+      "name": "House"
+     },
+     {
+      "t": 771,
+      "id": 50,
+      "kind": "farm",
+      "x": 46.5,
+      "y": 100.5,
+      "name": "Farm"
+     },
+     {
+      "t": 776,
+      "id": 70,
+      "kind": "house",
+      "x": 43,
+      "y": 88,
+      "name": "House"
+     },
+     {
+      "t": 790,
+      "id": 103,
+      "kind": "blacksmith",
+      "x": 49.5,
+      "y": 114.5,
+      "name": "Blacksmith"
+     },
+     {
+      "t": 844,
+      "id": 70,
+      "kind": "house",
+      "x": 23,
+      "y": 90,
+      "name": "House"
+     },
+     {
+      "t": 844,
+      "id": 70,
+      "kind": "house",
+      "x": 22,
+      "y": 92,
+      "name": "House"
+     },
+     {
+      "t": 860,
+      "id": 50,
+      "kind": "farm",
+      "x": 42.5,
+      "y": 94.5,
+      "name": "Farm"
+     },
+     {
+      "t": 872,
+      "id": 50,
+      "kind": "farm",
+      "x": 43.5,
+      "y": 106.5,
+      "name": "Farm"
+     },
+     {
+      "t": 882,
+      "id": 70,
+      "kind": "house",
+      "x": 22,
+      "y": 94,
+      "name": "House"
+     },
+     {
+      "t": 886,
+      "id": 50,
+      "kind": "farm",
+      "x": 40.5,
+      "y": 106.5,
+      "name": "Farm"
+     },
+     {
+      "t": 917,
+      "id": 50,
+      "kind": "farm",
+      "x": 46.5,
+      "y": 106.5,
+      "name": "Farm"
+     },
+     {
+      "t": 936,
+      "id": 50,
+      "kind": "farm",
+      "x": 46.5,
+      "y": 109.5,
+      "name": "Farm"
+     },
+     {
+      "t": 970,
+      "id": 87,
+      "kind": "archery_range",
+      "x": 44.5,
+      "y": 91.5,
+      "name": "Archery Range"
+     },
+     {
+      "t": 992,
+      "id": 50,
+      "kind": "farm",
+      "x": 36.5,
+      "y": 100.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1002,
+      "id": 70,
+      "kind": "house",
+      "x": 25,
+      "y": 119,
+      "name": "House"
+     },
+     {
+      "t": 1050,
+      "id": 50,
+      "kind": "farm",
+      "x": 36.5,
+      "y": 97.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1073,
+      "id": 70,
+      "kind": "house",
+      "x": 53,
+      "y": 108,
+      "name": "House"
+     },
+     {
+      "t": 1178,
+      "id": 562,
+      "kind": "lumber_camp",
+      "x": 28,
+      "y": 112,
+      "name": "Lumber Camp"
+     },
+     {
+      "t": 1198,
+      "id": 562,
+      "kind": "lumber_camp",
+      "x": 30,
+      "y": 87,
+      "name": "Lumber Camp"
+     },
+     {
+      "t": 1244,
+      "id": 621,
+      "kind": "tc",
+      "x": 57,
+      "y": 84,
+      "name": "Town Center"
+     },
+     {
+      "t": 1301,
+      "id": 49,
+      "kind": "siege_workshop",
+      "x": 77,
+      "y": 73,
+      "name": "Siege Workshop"
+     },
+     {
+      "t": 1306,
+      "id": 50,
+      "kind": "farm",
+      "x": 37.5,
+      "y": 103.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1323,
+      "id": 50,
+      "kind": "farm",
+      "x": 40.5,
+      "y": 103.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1329,
+      "id": 50,
+      "kind": "farm",
+      "x": 33.5,
+      "y": 100.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1330,
+      "id": 50,
+      "kind": "farm",
+      "x": 33.5,
+      "y": 97.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1337,
+      "id": 50,
+      "kind": "farm",
+      "x": 43.5,
+      "y": 100.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1374,
+      "id": 70,
+      "kind": "house",
+      "x": 80,
+      "y": 79,
+      "name": "House"
+     },
+     {
+      "t": 1411,
+      "id": 104,
+      "kind": "monastery",
+      "x": 82.5,
+      "y": 79.5,
+      "name": "Monastery"
+     },
+     {
+      "t": 1420,
+      "id": 50,
+      "kind": "farm",
+      "x": 43.5,
+      "y": 103.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1431,
+      "id": 50,
+      "kind": "farm",
+      "x": 33.5,
+      "y": 94.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1442,
+      "id": 621,
+      "kind": "tc",
+      "x": 29,
+      "y": 109,
+      "name": "Town Center"
+     },
+     {
+      "t": 1448,
+      "id": 70,
+      "kind": "house",
+      "x": 77,
+      "y": 82,
+      "name": "House"
+     },
+     {
+      "t": 1460,
+      "id": 50,
+      "kind": "farm",
+      "x": 53.5,
+      "y": 85.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1472,
+      "id": 50,
+      "kind": "farm",
+      "x": 39.5,
+      "y": 96.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1503,
+      "id": 209,
+      "kind": "university",
+      "x": 45,
+      "y": 116,
+      "name": "University"
+     },
+     {
+      "t": 1515,
+      "id": 50,
+      "kind": "farm",
+      "x": 32.5,
+      "y": 108.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1528,
+      "id": 50,
+      "kind": "farm",
+      "x": 55.5,
+      "y": 80.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1529,
+      "id": 50,
+      "kind": "farm",
+      "x": 58.5,
+      "y": 80.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1541,
+      "id": 70,
+      "kind": "house",
+      "x": 62,
+      "y": 85,
+      "name": "House"
+     },
+     {
+      "t": 1542,
+      "id": 70,
+      "kind": "house",
+      "x": 62,
+      "y": 83,
+      "name": "House"
+     },
+     {
+      "t": 1572,
+      "id": 70,
+      "kind": "house",
+      "x": 53,
+      "y": 77,
+      "name": "House"
+     }
+    ],
+    "walls": [
+     {
+      "t": 484,
+      "x1": 25,
+      "y1": 89,
+      "x2": 25,
+      "y2": 89,
+      "palisade": true
+     },
+     {
+      "t": 485,
+      "x1": 26,
+      "y1": 90,
+      "x2": 26,
+      "y2": 90,
+      "palisade": true
+     },
+     {
+      "t": 486,
+      "x1": 27,
+      "y1": 90,
+      "x2": 27,
+      "y2": 90,
+      "palisade": true
+     },
+     {
+      "t": 492,
+      "x1": 34,
+      "y1": 87,
+      "x2": 34,
+      "y2": 87,
+      "palisade": true
+     },
+     {
+      "t": 493,
+      "x1": 33,
+      "y1": 90,
+      "x2": 33,
+      "y2": 90,
+      "palisade": true
+     },
+     {
+      "t": 493,
+      "x1": 32,
+      "y1": 90,
+      "x2": 32,
+      "y2": 90,
+      "palisade": true
+     },
+     {
+      "t": 494,
+      "x1": 31,
+      "y1": 90,
+      "x2": 31,
+      "y2": 90,
+      "palisade": true
+     },
+     {
+      "t": 495,
+      "x1": 30,
+      "y1": 90,
+      "x2": 30,
+      "y2": 90,
+      "palisade": true
+     },
+     {
+      "t": 500,
+      "x1": 27,
+      "y1": 109,
+      "x2": 27,
+      "y2": 109,
+      "palisade": true
+     },
+     {
+      "t": 501,
+      "x1": 26,
+      "y1": 109,
+      "x2": 26,
+      "y2": 109,
+      "palisade": true
+     },
+     {
+      "t": 504,
+      "x1": 30,
+      "y1": 108,
+      "x2": 30,
+      "y2": 108,
+      "palisade": true
+     },
+     {
+      "t": 505,
+      "x1": 31,
+      "y1": 108,
+      "x2": 31,
+      "y2": 108,
+      "palisade": true
+     },
+     {
+      "t": 505,
+      "x1": 32,
+      "y1": 109,
+      "x2": 32,
+      "y2": 109,
+      "palisade": true
+     },
+     {
+      "t": 516,
+      "x1": 33,
+      "y1": 110,
+      "x2": 33,
+      "y2": 110,
+      "palisade": true
+     },
+     {
+      "t": 748,
+      "x1": 37,
+      "y1": 83,
+      "x2": 36,
+      "y2": 82,
+      "palisade": true
+     },
+     {
+      "t": 777,
+      "x1": 42,
+      "y1": 89,
+      "x2": 42,
+      "y2": 89,
+      "palisade": true
+     },
+     {
+      "t": 875,
+      "x1": 51,
+      "y1": 107,
+      "x2": 51,
+      "y2": 107,
+      "palisade": true
+     },
+     {
+      "t": 1017,
+      "x1": 21,
+      "y1": 95,
+      "x2": 22,
+      "y2": 111,
+      "palisade": true
+     },
+     {
+      "t": 1024,
+      "x1": 49,
+      "y1": 116,
+      "x2": 49,
+      "y2": 119,
+      "palisade": true
+     },
+     {
+      "t": 1092,
+      "x1": 52,
+      "y1": 109,
+      "x2": 52,
+      "y2": 109,
+      "palisade": true
+     },
+     {
+      "t": 1095,
+      "x1": 52,
+      "y1": 107,
+      "x2": 52,
+      "y2": 105,
+      "palisade": true
+     }
+    ]
+   },
+   "2": {
+    "start": {
+     "x": 96,
+     "y": 34
+    },
+    "buildings": [
+     {
+      "t": 2,
+      "id": 70,
+      "kind": "house",
+      "x": 96,
+      "y": 27,
+      "name": "House"
+     },
+     {
+      "t": 3,
+      "id": 70,
+      "kind": "house",
+      "x": 95,
+      "y": 41,
+      "name": "House"
+     },
+     {
+      "t": 107,
+      "id": 562,
+      "kind": "lumber_camp",
+      "x": 101,
+      "y": 45,
+      "name": "Lumber Camp"
+     },
+     {
+      "t": 230,
+      "id": 70,
+      "kind": "house",
+      "x": 81,
+      "y": 33,
+      "name": "House"
+     },
+     {
+      "t": 257,
+      "id": 68,
+      "kind": "mill",
+      "x": 85,
+      "y": 29,
+      "name": "Mill"
+     },
+     {
+      "t": 360,
+      "id": 584,
+      "kind": "mining_camp",
+      "x": 107,
+      "y": 31,
+      "name": "Mining Camp"
+     },
+     {
+      "t": 413,
+      "id": 1665,
+      "kind": "donjon",
+      "x": 85,
+      "y": 25,
+      "name": "Donjon"
+     },
+     {
+      "t": 475,
+      "id": 70,
+      "kind": "house",
+      "x": 108,
+      "y": 52,
+      "name": "House"
+     },
+     {
+      "t": 555,
+      "id": 50,
+      "kind": "farm",
+      "x": 96.5,
+      "y": 37.5,
+      "name": "Farm"
+     },
+     {
+      "t": 559,
+      "id": 87,
+      "kind": "archery_range",
+      "x": 89.5,
+      "y": 22.5,
+      "name": "Archery Range"
+     },
+     {
+      "t": 644,
+      "id": 70,
+      "kind": "house",
+      "x": 83,
+      "y": 26,
+      "name": "House"
+     },
+     {
+      "t": 659,
+      "id": 70,
+      "kind": "house",
+      "x": 114,
+      "y": 42,
+      "name": "House"
+     },
+     {
+      "t": 699,
+      "id": 103,
+      "kind": "blacksmith",
+      "x": 117.5,
+      "y": 49.5,
+      "name": "Blacksmith"
+     },
+     {
+      "t": 704,
+      "id": 70,
+      "kind": "house",
+      "x": 81,
+      "y": 31,
+      "name": "House"
+     },
+     {
+      "t": 709,
+      "id": 796,
+      "kind": "palisade_gate",
+      "x": 80.5,
+      "y": 28,
+      "name": "Palisade Gate"
+     },
+     {
+      "t": 744,
+      "id": 70,
+      "kind": "house",
+      "x": 92,
+      "y": 23,
+      "name": "House"
+     },
+     {
+      "t": 762,
+      "id": 50,
+      "kind": "farm",
+      "x": 93.5,
+      "y": 37.5,
+      "name": "Farm"
+     },
+     {
+      "t": 785,
+      "id": 50,
+      "kind": "farm",
+      "x": 99.5,
+      "y": 37.5,
+      "name": "Farm"
+     },
+     {
+      "t": 786,
+      "id": 50,
+      "kind": "farm",
+      "x": 99.5,
+      "y": 34.5,
+      "name": "Farm"
+     },
+     {
+      "t": 787,
+      "id": 50,
+      "kind": "farm",
+      "x": 99.5,
+      "y": 31.5,
+      "name": "Farm"
+     },
+     {
+      "t": 794,
+      "id": 70,
+      "kind": "house",
+      "x": 86,
+      "y": 23,
+      "name": "House"
+     },
+     {
+      "t": 823,
+      "id": 50,
+      "kind": "farm",
+      "x": 95.5,
+      "y": 30.5,
+      "name": "Farm"
+     },
+     {
+      "t": 825,
+      "id": 50,
+      "kind": "farm",
+      "x": 99.5,
+      "y": 31.5,
+      "name": "Farm"
+     },
+     {
+      "t": 852,
+      "id": 50,
+      "kind": "farm",
+      "x": 92.5,
+      "y": 29.5,
+      "name": "Farm"
+     },
+     {
+      "t": 861,
+      "id": 50,
+      "kind": "farm",
+      "x": 92.5,
+      "y": 34.5,
+      "name": "Farm"
+     },
+     {
+      "t": 895,
+      "id": 70,
+      "kind": "house",
+      "x": 93,
+      "y": 46,
+      "name": "House"
+     },
+     {
+      "t": 900,
+      "id": 50,
+      "kind": "farm",
+      "x": 98.5,
+      "y": 28.5,
+      "name": "Farm"
+     },
+     {
+      "t": 920,
+      "id": 50,
+      "kind": "farm",
+      "x": 90.5,
+      "y": 37.5,
+      "name": "Farm"
+     },
+     {
+      "t": 951,
+      "id": 50,
+      "kind": "farm",
+      "x": 89.5,
+      "y": 34.5,
+      "name": "Farm"
+     },
+     {
+      "t": 962,
+      "id": 50,
+      "kind": "farm",
+      "x": 88.5,
+      "y": 31.5,
+      "name": "Farm"
+     },
+     {
+      "t": 979,
+      "id": 70,
+      "kind": "house",
+      "x": 91,
+      "y": 46,
+      "name": "House"
+     },
+     {
+      "t": 985,
+      "id": 50,
+      "kind": "farm",
+      "x": 101.5,
+      "y": 28.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1006,
+      "id": 562,
+      "kind": "lumber_camp",
+      "x": 98,
+      "y": 24,
+      "name": "Lumber Camp"
+     },
+     {
+      "t": 1058,
+      "id": 50,
+      "kind": "farm",
+      "x": 89.5,
+      "y": 28.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1084,
+      "id": 50,
+      "kind": "farm",
+      "x": 102.5,
+      "y": 34.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1157,
+      "id": 87,
+      "kind": "archery_range",
+      "x": 92.5,
+      "y": 26.5,
+      "name": "Archery Range"
+     },
+     {
+      "t": 1215,
+      "id": 70,
+      "kind": "house",
+      "x": 103,
+      "y": 16,
+      "name": "House"
+     },
+     {
+      "t": 1217,
+      "id": 70,
+      "kind": "house",
+      "x": 105,
+      "y": 14,
+      "name": "House"
+     },
+     {
+      "t": 1240,
+      "id": 84,
+      "kind": "market",
+      "x": 114,
+      "y": 50,
+      "name": "Market"
+     },
+     {
+      "t": 1281,
+      "id": 70,
+      "kind": "house",
+      "x": 119,
+      "y": 41,
+      "name": "House"
+     },
+     {
+      "t": 1289,
+      "id": 70,
+      "kind": "house",
+      "x": 107,
+      "y": 12,
+      "name": "House"
+     },
+     {
+      "t": 1290,
+      "id": 70,
+      "kind": "house",
+      "x": 109,
+      "y": 10,
+      "name": "House"
+     },
+     {
+      "t": 1428,
+      "id": 621,
+      "kind": "tc",
+      "x": 91,
+      "y": 15,
+      "name": "Town Center"
+     },
+     {
+      "t": 1443,
+      "id": 70,
+      "kind": "house",
+      "x": 88,
+      "y": 41,
+      "name": "House"
+     },
+     {
+      "t": 1445,
+      "id": 70,
+      "kind": "house",
+      "x": 90,
+      "y": 40,
+      "name": "House"
+     },
+     {
+      "t": 1475,
+      "id": 49,
+      "kind": "siege_workshop",
+      "x": 105,
+      "y": 25,
+      "name": "Siege Workshop"
+     },
+     {
+      "t": 1574,
+      "id": 621,
+      "kind": "tc",
+      "x": 112,
+      "y": 26,
+      "name": "Town Center"
+     },
+     {
+      "t": 1629,
+      "id": 50,
+      "kind": "farm",
+      "x": 115.5,
+      "y": 25.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1629,
+      "id": 50,
+      "kind": "farm",
+      "x": 112.5,
+      "y": 29.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1629,
+      "id": 50,
+      "kind": "farm",
+      "x": 111.5,
+      "y": 22.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1629,
+      "id": 50,
+      "kind": "farm",
+      "x": 108.5,
+      "y": 25.5,
+      "name": "Farm"
+     },
+     {
+      "t": 1630,
+      "id": 50,
+      "kind": "farm",
+      "x": 115.5,
+      "y": 28.5,
+      "name": "Farm"
+     }
+    ],
+    "walls": [
+     {
+      "t": 458,
+      "x1": 87,
+      "y1": 47,
+      "x2": 93,
+      "y2": 48,
+      "palisade": true
+     },
+     {
+      "t": 521,
+      "x1": 111,
+      "y1": 52,
+      "x2": 119,
+      "y2": 52,
+      "palisade": true
+     },
+     {
+      "t": 537,
+      "x1": 112,
+      "y1": 51,
+      "x2": 112,
+      "y2": 51,
+      "palisade": true
+     },
+     {
+      "t": 544,
+      "x1": 111,
+      "y1": 50,
+      "x2": 111,
+      "y2": 50,
+      "palisade": true
+     },
+     {
+      "t": 567,
+      "x1": 116,
+      "y1": 52,
+      "x2": 119,
+      "y2": 51,
+      "palisade": true
+     },
+     {
+      "t": 581,
+      "x1": 107,
+      "y1": 9,
+      "x2": 101,
+      "y2": 15,
+      "palisade": true
+     },
+     {
+      "t": 649,
+      "x1": 82,
+      "y1": 31,
+      "x2": 82,
+      "y2": 31,
+      "palisade": true
+     },
+     {
+      "t": 712,
+      "x1": 81,
+      "y1": 25,
+      "x2": 81,
+      "y2": 25,
+      "palisade": true
+     },
+     {
+      "t": 1033,
+      "x1": 87,
+      "y1": 23,
+      "x2": 87,
+      "y2": 23,
+      "palisade": true
+     }
+    ]
+   }
+  }
+ }
+}
