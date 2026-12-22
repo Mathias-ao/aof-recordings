@@ -1577,80 +1577,6 @@
       "tests": []
     },
     {
-      "path": "current-188329-lowelo/3v3_blackforrest_elo600-700.aoe2record",
-      "sha256": "0a7e295b95bc76743397cc581263cc5ab98b8ba9a8e5ed928e307c4d87c82dc2",
-      "bytes": 1765136,
-      "build": 188329,
-      "saveVersion": 68.9,
-      "players": [
-        "\u6881\u5c71",
-        "DISK PIZZA",
-        "sinko peso",
-        "ladypink",
-        "\u9ed8\u8ba4",
-        "seebanacho123"
-      ],
-      "gameTypeId": 0,
-      "tests": []
-    },
-    {
-      "path": "current-188329-lowelo/townbell/3v3_blackforrest_elo600-700.json",
-      "sha256": "527c0dc5b5e55586d6bcd731861c94717a7533dae1b02f2886602a393a95634b",
-      "bytes": 196417,
-      "build": 188329,
-      "saveVersion": 68.9,
-      "players": [
-        "\u6881\u5c71",
-        "DISK PIZZA",
-        "sinko peso",
-        "ladypink",
-        "\u9ed8\u8ba4",
-        "seebanacho123"
-      ],
-      "gameTypeId": 0,
-      "recording": "current-188329-lowelo/3v3_blackforrest_elo600-700.aoe2record",
-      "tests": []
-    },
-    {
-      "path": "current-188329-lowelo/4v4_arabia_elo800-1400.aoe2record",
-      "sha256": "a9c2c6f0c02c854edd77cfc16b90d9b420d4e22d9ca69b3688db389ad167e749",
-      "bytes": 3695938,
-      "build": 188329,
-      "saveVersion": 68.9,
-      "players": [
-        "Epics Lhama",
-        "ladypink",
-        "GrimLOL",
-        "seebanacho123",
-        "diossnefru1",
-        "pauloricardolaudemelo942",
-        "Sirgabranth",
-        "cruzeirodosulembalagens"
-      ],
-      "gameTypeId": 0,
-      "tests": []
-    },
-    {
-      "path": "current-188329-lowelo/townbell/4v4_arabia_elo800-1400.json",
-      "sha256": "a35f55e5f7e27e87ca0154aeb683d246671880e7cf73bba42527b502e6f4599a",
-      "bytes": 539396,
-      "build": 188329,
-      "saveVersion": 68.9,
-      "players": [
-        "Epics Lhama",
-        "ladypink",
-        "GrimLOL",
-        "seebanacho123",
-        "diossnefru1",
-        "pauloricardolaudemelo942",
-        "Sirgabranth",
-        "cruzeirodosulembalagens"
-      ],
-      "gameTypeId": 0,
-      "recording": "current-188329-lowelo/4v4_arabia_elo800-1400.aoe2record",
-      "tests": []
-    },
-    {
       "path": "current-188329-lowelo/4v4_arena_elo600-900.aoe2record",
       "sha256": "71872c82765c2e694e97ccdac62501f45c0f682479e2d3cc655d11045e853bff",
       "bytes": 3201685,
@@ -1687,45 +1613,6 @@
       ],
       "gameTypeId": 0,
       "recording": "current-188329-lowelo/4v4_arena_elo600-900.aoe2record",
-      "tests": []
-    },
-    {
-      "path": "current-188329-lowelo/4v4_shoals_elo800-1000.aoe2record",
-      "sha256": "d81f6c3a2e3df699517f39f6896da7e649ee399efed02c96bbe7adbacfab5e73",
-      "bytes": 4098261,
-      "build": 188329,
-      "saveVersion": 68.9,
-      "players": [
-        "Fantasma de Lenin",
-        "Pax1988",
-        "Burebista",
-        "sinko peso",
-        "DoblePan",
-        "Wood",
-        "Cannibal Isles",
-        "527013116"
-      ],
-      "gameTypeId": 0,
-      "tests": []
-    },
-    {
-      "path": "current-188329-lowelo/townbell/4v4_shoals_elo800-1000.json",
-      "sha256": "442379d47326311ccf84599da0bf1e90f19c648fe6cb7832742c6f1c3c672da0",
-      "bytes": 826266,
-      "build": 188329,
-      "saveVersion": 68.9,
-      "players": [
-        "Fantasma de Lenin",
-        "Pax1988",
-        "Burebista",
-        "sinko peso",
-        "DoblePan",
-        "Wood",
-        "Cannibal Isles",
-        "527013116"
-      ],
-      "gameTypeId": 0,
-      "recording": "current-188329-lowelo/4v4_shoals_elo800-1000.aoe2record",
       "tests": []
     }
   ]
