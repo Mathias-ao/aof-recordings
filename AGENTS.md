@@ -28,8 +28,6 @@ Five recordings in `current-188329/` do **not** meet this. They stay only while 
 | `FFA_188329_2` | Custom scenario (The Hobbit, 3v3) |
 | `FFA_diplo_nomad_1`, `FFA_diplo_nomad_2` | Custom scenario (Western Europe Diplomacy, 500 population), speed 2.0. Not Nomad, despite the names |
 
-Two recordings in `current-188329-lowelo/` fail it too and are not in `MANIFEST.json`: `FFA_landnomad_elo1000-1400` (the same diplomacy scenario) and `FFA_goldrush_elo1000-1500` (scenario "CA v4.0"). Do not use them.
-
 **There is no standard FFA or diplomacy recording yet.**
 
 ## Rules
