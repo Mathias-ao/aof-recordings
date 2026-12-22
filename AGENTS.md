@@ -15,6 +15,7 @@ Genuine Age of Empires II: DE recordings used by [League-of-Friends](https://git
 New recordings must have all of these, checked in the recording's own header:
 
 - build 188329 (save 68.9), Random Map, Normal speed (1.69)
+- **not a custom scenario:** the scenario file name in the header must be empty. The start-setting fields still read "standard" in a scenario, so they prove nothing on their own.
 - Dark Age start, standard resources, population 200, no treaty
 - one Town Center each, and the civilization's usual starting Villagers (normally 3; Mayans 4 and Chinese 6 by civilization bonus). A map that gives more, such as Budapest or Michi, is not standard, even when the settings say so.
 
@@ -23,9 +24,13 @@ Five recordings in `current-188329/` do **not** meet this. They stay only while 
 | File | Why |
 |---|---|
 | `4v4_188329` | 9 starting Villagers (Michi) |
-| `FFA_188329_1` | 8 to 9 starting Villagers |
-| `FFA_188329_2` | 5 of 8 players start without a Town Center |
-| `FFA_diplo_nomad_1`, `FFA_diplo_nomad_2` | Nomad start and speed 2.0 |
+| `FFA_188329_1` | Custom scenario (LOTR, Wars of the Second Age) |
+| `FFA_188329_2` | Custom scenario (The Hobbit, 3v3) |
+| `FFA_diplo_nomad_1`, `FFA_diplo_nomad_2` | Custom scenario (Western Europe Diplomacy, 500 population), speed 2.0. Not Nomad, despite the names |
+
+Two recordings in `current-188329-lowelo/` fail it too and are not in `MANIFEST.json`: `FFA_landnomad_elo1000-1400` (the same diplomacy scenario) and `FFA_goldrush_elo1000-1500` (scenario "CA v4.0"). Do not use them.
+
+**There is no standard FFA or diplomacy recording yet.**
 
 ## Rules
 

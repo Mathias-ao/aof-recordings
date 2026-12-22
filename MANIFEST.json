@@ -1583,6 +1583,45 @@
       "gameTypeId": 0,
       "recording": "current-188329-lowelo/4v4_arena_elo600-900.aoe2record",
       "tests": []
+    },
+    {
+      "path": "current-188329-lowelo/4v4_arabia_elo600-700.aoe2record",
+      "sha256": "f79920ebecbb6eaac2047bc8ff704ee561526cb5f4eda22df363ff88c627ceeb",
+      "bytes": 6155547,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Cervera",
+        "Luc_The_War",
+        "cerveritaed",
+        "AnarchistOwl",
+        "Sheshoorias",
+        "seebanacho123",
+        "Lordajelo",
+        "ladypink"
+      ],
+      "gameTypeId": 0,
+      "tests": []
+    },
+    {
+      "path": "current-188329-lowelo/townbell/4v4_arabia_elo600-700.json",
+      "sha256": "2e95549e59f8c9c7149aca85624e6a1763182b4cf166a45eda19ea766ef143b1",
+      "bytes": 836606,
+      "build": 188329,
+      "saveVersion": 68.9,
+      "players": [
+        "Cervera",
+        "Luc_The_War",
+        "cerveritaed",
+        "AnarchistOwl",
+        "Sheshoorias",
+        "seebanacho123",
+        "Lordajelo",
+        "ladypink"
+      ],
+      "gameTypeId": 0,
+      "recording": "current-188329-lowelo/4v4_arabia_elo600-700.aoe2record",
+      "tests": []
     }
   ]
 }
