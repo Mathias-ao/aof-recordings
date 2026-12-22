@@ -16,7 +16,7 @@ New recordings must have all of these, checked in the recording's own header:
 
 - build 188329 (save 68.9), Random Map, Normal speed (1.69)
 - Dark Age start, standard resources, population 200, no treaty
-- one Town Center each, and the civilization's usual starting Villagers (3; Chinese 6). A map that gives more, such as Budapest or Michi, is not standard, even when the settings say so.
+- one Town Center each, and the civilization's usual starting Villagers (normally 3; Mayans 4 and Chinese 6 by civilization bonus). A map that gives more, such as Budapest or Michi, is not standard, even when the settings say so.
 
 Five recordings in `current-188329/` do **not** meet this. They stay only while League-of-Friends tests need them. **Never use them to set or check honour numbers:**
 
