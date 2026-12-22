@@ -1476,37 +1476,6 @@
       "tests": []
     },
     {
-      "path": "current-188329-lowelo/2v2_budapest_elo600-700.aoe2record",
-      "sha256": "6e8695b17461fa216806c4452d7906f8f2876ad25dd9f545054418e9e1567ee7",
-      "bytes": 3473908,
-      "build": 188329,
-      "saveVersion": 68.9,
-      "players": [
-        "Iaguinho Ohh+ Brabo",
-        "ladypink",
-        "pD?",
-        "seebanacho123"
-      ],
-      "gameTypeId": 0,
-      "tests": []
-    },
-    {
-      "path": "current-188329-lowelo/townbell/2v2_budapest_elo600-700.json",
-      "sha256": "4f00c7c3cb07b51ec2a6e14aa67c4e88c0bc97aaf1002b5b834da8251bd0955a",
-      "bytes": 291075,
-      "build": 188329,
-      "saveVersion": 68.9,
-      "players": [
-        "Iaguinho Ohh+ Brabo",
-        "ladypink",
-        "pD?",
-        "seebanacho123"
-      ],
-      "gameTypeId": 0,
-      "recording": "current-188329-lowelo/2v2_budapest_elo600-700.aoe2record",
-      "tests": []
-    },
-    {
       "path": "current-188329-lowelo/3v3_arabia_elo600-800.aoe2record",
       "sha256": "cef669fe7d3b107edbdd43670a7a9d1f2483094151143833019e8627537efa05",
       "bytes": 3880392,
