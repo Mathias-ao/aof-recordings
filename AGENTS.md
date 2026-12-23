@@ -7,9 +7,8 @@ Genuine Age of Empires II: DE recordings used by [League-of-Friends](https://git
 | Folder | Use |
 |---|---|
 | `current-188329/` | The test corpus. Tests select Games by their position in `MANIFEST.json`. Never add, remove, rename or reorder files here without updating those tests. |
-| `current-188329-<group>/` | Extra Games for measurement, such as `current-188329-lowelo/`. Not used by tests. TownBell reports go in its `townbell/` subfolder. |
+| `current-188329-<group>/` | Extra Games. `current-188329-lowelo/` is also used by League-of-Friends tests, so do not remove or rename its files without updating them. TownBell reports go in its `townbell/` subfolder. |
 | `current-188329-settings/` | Genuine Games with a supported non-standard setting, to test that AoF handles settings correctly. **Never use them to set or check honour numbers.** Both 4v4s start in the Feudal Age with 18 to 25 Villagers. |
-| `fixtures/`, `regression-185872/` | **RETIRED. Old builds (158041 to 185872).** Do not open, measure, debug, extend or cite. Present only until the last old-build tests are removed from League-of-Friends. |
 
 ## Standard settings only (owner rule)
 
@@ -35,6 +34,7 @@ Custom scenarios are never accepted, in any folder.
 
 ## Rules
 
+- Recordings from older builds (158041 to 185872) were deleted on 23 December 2026. Do not restore them from history.
 - A test that fails only because an old recording is missing, or is rejected as an unsupported build, is a retired test. Do not make old builds work again. Report it and move on.
 - Check the build inside a recording, never its file name. `MANIFEST.json` lists it for every file.
 - Never edit, rename or re-encode an original. Its SHA-256 is its identity.
